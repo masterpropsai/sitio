@@ -1,0 +1,5506 @@
+[
+  {
+    "ticket_id": "WKD-M12",
+    "events": [
+      {
+        "GameId": 775303465,
+        "Type": 4,
+        "Coef": 1.49,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778789152,
+        "Type": 1,
+        "Coef": 1.47,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 777570012,
+        "Type": 1,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547695,
+        "Type": 401,
+        "Coef": 1.7,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547699,
+        "Type": 402,
+        "Coef": 1.63,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775273705,
+        "Type": 3,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265491,
+        "Type": 3,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775275793,
+        "Type": 6,
+        "Coef": 1.72,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775344085,
+        "Type": 6,
+        "Coef": 1.77,
+        "Param": 0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "WKD-M4",
+    "events": [
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 777570012,
+        "Type": 1,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775267965,
+        "Type": 1,
+        "Coef": 1.69,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775273705,
+        "Type": 3,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265491,
+        "Type": 3,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907879,
+        "Type": 3,
+        "Coef": 1.88,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775263243,
+        "Type": 3,
+        "Coef": 2.22,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775344085,
+        "Type": 6,
+        "Coef": 1.77,
+        "Param": 0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "WKD-M7",
+    "events": [
+      {
+        "GameId": 775303465,
+        "Type": 4,
+        "Coef": 1.49,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907296,
+        "Type": 1,
+        "Coef": 1.72,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547687,
+        "Type": 401,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265491,
+        "Type": 3,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775263243,
+        "Type": 3,
+        "Coef": 2.22,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775275793,
+        "Type": 6,
+        "Coef": 1.72,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778906425,
+        "Type": 401,
+        "Coef": 1.9,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775344085,
+        "Type": 6,
+        "Coef": 1.77,
+        "Param": 0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "WKD-M11",
+    "events": [
+      {
+        "GameId": 775303465,
+        "Type": 4,
+        "Coef": 1.49,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775264334,
+        "Type": 3,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778789152,
+        "Type": 1,
+        "Coef": 1.47,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775267985,
+        "Type": 3,
+        "Coef": 2.12,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775267965,
+        "Type": 1,
+        "Coef": 1.69,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265491,
+        "Type": 3,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775275793,
+        "Type": 6,
+        "Coef": 1.72,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778906425,
+        "Type": 401,
+        "Coef": 1.9,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775344085,
+        "Type": 6,
+        "Coef": 1.77,
+        "Param": 0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "WKD-M9",
+    "events": [
+      {
+        "GameId": 775303465,
+        "Type": 4,
+        "Coef": 1.49,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778789152,
+        "Type": 1,
+        "Coef": 1.47,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775267965,
+        "Type": 1,
+        "Coef": 1.69,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775273705,
+        "Type": 3,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265491,
+        "Type": 3,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775263243,
+        "Type": 3,
+        "Coef": 2.22,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775275793,
+        "Type": 6,
+        "Coef": 1.72,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775344085,
+        "Type": 6,
+        "Coef": 1.77,
+        "Param": 0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "WKD-M5",
+    "events": [
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775264334,
+        "Type": 3,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907296,
+        "Type": 1,
+        "Coef": 1.72,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775267985,
+        "Type": 3,
+        "Coef": 2.12,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265491,
+        "Type": 3,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775263243,
+        "Type": 3,
+        "Coef": 2.22,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775275793,
+        "Type": 6,
+        "Coef": 1.72,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775344085,
+        "Type": 6,
+        "Coef": 1.77,
+        "Param": 0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "WKD-M6",
+    "events": [
+      {
+        "GameId": 775303465,
+        "Type": 4,
+        "Coef": 1.49,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 777570012,
+        "Type": 1,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775267985,
+        "Type": 3,
+        "Coef": 2.12,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265491,
+        "Type": 3,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907879,
+        "Type": 3,
+        "Coef": 1.88,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775263243,
+        "Type": 3,
+        "Coef": 2.22,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775275793,
+        "Type": 6,
+        "Coef": 1.72,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775344085,
+        "Type": 6,
+        "Coef": 1.77,
+        "Param": 0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SAT-M3",
+    "events": [
+      {
+        "GameId": 775303465,
+        "Type": 4,
+        "Coef": 1.49,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775264334,
+        "Type": 3,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907296,
+        "Type": 1,
+        "Coef": 1.72,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547370,
+        "Type": 402,
+        "Coef": 1.66,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547691,
+        "Type": 402,
+        "Coef": 1.78,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778789152,
+        "Type": 1,
+        "Coef": 1.47,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 777570012,
+        "Type": 1,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547675,
+        "Type": 401,
+        "Coef": 1.75,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547679,
+        "Type": 402,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SAT-M2",
+    "events": [
+      {
+        "GameId": 775303465,
+        "Type": 4,
+        "Coef": 1.49,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775264334,
+        "Type": 3,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907296,
+        "Type": 1,
+        "Coef": 1.72,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547683,
+        "Type": 401,
+        "Coef": 1.5,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547687,
+        "Type": 401,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 777570012,
+        "Type": 1,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547675,
+        "Type": 401,
+        "Coef": 1.75,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547679,
+        "Type": 402,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547707,
+        "Type": 401,
+        "Coef": 1.66,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "WKD-M8",
+    "events": [
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 777570012,
+        "Type": 1,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547719,
+        "Type": 402,
+        "Coef": 1.54,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547699,
+        "Type": 402,
+        "Coef": 1.63,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775267965,
+        "Type": 1,
+        "Coef": 1.69,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265491,
+        "Type": 3,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775253928,
+        "Type": 1,
+        "Coef": 1.6,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775275793,
+        "Type": 6,
+        "Coef": 1.72,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775344085,
+        "Type": 6,
+        "Coef": 1.77,
+        "Param": 0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "WKD-M2",
+    "events": [
+      {
+        "GameId": 775303465,
+        "Type": 4,
+        "Coef": 1.49,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775264334,
+        "Type": 3,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775267965,
+        "Type": 1,
+        "Coef": 1.69,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907879,
+        "Type": 3,
+        "Coef": 1.88,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775263243,
+        "Type": 3,
+        "Coef": 2.22,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775275793,
+        "Type": 6,
+        "Coef": 1.72,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775344085,
+        "Type": 6,
+        "Coef": 1.77,
+        "Param": 0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "WKD-M10",
+    "events": [
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775264334,
+        "Type": 3,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778789152,
+        "Type": 1,
+        "Coef": 1.47,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 777570012,
+        "Type": 1,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775267985,
+        "Type": 3,
+        "Coef": 2.12,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775267965,
+        "Type": 1,
+        "Coef": 1.69,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265491,
+        "Type": 3,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775275793,
+        "Type": 6,
+        "Coef": 1.72,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775344085,
+        "Type": 6,
+        "Coef": 1.77,
+        "Param": 0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SUN-M1",
+    "events": [
+      {
+        "GameId": 778547699,
+        "Type": 402,
+        "Coef": 1.63,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775267985,
+        "Type": 3,
+        "Coef": 2.12,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775267965,
+        "Type": 1,
+        "Coef": 1.69,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775273705,
+        "Type": 3,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265491,
+        "Type": 3,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775253928,
+        "Type": 1,
+        "Coef": 1.6,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778906437,
+        "Type": 401,
+        "Coef": 1.44,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907879,
+        "Type": 3,
+        "Coef": 1.88,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775263243,
+        "Type": 3,
+        "Coef": 2.22,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775275793,
+        "Type": 6,
+        "Coef": 1.72,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778906425,
+        "Type": 401,
+        "Coef": 1.9,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "WKD-M1",
+    "events": [
+      {
+        "GameId": 775303465,
+        "Type": 4,
+        "Coef": 1.49,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775267985,
+        "Type": 3,
+        "Coef": 2.12,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775267965,
+        "Type": 1,
+        "Coef": 1.69,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775273705,
+        "Type": 3,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265491,
+        "Type": 3,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775275793,
+        "Type": 6,
+        "Coef": 1.72,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775344085,
+        "Type": 6,
+        "Coef": 1.77,
+        "Param": 0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SAT-M4",
+    "events": [
+      {
+        "GameId": 775303465,
+        "Type": 4,
+        "Coef": 1.49,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775264334,
+        "Type": 3,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907296,
+        "Type": 1,
+        "Coef": 1.72,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778789152,
+        "Type": 1,
+        "Coef": 1.47,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547683,
+        "Type": 401,
+        "Coef": 1.5,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547687,
+        "Type": 401,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 777570012,
+        "Type": 1,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547703,
+        "Type": 402,
+        "Coef": 1.49,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547707,
+        "Type": 401,
+        "Coef": 1.66,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SAT-M1",
+    "events": [
+      {
+        "GameId": 775303465,
+        "Type": 4,
+        "Coef": 1.49,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775264334,
+        "Type": 3,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907296,
+        "Type": 1,
+        "Coef": 1.72,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547370,
+        "Type": 402,
+        "Coef": 1.66,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547691,
+        "Type": 402,
+        "Coef": 1.78,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 777570012,
+        "Type": 1,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547675,
+        "Type": 401,
+        "Coef": 1.75,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547695,
+        "Type": 401,
+        "Coef": 1.7,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "WKD-M3",
+    "events": [
+      {
+        "GameId": 775303465,
+        "Type": 4,
+        "Coef": 1.49,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775264334,
+        "Type": 3,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 777570012,
+        "Type": 1,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775267965,
+        "Type": 1,
+        "Coef": 1.69,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265491,
+        "Type": 3,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775253928,
+        "Type": 1,
+        "Coef": 1.6,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775344085,
+        "Type": 6,
+        "Coef": 1.77,
+        "Param": 0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "WKD-W17",
+    "events": [
+      {
+        "GameId": 775303465,
+        "Type": 4,
+        "Coef": 1.49,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778789152,
+        "Type": 1,
+        "Coef": 1.47,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547699,
+        "Type": 402,
+        "Coef": 1.63,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265491,
+        "Type": 3,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775275793,
+        "Type": 6,
+        "Coef": 1.72,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775344085,
+        "Type": 6,
+        "Coef": 1.77,
+        "Param": 0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "WKD-W18",
+    "events": [
+      {
+        "GameId": 775303465,
+        "Type": 4,
+        "Coef": 1.49,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778789152,
+        "Type": 1,
+        "Coef": 1.47,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775267965,
+        "Type": 1,
+        "Coef": 1.69,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775273705,
+        "Type": 3,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265491,
+        "Type": 3,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778906437,
+        "Type": 401,
+        "Coef": 1.44,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775275793,
+        "Type": 6,
+        "Coef": 1.72,
+        "Param": 0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "WKD-W1",
+    "events": [
+      {
+        "GameId": 775303465,
+        "Type": 4,
+        "Coef": 1.49,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775267965,
+        "Type": 1,
+        "Coef": 1.69,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265491,
+        "Type": 3,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775275793,
+        "Type": 6,
+        "Coef": 1.72,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775344085,
+        "Type": 6,
+        "Coef": 1.77,
+        "Param": 0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "WKD-W11",
+    "events": [
+      {
+        "GameId": 775303465,
+        "Type": 4,
+        "Coef": 1.49,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265491,
+        "Type": 3,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775253928,
+        "Type": 1,
+        "Coef": 1.6,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775275793,
+        "Type": 6,
+        "Coef": 1.72,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778906425,
+        "Type": 401,
+        "Coef": 1.9,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775344085,
+        "Type": 6,
+        "Coef": 1.77,
+        "Param": 0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "WKD-W14",
+    "events": [
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775264334,
+        "Type": 3,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778789152,
+        "Type": 1,
+        "Coef": 1.47,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265491,
+        "Type": 3,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775275793,
+        "Type": 6,
+        "Coef": 1.72,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775344085,
+        "Type": 6,
+        "Coef": 1.77,
+        "Param": 0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "WKD-W12",
+    "events": [
+      {
+        "GameId": 775303465,
+        "Type": 4,
+        "Coef": 1.49,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547703,
+        "Type": 402,
+        "Coef": 1.49,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775267965,
+        "Type": 1,
+        "Coef": 1.69,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265491,
+        "Type": 3,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775263243,
+        "Type": 3,
+        "Coef": 2.22,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "WKD-W2",
+    "events": [
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775267965,
+        "Type": 1,
+        "Coef": 1.69,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775273705,
+        "Type": 3,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775263243,
+        "Type": 3,
+        "Coef": 2.22,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775275793,
+        "Type": 6,
+        "Coef": 1.72,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775344085,
+        "Type": 6,
+        "Coef": 1.77,
+        "Param": 0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SUN-W2",
+    "events": [
+      {
+        "GameId": 775267985,
+        "Type": 3,
+        "Coef": 2.12,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775267965,
+        "Type": 1,
+        "Coef": 1.69,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775273705,
+        "Type": 3,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265491,
+        "Type": 3,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775263243,
+        "Type": 3,
+        "Coef": 2.22,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775275793,
+        "Type": 6,
+        "Coef": 1.72,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778906425,
+        "Type": 401,
+        "Coef": 1.9,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SUN-W1",
+    "events": [
+      {
+        "GameId": 775267985,
+        "Type": 3,
+        "Coef": 2.12,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775267965,
+        "Type": 1,
+        "Coef": 1.69,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775273705,
+        "Type": 3,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265491,
+        "Type": 3,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907879,
+        "Type": 3,
+        "Coef": 1.88,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775263243,
+        "Type": 3,
+        "Coef": 2.22,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775275793,
+        "Type": 6,
+        "Coef": 1.72,
+        "Param": 0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "WKD-W3",
+    "events": [
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 777570012,
+        "Type": 1,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265491,
+        "Type": 3,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775263243,
+        "Type": 3,
+        "Coef": 2.22,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775275793,
+        "Type": 6,
+        "Coef": 1.72,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775344085,
+        "Type": 6,
+        "Coef": 1.77,
+        "Param": 0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "WKD-W4",
+    "events": [
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775264334,
+        "Type": 3,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 777570012,
+        "Type": 1,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775267965,
+        "Type": 1,
+        "Coef": 1.69,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775275793,
+        "Type": 6,
+        "Coef": 1.72,
+        "Param": 0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "WKD-W5",
+    "events": [
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775264334,
+        "Type": 3,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775267965,
+        "Type": 1,
+        "Coef": 1.69,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775273705,
+        "Type": 3,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775275793,
+        "Type": 6,
+        "Coef": 1.72,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775344085,
+        "Type": 6,
+        "Coef": 1.77,
+        "Param": 0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "WKD-W6",
+    "events": [
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775264334,
+        "Type": 3,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775267965,
+        "Type": 1,
+        "Coef": 1.69,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775263243,
+        "Type": 3,
+        "Coef": 2.22,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775275793,
+        "Type": 6,
+        "Coef": 1.72,
+        "Param": 0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "WKD-W7",
+    "events": [
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775267985,
+        "Type": 3,
+        "Coef": 2.12,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775267965,
+        "Type": 1,
+        "Coef": 1.69,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265491,
+        "Type": 3,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775263243,
+        "Type": 3,
+        "Coef": 2.22,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "WKD-W8",
+    "events": [
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 777570012,
+        "Type": 1,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775267985,
+        "Type": 3,
+        "Coef": 2.12,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775267965,
+        "Type": 1,
+        "Coef": 1.69,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265491,
+        "Type": 3,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775275793,
+        "Type": 6,
+        "Coef": 1.72,
+        "Param": 0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SAT-W8",
+    "events": [
+      {
+        "GameId": 775303465,
+        "Type": 4,
+        "Coef": 1.49,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775264334,
+        "Type": 3,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778789152,
+        "Type": 1,
+        "Coef": 1.47,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547679,
+        "Type": 402,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547695,
+        "Type": 401,
+        "Coef": 1.7,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "WKD-W16",
+    "events": [
+      {
+        "GameId": 778547370,
+        "Type": 402,
+        "Coef": 1.66,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547691,
+        "Type": 402,
+        "Coef": 1.78,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778789152,
+        "Type": 1,
+        "Coef": 1.47,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547683,
+        "Type": 401,
+        "Coef": 1.5,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547675,
+        "Type": 401,
+        "Coef": 1.75,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547695,
+        "Type": 401,
+        "Coef": 1.7,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547703,
+        "Type": 402,
+        "Coef": 1.49,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547719,
+        "Type": 402,
+        "Coef": 1.54,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547707,
+        "Type": 401,
+        "Coef": 1.66,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778906425,
+        "Type": 401,
+        "Coef": 1.9,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "WKD-W13",
+    "events": [
+      {
+        "GameId": 775303465,
+        "Type": 4,
+        "Coef": 1.49,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778789152,
+        "Type": 1,
+        "Coef": 1.47,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775267965,
+        "Type": 1,
+        "Coef": 1.69,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265491,
+        "Type": 3,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775344085,
+        "Type": 6,
+        "Coef": 1.77,
+        "Param": 0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "WKD-W10",
+    "events": [
+      {
+        "GameId": 778547370,
+        "Type": 402,
+        "Coef": 1.66,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547691,
+        "Type": 402,
+        "Coef": 1.78,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547683,
+        "Type": 401,
+        "Coef": 1.5,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547675,
+        "Type": 401,
+        "Coef": 1.75,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547695,
+        "Type": 401,
+        "Coef": 1.7,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547703,
+        "Type": 402,
+        "Coef": 1.49,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547719,
+        "Type": 402,
+        "Coef": 1.54,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547707,
+        "Type": 401,
+        "Coef": 1.66,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778906437,
+        "Type": 401,
+        "Coef": 1.44,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778906425,
+        "Type": 401,
+        "Coef": 1.9,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SAT-W2",
+    "events": [
+      {
+        "GameId": 778547370,
+        "Type": 402,
+        "Coef": 1.66,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547691,
+        "Type": 402,
+        "Coef": 1.78,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547683,
+        "Type": 401,
+        "Coef": 1.5,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547687,
+        "Type": 401,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547675,
+        "Type": 401,
+        "Coef": 1.75,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547679,
+        "Type": 402,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547695,
+        "Type": 401,
+        "Coef": 1.7,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547703,
+        "Type": 402,
+        "Coef": 1.49,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547719,
+        "Type": 402,
+        "Coef": 1.54,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547707,
+        "Type": 401,
+        "Coef": 1.66,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SAT-W7",
+    "events": [
+      {
+        "GameId": 775303465,
+        "Type": 4,
+        "Coef": 1.49,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907296,
+        "Type": 1,
+        "Coef": 1.72,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778789152,
+        "Type": 1,
+        "Coef": 1.47,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 777570012,
+        "Type": 1,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547719,
+        "Type": 402,
+        "Coef": 1.54,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SAT-W6",
+    "events": [
+      {
+        "GameId": 778547370,
+        "Type": 402,
+        "Coef": 1.66,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547691,
+        "Type": 402,
+        "Coef": 1.78,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778789152,
+        "Type": 1,
+        "Coef": 1.47,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547683,
+        "Type": 401,
+        "Coef": 1.5,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547687,
+        "Type": 401,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547675,
+        "Type": 401,
+        "Coef": 1.75,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547679,
+        "Type": 402,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547695,
+        "Type": 401,
+        "Coef": 1.7,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547719,
+        "Type": 402,
+        "Coef": 1.54,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547707,
+        "Type": 401,
+        "Coef": 1.66,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SUN-W3",
+    "events": [
+      {
+        "GameId": 778547699,
+        "Type": 402,
+        "Coef": 1.63,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775267985,
+        "Type": 3,
+        "Coef": 2.12,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775267965,
+        "Type": 1,
+        "Coef": 1.69,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265491,
+        "Type": 3,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907879,
+        "Type": 3,
+        "Coef": 1.88,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775263243,
+        "Type": 3,
+        "Coef": 2.22,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775275793,
+        "Type": 6,
+        "Coef": 1.72,
+        "Param": 0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SAT-W1",
+    "events": [
+      {
+        "GameId": 775303465,
+        "Type": 4,
+        "Coef": 1.49,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775264334,
+        "Type": 3,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907296,
+        "Type": 1,
+        "Coef": 1.72,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 777570012,
+        "Type": 1,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "WKD-W9",
+    "events": [
+      {
+        "GameId": 778547370,
+        "Type": 402,
+        "Coef": 1.66,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547691,
+        "Type": 402,
+        "Coef": 1.78,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547687,
+        "Type": 401,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547675,
+        "Type": 401,
+        "Coef": 1.75,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547679,
+        "Type": 402,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547695,
+        "Type": 401,
+        "Coef": 1.7,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547707,
+        "Type": 401,
+        "Coef": 1.66,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547699,
+        "Type": 402,
+        "Coef": 1.63,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778906425,
+        "Type": 401,
+        "Coef": 1.9,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SAT-W3",
+    "events": [
+      {
+        "GameId": 775303465,
+        "Type": 4,
+        "Coef": 1.49,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775264334,
+        "Type": 3,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 777570012,
+        "Type": 1,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547707,
+        "Type": 401,
+        "Coef": 1.66,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SAT-W5",
+    "events": [
+      {
+        "GameId": 775303465,
+        "Type": 4,
+        "Coef": 1.49,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775264334,
+        "Type": 3,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778789152,
+        "Type": 1,
+        "Coef": 1.47,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 777570012,
+        "Type": 1,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SAT-W4",
+    "events": [
+      {
+        "GameId": 775303465,
+        "Type": 4,
+        "Coef": 1.49,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775264334,
+        "Type": 3,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907296,
+        "Type": 1,
+        "Coef": 1.72,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547691,
+        "Type": 402,
+        "Coef": 1.78,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "WKD-W15",
+    "events": [
+      {
+        "GameId": 778547370,
+        "Type": 402,
+        "Coef": 1.66,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547691,
+        "Type": 402,
+        "Coef": 1.78,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778789152,
+        "Type": 1,
+        "Coef": 1.47,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547687,
+        "Type": 401,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547675,
+        "Type": 401,
+        "Coef": 1.75,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547679,
+        "Type": 402,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547707,
+        "Type": 401,
+        "Coef": 1.66,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547699,
+        "Type": 402,
+        "Coef": 1.63,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778906425,
+        "Type": 401,
+        "Coef": 1.9,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SUN-S7",
+    "events": [
+      {
+        "GameId": 775267985,
+        "Type": 3,
+        "Coef": 2.12,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775273705,
+        "Type": 3,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907879,
+        "Type": 3,
+        "Coef": 1.88,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775263243,
+        "Type": 3,
+        "Coef": 2.22,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775275793,
+        "Type": 6,
+        "Coef": 1.72,
+        "Param": 0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SAT-S7",
+    "events": [
+      {
+        "GameId": 775303465,
+        "Type": 4,
+        "Coef": 1.49,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 777570012,
+        "Type": 1,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547695,
+        "Type": 401,
+        "Coef": 1.7,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SAT-S10",
+    "events": [
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775264334,
+        "Type": 3,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907296,
+        "Type": 1,
+        "Coef": 1.72,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778789152,
+        "Type": 1,
+        "Coef": 1.47,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SAT-S14",
+    "events": [
+      {
+        "GameId": 775303465,
+        "Type": 4,
+        "Coef": 1.49,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547370,
+        "Type": 402,
+        "Coef": 1.66,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778789152,
+        "Type": 1,
+        "Coef": 1.47,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 777570012,
+        "Type": 1,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SUN-S8",
+    "events": [
+      {
+        "GameId": 775267985,
+        "Type": 3,
+        "Coef": 2.12,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775267965,
+        "Type": 1,
+        "Coef": 1.69,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775273705,
+        "Type": 3,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265491,
+        "Type": 3,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907879,
+        "Type": 3,
+        "Coef": 1.88,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775263243,
+        "Type": 3,
+        "Coef": 2.22,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SAT-S9",
+    "events": [
+      {
+        "GameId": 775303465,
+        "Type": 4,
+        "Coef": 1.49,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778789152,
+        "Type": 1,
+        "Coef": 1.47,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 777570012,
+        "Type": 1,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SAT-S8",
+    "events": [
+      {
+        "GameId": 775303465,
+        "Type": 4,
+        "Coef": 1.49,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907296,
+        "Type": 1,
+        "Coef": 1.72,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547679,
+        "Type": 402,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SAT-S13",
+    "events": [
+      {
+        "GameId": 775303465,
+        "Type": 4,
+        "Coef": 1.49,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778789152,
+        "Type": 1,
+        "Coef": 1.47,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547675,
+        "Type": 401,
+        "Coef": 1.75,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SAT-S3",
+    "events": [
+      {
+        "GameId": 775303465,
+        "Type": 4,
+        "Coef": 1.49,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775264334,
+        "Type": 3,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907296,
+        "Type": 1,
+        "Coef": 1.72,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 777570012,
+        "Type": 1,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SUN-S1",
+    "events": [
+      {
+        "GameId": 775267985,
+        "Type": 3,
+        "Coef": 2.12,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775267965,
+        "Type": 1,
+        "Coef": 1.69,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265491,
+        "Type": 3,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775263243,
+        "Type": 3,
+        "Coef": 2.22,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775275793,
+        "Type": 6,
+        "Coef": 1.72,
+        "Param": 0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SUN-S3",
+    "events": [
+      {
+        "GameId": 775267965,
+        "Type": 1,
+        "Coef": 1.69,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775273705,
+        "Type": 3,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775253928,
+        "Type": 1,
+        "Coef": 1.6,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775263243,
+        "Type": 3,
+        "Coef": 2.22,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775275793,
+        "Type": 6,
+        "Coef": 1.72,
+        "Param": 0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SAT-S2",
+    "events": [
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907296,
+        "Type": 1,
+        "Coef": 1.72,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 777570012,
+        "Type": 1,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SAT-S5",
+    "events": [
+      {
+        "GameId": 778547370,
+        "Type": 402,
+        "Coef": 1.66,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547691,
+        "Type": 402,
+        "Coef": 1.78,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547687,
+        "Type": 401,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547675,
+        "Type": 401,
+        "Coef": 1.75,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547679,
+        "Type": 402,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547695,
+        "Type": 401,
+        "Coef": 1.7,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547707,
+        "Type": 401,
+        "Coef": 1.66,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SUN-S4",
+    "events": [
+      {
+        "GameId": 775267985,
+        "Type": 3,
+        "Coef": 2.12,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775273705,
+        "Type": 3,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265491,
+        "Type": 3,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775253928,
+        "Type": 1,
+        "Coef": 1.6,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775275793,
+        "Type": 6,
+        "Coef": 1.72,
+        "Param": 0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SUN-S9",
+    "events": [
+      {
+        "GameId": 775267965,
+        "Type": 1,
+        "Coef": 1.69,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265491,
+        "Type": 3,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775263243,
+        "Type": 3,
+        "Coef": 2.22,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775275793,
+        "Type": 6,
+        "Coef": 1.72,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778906425,
+        "Type": 401,
+        "Coef": 1.9,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SAT-S11",
+    "events": [
+      {
+        "GameId": 778547370,
+        "Type": 402,
+        "Coef": 1.66,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547691,
+        "Type": 402,
+        "Coef": 1.78,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778789152,
+        "Type": 1,
+        "Coef": 1.47,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547675,
+        "Type": 401,
+        "Coef": 1.75,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547679,
+        "Type": 402,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547695,
+        "Type": 401,
+        "Coef": 1.7,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547707,
+        "Type": 401,
+        "Coef": 1.66,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SUN-S2",
+    "events": [
+      {
+        "GameId": 775267965,
+        "Type": 1,
+        "Coef": 1.69,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775273705,
+        "Type": 3,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265491,
+        "Type": 3,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907879,
+        "Type": 3,
+        "Coef": 1.88,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775275793,
+        "Type": 6,
+        "Coef": 1.72,
+        "Param": 0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SUN-S5",
+    "events": [
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265491,
+        "Type": 3,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775253928,
+        "Type": 1,
+        "Coef": 1.6,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907879,
+        "Type": 3,
+        "Coef": 1.88,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775263243,
+        "Type": 3,
+        "Coef": 2.22,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775275793,
+        "Type": 6,
+        "Coef": 1.72,
+        "Param": 0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SAT-S1",
+    "events": [
+      {
+        "GameId": 775303465,
+        "Type": 4,
+        "Coef": 1.49,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775264334,
+        "Type": 3,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SUN-S6",
+    "events": [
+      {
+        "GameId": 775267985,
+        "Type": 3,
+        "Coef": 2.12,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775267965,
+        "Type": 1,
+        "Coef": 1.69,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775253928,
+        "Type": 1,
+        "Coef": 1.6,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907879,
+        "Type": 3,
+        "Coef": 1.88,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775275793,
+        "Type": 6,
+        "Coef": 1.72,
+        "Param": 0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SAT-S6",
+    "events": [
+      {
+        "GameId": 778547370,
+        "Type": 402,
+        "Coef": 1.66,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547691,
+        "Type": 402,
+        "Coef": 1.78,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547683,
+        "Type": 401,
+        "Coef": 1.5,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547675,
+        "Type": 401,
+        "Coef": 1.75,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547695,
+        "Type": 401,
+        "Coef": 1.7,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547719,
+        "Type": 402,
+        "Coef": 1.54,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547707,
+        "Type": 401,
+        "Coef": 1.66,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SAT-S4",
+    "events": [
+      {
+        "GameId": 775303465,
+        "Type": 4,
+        "Coef": 1.49,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775264334,
+        "Type": 3,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907296,
+        "Type": 1,
+        "Coef": 1.72,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 777570012,
+        "Type": 1,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SAT-S12",
+    "events": [
+      {
+        "GameId": 778547370,
+        "Type": 402,
+        "Coef": 1.66,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547691,
+        "Type": 402,
+        "Coef": 1.78,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778789152,
+        "Type": 1,
+        "Coef": 1.47,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547687,
+        "Type": 401,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547675,
+        "Type": 401,
+        "Coef": 1.75,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547695,
+        "Type": 401,
+        "Coef": 1.7,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547719,
+        "Type": 402,
+        "Coef": 1.54,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SUN-S10",
+    "events": [
+      {
+        "GameId": 778547699,
+        "Type": 402,
+        "Coef": 1.63,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775267985,
+        "Type": 3,
+        "Coef": 2.12,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775267965,
+        "Type": 1,
+        "Coef": 1.69,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265491,
+        "Type": 3,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775275793,
+        "Type": 6,
+        "Coef": 1.72,
+        "Param": 0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SAT-H10",
+    "events": [
+      {
+        "GameId": 775303465,
+        "Type": 4,
+        "Coef": 1.49,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775264334,
+        "Type": 3,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907296,
+        "Type": 1,
+        "Coef": 1.72,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778789152,
+        "Type": 1,
+        "Coef": 1.47,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SAT-H7",
+    "events": [
+      {
+        "GameId": 775303465,
+        "Type": 4,
+        "Coef": 1.49,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547687,
+        "Type": 401,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SAT-H13",
+    "events": [
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778789152,
+        "Type": 1,
+        "Coef": 1.47,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547687,
+        "Type": 401,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SAT-H14",
+    "events": [
+      {
+        "GameId": 775303465,
+        "Type": 4,
+        "Coef": 1.49,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778789152,
+        "Type": 1,
+        "Coef": 1.47,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547675,
+        "Type": 401,
+        "Coef": 1.75,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SAT-H9",
+    "events": [
+      {
+        "GameId": 775303465,
+        "Type": 4,
+        "Coef": 1.49,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778789152,
+        "Type": 1,
+        "Coef": 1.47,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SUN-H1",
+    "events": [
+      {
+        "GameId": 775267965,
+        "Type": 1,
+        "Coef": 1.69,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265491,
+        "Type": 3,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775263243,
+        "Type": 3,
+        "Coef": 2.22,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775275793,
+        "Type": 6,
+        "Coef": 1.72,
+        "Param": 0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SUN-H6",
+    "events": [
+      {
+        "GameId": 778547699,
+        "Type": 402,
+        "Coef": 1.63,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775267965,
+        "Type": 1,
+        "Coef": 1.69,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775263243,
+        "Type": 3,
+        "Coef": 2.22,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775275793,
+        "Type": 6,
+        "Coef": 1.72,
+        "Param": 0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SUN-H5",
+    "events": [
+      {
+        "GameId": 775267965,
+        "Type": 1,
+        "Coef": 1.69,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265491,
+        "Type": 3,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775275793,
+        "Type": 6,
+        "Coef": 1.72,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778906425,
+        "Type": 401,
+        "Coef": 1.9,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SAT-H1",
+    "events": [
+      {
+        "GameId": 775303465,
+        "Type": 4,
+        "Coef": 1.49,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SAT-H5",
+    "events": [
+      {
+        "GameId": 778547370,
+        "Type": 402,
+        "Coef": 1.66,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547691,
+        "Type": 402,
+        "Coef": 1.78,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547675,
+        "Type": 401,
+        "Coef": 1.75,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547695,
+        "Type": 401,
+        "Coef": 1.7,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547707,
+        "Type": 401,
+        "Coef": 1.66,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SAT-H2",
+    "events": [
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775264334,
+        "Type": 3,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SAT-H3",
+    "events": [
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 777570012,
+        "Type": 1,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SAT-H6",
+    "events": [
+      {
+        "GameId": 778547370,
+        "Type": 402,
+        "Coef": 1.66,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547691,
+        "Type": 402,
+        "Coef": 1.78,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547687,
+        "Type": 401,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547675,
+        "Type": 401,
+        "Coef": 1.75,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547679,
+        "Type": 402,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SAT-H4",
+    "events": [
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775264334,
+        "Type": 3,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775277069,
+        "Type": 6,
+        "Coef": 1.64,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SAT-H11",
+    "events": [
+      {
+        "GameId": 778547691,
+        "Type": 402,
+        "Coef": 1.78,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778789152,
+        "Type": 1,
+        "Coef": 1.47,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547675,
+        "Type": 401,
+        "Coef": 1.75,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547695,
+        "Type": 401,
+        "Coef": 1.7,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547707,
+        "Type": 401,
+        "Coef": 1.66,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SAT-H12",
+    "events": [
+      {
+        "GameId": 778547370,
+        "Type": 402,
+        "Coef": 1.66,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547691,
+        "Type": 402,
+        "Coef": 1.78,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778789152,
+        "Type": 1,
+        "Coef": 1.47,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547687,
+        "Type": 401,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547675,
+        "Type": 401,
+        "Coef": 1.75,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SAT-H8",
+    "events": [
+      {
+        "GameId": 775265480,
+        "Type": 6,
+        "Coef": 1.91,
+        "Param": 0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775281404,
+        "Type": 1,
+        "Coef": 1.81,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775282705,
+        "Type": 3,
+        "Coef": 1.97,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 778547675,
+        "Type": 401,
+        "Coef": 1.75,
+        "Param": 0.0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SUN-H2",
+    "events": [
+      {
+        "GameId": 775267985,
+        "Type": 3,
+        "Coef": 2.12,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775267965,
+        "Type": 1,
+        "Coef": 1.69,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775275793,
+        "Type": 6,
+        "Coef": 1.72,
+        "Param": 0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SUN-H3",
+    "events": [
+      {
+        "GameId": 775267965,
+        "Type": 1,
+        "Coef": 1.69,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775273705,
+        "Type": 3,
+        "Coef": 2.1,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775275793,
+        "Type": 6,
+        "Coef": 1.72,
+        "Param": 0,
+        "PlayerId": 0
+      }
+    ]
+  },
+  {
+    "ticket_id": "SUN-H4",
+    "events": [
+      {
+        "GameId": 775267985,
+        "Type": 3,
+        "Coef": 2.12,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775907312,
+        "Type": 3,
+        "Coef": 1.87,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775265491,
+        "Type": 3,
+        "Coef": 1.65,
+        "Param": 0.0,
+        "PlayerId": 0
+      },
+      {
+        "GameId": 775275793,
+        "Type": 6,
+        "Coef": 1.72,
+        "Param": 0,
+        "PlayerId": 0
+      }
+    ]
+  }
+]

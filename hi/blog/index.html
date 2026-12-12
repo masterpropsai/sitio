@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>📚 MasterProps ब्लॉग — बेटिंग गाइड और लॉन्ग-शॉट टिकट</title>
+<meta name="description" content="गणितीय सोच के साथ बेट लगाना सीखें। शार्प ऑड्स, Pinnacle, Kelly Criterion, लंबे पार्ले और स्पोर्ट्स बेटिंग में एज पर गाइड।">
+<link rel="canonical" href="https://masterprops.ai/hi/blog/">
+<link rel="alternate" hreflang="es" href="https://masterprops.ai/blog/">
+<link rel="alternate" hreflang="en" href="https://masterprops.ai/en/blog/">
+<link rel="alternate" hreflang="pt" href="https://masterprops.ai/pt/blog/">
+<link rel="alternate" hreflang="it" href="https://masterprops.ai/it/blog/">
+<link rel="alternate" hreflang="fr" href="https://masterprops.ai/fr/blog/">
+<link rel="alternate" hreflang="ru" href="https://masterprops.ai/ru/blog/">
+<link rel="alternate" hreflang="de" href="https://masterprops.ai/de/blog/">
+<link rel="alternate" hreflang="nl" href="https://masterprops.ai/nl/blog/">
+<link rel="alternate" hreflang="pl" href="https://masterprops.ai/pl/blog/">
+<link rel="alternate" hreflang="tr" href="https://masterprops.ai/tr/blog/">
+<link rel="alternate" hreflang="ar" href="https://masterprops.ai/ar/blog/">
+<link rel="alternate" hreflang="zh" href="https://masterprops.ai/zh/blog/">
+<link rel="alternate" hreflang="ja" href="https://masterprops.ai/ja/blog/">
+<link rel="alternate" hreflang="ko" href="https://masterprops.ai/ko/blog/">
+<link rel="alternate" hreflang="id" href="https://masterprops.ai/id/blog/">
+<link rel="alternate" hreflang="vi" href="https://masterprops.ai/vi/blog/">
+<link rel="alternate" hreflang="th" href="https://masterprops.ai/th/blog/">
+<link rel="alternate" hreflang="hi" href="https://masterprops.ai/hi/blog/">
+<link rel="alternate" hreflang="x-default" href="https://masterprops.ai/blog/">
+<meta property="og:title" content="MasterProps ब्लॉग — बेटिंग गाइड और शार्प ऑड्स">
+<meta property="og:description" content="गणितीय सोच के साथ बेट लगाना सीखें। शार्प ऑड्स, Pinnacle, Kelly Criterion, लंबे पार्ले और एज पर गाइड।">
+<meta property="og:url" content="https://masterprops.ai/hi/blog/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://masterprops.ai/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MasterProps ब्लॉग — शार्प ऑड्स और लॉन्ग-शॉट टिकट">
+<meta name="twitter:image" content="https://masterprops.ai/og-image.png">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#d4a520">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Orbitron:wght@700;900&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Blog", "name": "MasterProps ब्लॉग", "url": "https://masterprops.ai/hi/blog/", "publisher": {"@type": "Organization", "name": "MasterProps"}, "inLanguage": "hi"}</script>
+<link rel="stylesheet" href="/nav.css?v=2">
+<style>
+:root{--bg:#0a0a0f;--card:#111118;--gold:#d4a520;--gold-l:#f0c850;--gold-d:#a07d18;--text:#f0ece0;--text-s:#8a8578;--green:#22c55e;--red:#ef4444;--border:rgba(212,165,32,0.18);--pink:#ff335c}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;min-height:100vh}
+.container{max-width:780px;margin:0 auto;padding:36px 24px 80px}
+.crumb{font-size:.8rem;color:var(--text-s);margin-bottom:18px}
+.crumb a{color:var(--gold);text-decoration:none}
+.badge{display:inline-block;background:linear-gradient(135deg,var(--gold),var(--gold-l));color:#000;font-weight:800;font-size:.7rem;padding:4px 12px;border-radius:30px;letter-spacing:1px;text-transform:uppercase;margin-bottom:14px}
+h1{font-family:'Orbitron',sans-serif;font-size:2.2rem;font-weight:900;line-height:1.18;color:var(--text);margin-bottom:18px;letter-spacing:-.5px}
+.meta{display:flex;gap:16px;font-size:.82rem;color:var(--text-s);margin-bottom:30px;padding-bottom:24px;border-bottom:1px solid var(--border)}
+.hero{background:linear-gradient(135deg,rgba(212,165,32,0.08),rgba(212,165,32,0.02));border:1px solid var(--border);border-radius:16px;padding:24px;margin-bottom:28px;font-size:1.05rem}
+.hero b{color:var(--gold)}
+h2{font-family:'Poppins',sans-serif;font-size:1.5rem;font-weight:800;color:var(--text);margin-top:38px;margin-bottom:14px;line-height:1.3}
+h3{font-family:'Poppins',sans-serif;font-size:1.15rem;font-weight:700;color:var(--gold-l);margin-top:24px;margin-bottom:10px}
+p{margin-bottom:16px;font-size:1.02rem;color:#e8e4d8}
+ul,ol{margin:0 0 18px 22px}
+li{margin-bottom:8px;color:#e8e4d8}
+strong{color:var(--gold-l);font-weight:700}
+em{color:var(--text);font-style:normal;background:rgba(212,165,32,0.08);padding:1px 6px;border-radius:4px}
+blockquote{border-left:3px solid var(--gold);padding:8px 16px;margin:18px 0;background:rgba(212,165,32,0.05);color:var(--text-s);font-style:italic}
+table{width:100%;border-collapse:collapse;margin:18px 0;background:var(--card);border-radius:10px;overflow:hidden}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--border);font-size:.92rem}
+th{background:rgba(212,165,32,0.12);color:var(--gold);font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:.5px}
+td{color:#e8e4d8}
+.cta-box{background:linear-gradient(135deg,var(--card),rgba(212,165,32,0.04));border:1.5px solid var(--gold);border-radius:14px;padding:24px;margin:30px 0;text-align:center}
+.cta-box h3{font-family:'Orbitron',sans-serif;color:var(--gold);margin-top:0;font-size:1.2rem;margin-bottom:8px}
+.cta-box p{margin-bottom:14px;font-size:.95rem}
+.cta-btn{display:inline-block;background:linear-gradient(135deg,var(--gold),var(--gold-l));color:#000;font-weight:800;padding:12px 26px;border-radius:30px;text-decoration:none;font-size:.95rem;letter-spacing:.5px;transition:transform .2s}
+.cta-btn:hover{transform:scale(1.04)}
+.related{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px;margin-top:36px}
+.related h3{margin-top:0;color:var(--gold);font-family:'Orbitron',sans-serif;font-size:1rem;letter-spacing:.5px;text-transform:uppercase}
+.related-list{list-style:none;margin:0;padding:0}
+.related-list li{margin:8px 0;padding:0}
+.related-list a{color:#e8e4d8;text-decoration:none;font-size:.95rem;display:block;padding:6px 0;border-bottom:1px solid rgba(212,165,32,0.06);transition:color .2s}
+.related-list a:hover{color:var(--gold)}
+.related-list a::before{content:"→ ";color:var(--gold);font-weight:700}
+.footer{text-align:center;padding:30px 20px;color:var(--text-s);font-size:.85rem;border-top:1px solid var(--border);margin-top:50px}
+.footer a{color:var(--gold);text-decoration:none}
+@media(max-width:600px){h1{font-size:1.6rem}h2{font-size:1.25rem}.container{padding:24px 18px 60px}}
+
+.hero-blog{text-align:center;padding:50px 24px 36px;border-bottom:1px solid var(--border)}
+.hero-blog h1{font-family:'Orbitron',sans-serif;font-size:2.4rem;color:var(--gold);margin-bottom:14px}
+.hero-blog p{max-width:560px;margin:0 auto;color:var(--text-s);font-size:1.1rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;max-width:1100px;margin:32px auto;padding:0 24px}
+.card{position:relative;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:22px;transition:transform .2s,border-color .2s;cursor:pointer}
+.card:hover{transform:translateY(-3px);border-color:var(--gold)}
+.card-link{position:absolute;inset:0;z-index:1}
+.card-badge{display:inline-block;background:linear-gradient(135deg,var(--gold),var(--gold-l));color:#000;font-weight:800;font-size:.65rem;padding:3px 10px;border-radius:30px;letter-spacing:1px;margin-bottom:12px}
+.card-title{font-family:'Poppins',sans-serif;font-size:1.18rem;line-height:1.3;font-weight:800;margin-bottom:10px;color:var(--text)}
+.card-desc{font-size:.92rem;color:var(--text-s);margin-bottom:14px;line-height:1.55}
+.card-meta{font-size:.75rem;color:var(--text-s);opacity:.7;border-top:1px solid var(--border);padding-top:10px}
+
+/* a11y */
+.crumb a, .footer a, .container p a, .container li a, .hero-blog a { text-decoration: underline; }
+</style>
+<script src="/mp-pv.js" defer></script>
+<script src="/mp-chip.js?v=2" defer></script>
+<link rel="stylesheet" href="/blog/blog.css?v=7">
+</head>
+<body>
+<nav class="navbar" id="mp-nav">
+  <a class="logo" href="/hi/" aria-label="MasterProps">MASTERPROPS<span>.ai</span></a>
+  <div class="nav-links">
+    <a href="/hi/#billetes">टिकट</a>
+    <a href="/hi/blog/" class="active">ब्लॉग</a>
+    <a href="https://gambeta.ai">Gambeta</a>
+  </div>
+  <div class="lang-switcher" id="mp-langs"><a class="lang-flag" href="/blog/" hreflang="es" lang="es" title="Español"><img src="https://flagcdn.com/w40/ar.png" width="20" height="15" alt="Español"></a><a class="lang-flag" href="/en/blog/" hreflang="en" lang="en" title="English"><img src="https://flagcdn.com/w40/us.png" width="20" height="15" alt="English"></a><a class="lang-flag" href="/pt/blog/" hreflang="pt" lang="pt" title="Português"><img src="https://flagcdn.com/w40/br.png" width="20" height="15" alt="Português"></a><a class="lang-flag" href="/it/blog/" hreflang="it" lang="it" title="Italiano"><img src="https://flagcdn.com/w40/it.png" width="20" height="15" alt="Italiano"></a><a class="lang-flag" href="/fr/blog/" hreflang="fr" lang="fr" title="Français"><img src="https://flagcdn.com/w40/fr.png" width="20" height="15" alt="Français"></a><a class="lang-flag" href="/ru/blog/" hreflang="ru" lang="ru" title="Русский"><img src="https://flagcdn.com/w40/ru.png" width="20" height="15" alt="Русский"></a><a class="lang-flag" href="/de/blog/" hreflang="de" lang="de" title="Deutsch"><img src="https://flagcdn.com/w40/de.png" width="20" height="15" alt="Deutsch"></a><a class="lang-flag" href="/nl/blog/" hreflang="nl" lang="nl" title="Nederlands"><img src="https://flagcdn.com/w40/nl.png" width="20" height="15" alt="Nederlands"></a><a class="lang-flag" href="/pl/blog/" hreflang="pl" lang="pl" title="Polski"><img src="https://flagcdn.com/w40/pl.png" width="20" height="15" alt="Polski"></a><a class="lang-flag" href="/tr/blog/" hreflang="tr" lang="tr" title="Türkçe"><img src="https://flagcdn.com/w40/tr.png" width="20" height="15" alt="Türkçe"></a><a class="lang-flag" href="/ar/blog/" hreflang="ar" lang="ar" title="العربية"><img src="https://flagcdn.com/w40/sa.png" width="20" height="15" alt="العربية"></a><a class="lang-flag" href="/zh/blog/" hreflang="zh" lang="zh" title="简体中文"><img src="https://flagcdn.com/w40/cn.png" width="20" height="15" alt="简体中文"></a><a class="lang-flag" href="/ja/blog/" hreflang="ja" lang="ja" title="日本語"><img src="https://flagcdn.com/w40/jp.png" width="20" height="15" alt="日本語"></a><a class="lang-flag" href="/ko/blog/" hreflang="ko" lang="ko" title="한국어"><img src="https://flagcdn.com/w40/kr.png" width="20" height="15" alt="한국어"></a><a class="lang-flag" href="/id/blog/" hreflang="id" lang="id" title="Bahasa Indonesia"><img src="https://flagcdn.com/w40/id.png" width="20" height="15" alt="Bahasa Indonesia"></a><a class="lang-flag" href="/vi/blog/" hreflang="vi" lang="vi" title="Tiếng Việt"><img src="https://flagcdn.com/w40/vn.png" width="20" height="15" alt="Tiếng Việt"></a><a class="lang-flag" href="/th/blog/" hreflang="th" lang="th" title="ไทย"><img src="https://flagcdn.com/w40/th.png" width="20" height="15" alt="ไทย"></a><a class="lang-flag active" href="/hi/blog/" hreflang="hi" lang="hi" title="हिन्दी"><img src="https://flagcdn.com/w40/in.png" width="20" height="15" alt="हिन्दी"></a></div></nav>
+<main>
+<section class="hero-blog">
+<p class="bl-eyebrow">गाइड · टूल्स · जीत</p>
+<h1>MasterProps ब्लॉग</h1>
+<p>शार्प ऑड्स, गणितीय वैल्यू, लंबे पार्ले और Pinnacle पर टेक्निकल गाइड। प्रोफ़ेशनल की तरह बेट लगाना सीखें।</p>
+<div class="bl-buscar" role="search">
+<label for="bl-q" class="bl-sr">ब्लॉग में खोजें</label>
+<svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+<input id="bl-q" type="search" placeholder="खोजें: Kelly, Forebet, कैलकुलेटर…" autocomplete="off">
+</div>
+<p class="bl-n" id="bl-n" aria-live="polite"></p>
+</section>
+<section class="cards">
+<article class="card">
+<a href="/hi/blog/aciertos-de-hoy" class="card-link" aria-label="दिन की जीत (12 दिस॰ 2026)"></a>
+<div class="card-badge">दिन की जीत</div>
+<h2 class="card-title">दिन की जीत (12 दिस॰ 2026)</h2>
+<p class="card-desc">12 सेटल टिकटों में से 0 जीते और 1 सिर्फ़ एक नतीजे से चूके।</p>
+<div class="card-meta">⏱️ ~3 मिनट · 🔄 अपने-आप अपडेट होता है</div>
+</article>
+<article class="card">
+<a href="/hi/blog/aciertos-de-la-semana" class="card-link" aria-label="इस हफ़्ते की जीत"></a>
+<div class="card-badge">इस हफ़्ते की जीत</div>
+<h2 class="card-title">इस हफ़्ते की जीत</h2>
+<p class="card-desc">पिछले 7 दिन: 325 सेटल टिकटों में से 6 जीते और 27 सिर्फ़ एक नतीजे से चूके।</p>
+<div class="card-meta">⏱️ ~4 मिनट · 🔄 अपने-आप अपडेट होता है</div>
+</article>
+<article class="card">
+<a href="/hi/blog/calculadora-billete-largo-probabilidad-real" class="card-link" aria-label="लॉन्ग-शॉट टिकट कैलकुलेटर: कुल ऑड्स और जीतने की असली संभावना"></a>
+<div class="card-badge">टूल</div>
+<h2 class="card-title">लॉन्ग-शॉट टिकट कैलकुलेटर: कुल ऑड्स और जीतने की असली संभावना</h2>
+<p class="card-desc">डालें कि आपके टिकट में कितने सिलेक्शन हैं और किन ऑड्स पर: यह दिखाता है कि वह असल में कितनी बार जीतता है और बुकमेकर कितना रखता है।</p>
+<div class="card-meta">⏱️ ~4 मिनट · 🤖 MasterProps AI</div>
+</article>
+<article class="card">
+<a href="/hi/blog/prompts-chatgpt-para-armar-combinadas" class="card-link" aria-label="पार्ले बनाने के लिए ChatGPT के 7 प्रॉम्प्ट (और 3 रिक्वेस्ट जो काम नहीं आतीं)"></a>
+<div class="card-badge">AI प्रॉम्प्ट</div>
+<h2 class="card-title">पार्ले बनाने के लिए ChatGPT के 7 प्रॉम्प्ट (और 3 रिक्वेस्ट जो काम नहीं आतीं)</h2>
+<p class="card-desc">कॉपी करने के लिए तैयार सात प्रॉम्प्ट: ऑड्स को क्रम में लगाना, बुकमेकर का मार्जिन मापना, दोहराए गए सिलेक्शन पकड़ना और हारे हुए टिकट की समीक्षा करना।</p>
+<div class="card-meta">⏱️ ~6 मिनट · 🤖 MasterProps AI</div>
+</article>
+<article class="card">
+<a href="/hi/blog/como-usar-forebet-guia-por-pais" class="card-link" aria-label="Forebet कैसे इस्तेमाल करें: लैटिन अमेरिका और स्पेन के लिए देश-वार गाइड"></a>
+<div class="card-badge">FOREBET गाइड</div>
+<h2 class="card-title">Forebet कैसे इस्तेमाल करें: लैटिन अमेरिका और स्पेन के लिए देश-वार गाइड</h2>
+<p class="card-desc">Forebet के प्रेडिक्शन कैसे पढ़ें, उन्हें ऑड्स से कैसे मिलाएँ और अपने देश के हिसाब से कौन-सी लीग देखें। ग्यारह देश, एक ही गाइड में।</p>
+<div class="card-meta">⏱️ ~5 मिनट · 🤖 MasterProps AI</div>
+</article>
+<article class="card">
+<a href="/hi/blog/como-ganar-dinero-apuestas-deportivas-2026" class="card-link" aria-label="2026 में स्पोर्ट्स बेटिंग से पैसे कैसे कमाएँ: गणितीय तरीका"></a>
+<div class="card-badge">असली तरीका · लेवल 3</div>
+<h2 class="card-title">2026 में स्पोर्ट्स बेटिंग से पैसे कैसे कमाएँ: गणितीय तरीका</h2>
+<p class="card-desc">लंबे समय में बेटिंग से पैसा कमाने का इकलौता असली गणितीय तरीका। एज, वैल्यू बेटिंग और वैल्यू वाले पार्ले। खोखले वादे नहीं, सिर्फ़ आँकड़े।</p>
+<div class="card-meta">⏱️ ~8 मिनट · 🤖 MasterProps AI</div>
+</article>
+<article class="card">
+<a href="/hi/blog/apostar-y-ganar-metodo-matematico-real" class="card-link" aria-label="बेट लगाना और जीतना: वह गणितीय तरीका जो प्रो को शौक़िया बेटर से अलग करता है"></a>
+<div class="card-badge">प्रो तरीका · लेवल 3</div>
+<h2 class="card-title">बेट लगाना और जीतना: वह गणितीय तरीका जो प्रो को शौक़िया बेटर से अलग करता है</h2>
+<p class="card-desc">बेट लगाकर सच में पैसा कैसे कमाएँ: गणितीय एज, शार्प ऑड्स और बैंकरोल। लगातार कमाने वाले 5% का तरीका।</p>
+<div class="card-meta">⏱️ ~7 मिनट · 🤖 MasterProps AI</div>
+</article>
+<article class="card">
+<a href="/hi/blog/apuestas-rentables-2026-combinadas-valor" class="card-link" aria-label="2026 की सबसे फ़ायदेमंद बेट: गणितीय वैल्यू वाले पार्ले"></a>
+<div class="card-badge">विश्लेषण · लेवल 2</div>
+<h2 class="card-title">2026 की सबसे फ़ायदेमंद बेट: गणितीय वैल्यू वाले पार्ले</h2>
+<p class="card-desc">लंबे समय में कौन-सी बेट फ़ायदेमंद हैं: असली एज वाले पार्ले, वेरिफ़ाइड वैल्यू वाले लॉन्ग-शॉट टिकट, और बिना एज की सिंगल बेट आपको क्यों डुबोती हैं।</p>
+<div class="card-meta">⏱️ ~8 मिनट · 🤖 MasterProps AI</div>
+</article>
+<article class="card">
+<a href="/hi/blog/combinadas-que-pagan-mucho-armar-billete-largo" class="card-link" aria-label="बड़ा पेआउट देने वाले पार्ले: असली वैल्यू वाला लॉन्ग-शॉट टिकट कैसे बनाएँ"></a>
+<div class="card-badge">लॉन्ग-शॉट टिकट · लेवल 2</div>
+<h2 class="card-title">बड़ा पेआउट देने वाले पार्ले: असली वैल्यू वाला लॉन्ग-शॉट टिकट कैसे बनाएँ</h2>
+<p class="card-desc">असली गणितीय वैल्यू के साथ x10, x15, x20+ देने वाले पार्ले कैसे बनाएँ। ज़्यादा से ज़्यादा 3-4 पिक्स का नियम, हर लेग पर एज और शार्प ऑड्स।</p>
+<div class="card-meta">⏱️ ~7 मिनट · 🤖 MasterProps AI</div>
+</article>
+<article class="card">
+<a href="/hi/blog/metodos-ganar-apuestas-deportivas-ia" class="card-link" aria-label="AI के साथ स्पोर्ट्स बेटिंग में जीतने के तरीके (2026)"></a>
+<div class="card-badge">प्रो तरीके · लेवल 3</div>
+<h2 class="card-title">AI के साथ स्पोर्ट्स बेटिंग में जीतने के तरीके (2026)</h2>
+<p class="card-desc">AI के साथ बेटिंग से पैसा कमाने के 3 असली तरीके: वैल्यू बेटिंग, शार्प ऑड्स और एज वाले पार्ले। जीतने वाले 5% का तरीका।</p>
+<div class="card-meta">⏱️ ~8 मिनट · 🤖 MasterProps AI</div>
+</article>
+<article class="card">
+<a href="/hi/blog/apuestas-que-ganan-dinero-edge-real" class="card-link" aria-label="पैसा बनाने वाली बेट: असली एज का फ़ॉर्मूला"></a>
+<div class="card-badge">फ़ॉर्मूला · लेवल 2</div>
+<h2 class="card-title">पैसा बनाने वाली बेट: असली एज का फ़ॉर्मूला</h2>
+<p class="card-desc">कौन-सी बेट सच में पैसा बनाती हैं: वही जिनका पॉज़िटिव गणितीय एज शार्प ऑड्स से वेरिफ़ाई हुआ हो। गणित, राय नहीं।</p>
+<div class="card-meta">⏱️ ~7 मिनट · 🤖 MasterProps AI</div>
+</article>
+<article class="card">
+<a href="/hi/blog/que-es-billete-largo-parlay-2026" class="card-link" aria-label="लॉन्ग-शॉट टिकट क्या है? पार्ले की पूरी गाइड 2026"></a>
+<div class="card-badge">गाइड · लेवल 1</div>
+<h2 class="card-title">लॉन्ग-शॉट टिकट क्या है? पार्ले की पूरी गाइड 2026</h2>
+<p class="card-desc">जानें कि लॉन्ग-शॉट टिकट (पार्ले) क्या है, उसके ऑड्स कैसे निकलते हैं, कितने सिलेक्शन रखना ठीक है और पेआउट x100 से ऊपर क्यों जा सकता है। उदाहरणों के साथ 2026 गाइड।</p>
+<div class="card-meta">⏱️ ~6 मिनट · 🤖 MasterProps AI</div>
+</article>
+<article class="card">
+<a href="/hi/blog/pinnacle-vs-casas-latinas-sharp-odds" class="card-link" aria-label="Pinnacle बनाम लैटिन अमेरिकी बुकमेकर: इसके ऑड्स दुनिया भर में रेफ़रेंस क्यों हैं"></a>
+<div class="card-badge">गाइड · लेवल 2</div>
+<h2 class="card-title">Pinnacle बनाम लैटिन अमेरिकी बुकमेकर: इसके ऑड्स दुनिया भर में रेफ़रेंस क्यों हैं</h2>
+<p class="card-desc">Pinnacle का मार्जिन दुनिया में सबसे कम है और यह प्रोफ़ेशनल बेट स्वीकार करता है। जानें कि इसके शार्प ऑड्स को दूसरे लैटिन अमेरिकी बुकमेकरों में वैल्यू पकड़ने के लिए बेंचमार्क क्यों माना जाता है।</p>
+<div class="card-meta">⏱️ ~6 मिनट · 🤖 MasterProps AI</div>
+</article>
+<article class="card">
+<a href="/hi/blog/sharp-odds-como-identificarlas-aprovecharlas" class="card-link" aria-label="शार्प ऑड्स: वह डेटा जो प्रोफ़ेशनल को शौक़िया से अलग करता है"></a>
+<div class="card-badge">गाइड · लेवल 2</div>
+<h2 class="card-title">शार्प ऑड्स: वह डेटा जो प्रोफ़ेशनल को शौक़िया से अलग करता है</h2>
+<p class="card-desc">जानें कि शार्प ऑड्स क्या हैं, लाइन के अहम मूवमेंट कैसे पहचानें, और स्पोर्ट्स बेटिंग में इन्हें फ़ॉलो करना ही इकलौता असली गणितीय फ़ायदा क्यों है।</p>
+<div class="card-meta">⏱️ ~6 मिनट · 🤖 MasterProps AI</div>
+</article>
+<article class="card">
+<a href="/hi/blog/glosario-mercados-props-bets" class="card-link" aria-label="प्रॉप्स मार्केट की शब्दावली: हर बेटर के लिए ज़रूरी अनुवाद"></a>
+<div class="card-badge">शब्दावली</div>
+<h2 class="card-title">प्रॉप्स मार्केट की शब्दावली: हर बेटर के लिए ज़रूरी अनुवाद</h2>
+<p class="card-desc">प्रॉप्स मार्केट की पूरी डिक्शनरी (Over/Under, BTTS, anytime, asians, handicap)। हर एक के आँकड़ों वाले उदाहरण और कब किसका इस्तेमाल करें।</p>
+<div class="card-meta">⏱️ ~6 मिनट · 🤖 MasterProps AI</div>
+</article>
+<article class="card">
+<a href="/hi/blog/como-armar-combinada-x10-valor-matematico" class="card-link" aria-label="असली गणितीय वैल्यू वाला x10 पार्ले कैसे बनाएँ"></a>
+<div class="card-badge">रणनीति</div>
+<h2 class="card-title">असली गणितीय वैल्यू वाला x10 पार्ले कैसे बनाएँ</h2>
+<p class="card-desc">हर लेग पर पॉज़िटिव एज के साथ x10 पार्ले बनाने का स्टेप-बाय-स्टेप तरीका। सिलेक्शन कैसे चुनें, शार्प ऑड्स से कैसे जाँचें और बैंकरोल कैसे संभालें।</p>
+<div class="card-meta">⏱️ ~6 मिनट · 🤖 MasterProps AI</div>
+</article>
+<article class="card">
+<a href="/hi/blog/kelly-criterion-parlay-billetes-largos" class="card-link" aria-label="पार्ले पर Kelly Criterion: गणित के हिसाब से सबसे सही स्टेक का हिसाब"></a>
+<div class="card-badge">बैंकरोल</div>
+<h2 class="card-title">पार्ले पर Kelly Criterion: गणित के हिसाब से सबसे सही स्टेक का हिसाब</h2>
+<p class="card-desc">Kelly Criterion बताता है कि आपके एज के हिसाब से बैंकरोल का कितना हिस्सा लगाना सबसे सही है। पार्ले के लिए ढाला गया, आँकड़ों वाले उदाहरणों और सावधान &quot;फ़्रैक्शनल Kelly&quot; वर्ज़न के साथ।</p>
+<div class="card-meta">⏱️ ~6 मिनट · 🤖 MasterProps AI</div>
+</article>
+<article class="card">
+<a href="/hi/blog/edge-apuestas-deportivas-secreto-matematico" class="card-link" aria-label="स्पोर्ट्स बेटिंग में एज: जीतने का इकलौता गणितीय राज़"></a>
+<div class="card-badge">मुख्य कॉन्सेप्ट</div>
+<h2 class="card-title">स्पोर्ट्स बेटिंग में एज: जीतने का इकलौता गणितीय राज़</h2>
+<p class="card-desc">एज असली संभावना और ऑड्स की इम्प्लाइड संभावना का फ़र्क़ है। इसे कैसे निकालें, कैसे ढूँढें और यह लंबे समय में जीतने वालों को हारने वालों से अलग करने वाली इकलौती चीज़ क्यों है।</p>
+<div class="card-meta">⏱️ ~6 मिनट · 🤖 MasterProps AI</div>
+</article>
+<article class="card">
+<a href="/hi/blog/the-odds-api-vs-casas-cuando-conviene" class="card-link" aria-label="The Odds API बनाम सीधे बुकमेकर: कौन-सा टूल कब काम का है"></a>
+<div class="card-badge">टूल्स</div>
+<h2 class="card-title">The Odds API बनाम सीधे बुकमेकर: कौन-सा टूल कब काम का है</h2>
+<p class="card-desc">The Odds API इस्तेमाल करने और सीधे बुकमेकरों पर देखने की व्यावहारिक तुलना। कब कौन-सा बेहतर है, लागत, लेटेंसी और असली इस्तेमाल।</p>
+<div class="card-meta">⏱️ ~6 मिनट · 🤖 MasterProps AI</div>
+</article>
+
+<p class="bl-vacio" id="bl-vacio" hidden>इस शब्द वाला कोई लेख नहीं मिला। कोई और शब्द आज़माएँ (जैसे «पार्ले» या «ऑड्स»)।</p>
+</section>
+</main>
+<script>
+(function () {
+  var q = document.getElementById('bl-q'), n = document.getElementById('bl-n'), v = document.getElementById('bl-vacio');
+  var cards = [].slice.call(document.querySelectorAll('.cards .card'));
+  var norm = function (x) { return x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); };
+  var txt = cards.map(function (c) { return norm(c.textContent); });
+  function pintar() {
+    var t = norm(q.value.trim()), vis = 0;
+    cards.forEach(function (c, i) { var ok = !t || txt[i].indexOf(t) !== -1; c.hidden = !ok; if (ok) vis++; });
+    n.textContent = t ? (vis === 1 ? '1 लेख' : vis + ' लेख') + ' मिले: «' + q.value.trim() + '»' : cards.length + ' notas';
+    v.hidden = vis !== 0;
+  }
+  if (q && n) { q.addEventListener('input', pintar); pintar(); }
+})();
+</script>
+<div class="footer" role="contentinfo">
+<p><a href="/hi/">masterprops.ai</a> · AI के लॉन्ग-शॉट टिकट · अनुशासन से बेट लगाएँ · 18+ · <a href="/contacto">संपर्क</a> · <a href="/terminos">शर्तें</a></p>
+</div>
+<script>
+if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}))}
+</script>
+<script type="text/javascript">
+(function(c,l,a,r,i,t,y){
+  c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+  t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+  y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+})(window, document, "clarity", "script", "MP_CLARITY_PLACEHOLDER");
+</script>
+
+<style>
+#mp-leadpop{position:fixed;inset:0;background:rgba(10,10,15,0.88);display:none;align-items:center;justify-content:center;z-index:9998;backdrop-filter:blur(8px);animation:mpFadeIn .3s ease}
+#mp-leadpop.show{display:flex}
+@keyframes mpFadeIn{from{opacity:0}to{opacity:1}}
+@keyframes mpSlideUp{from{transform:translateY(20px);opacity:0}to{transform:translateY(0);opacity:1}}
+#mp-leadpop-card{background:linear-gradient(135deg,#111118,#1a1a25);border:1.5px solid #d4a520;border-radius:18px;padding:32px 26px;max-width:420px;width:92%;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,0.6);animation:mpSlideUp .35s ease;font-family:'Inter',sans-serif;position:relative}
+#mp-leadpop-close{position:absolute;top:10px;right:14px;background:none;border:none;color:#8a8578;font-size:1.4rem;cursor:pointer;line-height:1;padding:4px 8px;border-radius:6px;transition:color .2s}
+#mp-leadpop-close:hover{color:#d4a520}
+#mp-leadpop h3{font-family:'Orbitron',sans-serif;color:#d4a520;font-size:1.35rem;font-weight:900;margin-bottom:8px;letter-spacing:.5px}
+#mp-leadpop p{color:#e8e4d8;font-size:.95rem;margin-bottom:18px;line-height:1.55}
+#mp-leadpop input{width:100%;padding:13px 16px;border:1.5px solid rgba(212,165,32,0.3);background:rgba(0,0,0,0.4);color:#f0ece0;border-radius:10px;font-size:1rem;font-family:inherit;outline:none;transition:border-color .2s;margin-bottom:12px}
+#mp-leadpop input:focus{border-color:#d4a520}
+#mp-leadpop button.submit{width:100%;background:linear-gradient(135deg,#d4a520,#f0c850);color:#000;font-weight:800;padding:13px;border:none;border-radius:10px;font-size:1rem;cursor:pointer;font-family:inherit;letter-spacing:.5px;transition:transform .2s}
+#mp-leadpop button.submit:hover{transform:translateY(-2px)}
+#mp-leadpop button.submit:disabled{opacity:0.6;cursor:wait;transform:none}
+#mp-leadpop .small{font-size:.72rem;color:#8a8578;margin-top:14px;line-height:1.4}
+#mp-leadpop .ok{color:#22c55e;font-weight:700;margin-top:10px}
+#mp-leadpop .err{color:#ef4444;font-weight:700;margin-top:10px;font-size:.85rem}
+</style>
+<div id="mp-leadpop" role="dialog" aria-modal="true" aria-label="रोज़ के टिकट के लिए सब्सक्राइब करें">
+  <div id="mp-leadpop-card">
+    <button id="mp-leadpop-close" aria-label="बंद करें">×</button>
+    <h3>💰 टिकट सीधे आपके ईमेल में</h3>
+    <p>जब भी हम x10+ टिकट पब्लिश करेंगे, आपको बताएँगे। मुफ़्त, बिना स्पैम, 1 क्लिक में अनसब्सक्राइब।</p>
+    <form id="mp-leadpop-form" autocomplete="email">
+      <input type="email" name="email" placeholder="aap@email.com" required>
+      <button type="submit" class="submit">मुफ़्त टिकट पाएँ</button>
+    </form>
+    <div id="mp-leadpop-msg"></div>
+    <div class="small">सब्सक्राइब करके आप रोज़ ईमेल पाने के लिए सहमत होते हैं। 18+। ज़िम्मेदारी से बेट लगाएँ।</div>
+  </div>
+</div>
+
+<style>
+#mp-pushbanner{position:fixed;bottom:14px;left:14px;right:14px;max-width:480px;margin:0 auto;background:linear-gradient(135deg,#111118,#1a1a25);border:1px solid rgba(212,165,32,0.4);border-radius:14px;padding:14px 18px;display:none;align-items:center;gap:12px;z-index:9997;box-shadow:0 8px 28px rgba(0,0,0,0.5);font-family:'Inter',sans-serif;animation:mpSlideUp .4s ease}
+#mp-pushbanner.show{display:flex}
+#mp-pushbanner .pb-icon{font-size:1.6rem;flex-shrink:0}
+#mp-pushbanner .pb-text{flex:1;font-size:.85rem;color:#e8e4d8;line-height:1.4}
+#mp-pushbanner .pb-text b{color:#d4a520}
+#mp-pushbanner .pb-buttons{display:flex;gap:6px;flex-shrink:0}
+#mp-pushbanner button{padding:7px 12px;border:none;border-radius:8px;font-size:.78rem;font-weight:700;cursor:pointer;font-family:inherit;transition:transform .2s}
+#mp-pushbanner button.yes{background:#d4a520;color:#000}
+#mp-pushbanner button.no{background:rgba(255,255,255,0.08);color:#8a8578}
+#mp-pushbanner button:hover{transform:translateY(-1px)}
+@media(max-width:480px){#mp-pushbanner{flex-direction:column;text-align:center;padding:14px}#mp-pushbanner .pb-buttons{width:100%;justify-content:center}}
+</style>
+<div id="mp-pushbanner" role="dialog" aria-label="नोटिफ़िकेशन चालू करें">
+  <div class="pb-icon">🔔</div>
+  <div class="pb-text"><b>आपके फ़ोन पर अलर्ट</b><br>दिन का टिकट आते ही हम आपको बता देंगे।</div>
+  <div class="pb-buttons">
+    <button class="yes" id="mp-push-yes">हाँ</button>
+    <button class="no" id="mp-push-no">बाद में</button>
+  </div>
+</div>
+
+<script>
+(function() {
+  // ===== LEAD CAPTURE =====
+  var LS_LEAD_SHOWN = 'mp_lead_shown_v1';
+  var LS_LEAD_DONE = 'mp_lead_done_v1';
+  var LS_LEAD_LATER = 'mp_lead_later_v1';
+  var pop = document.getElementById('mp-leadpop');
+  var form = document.getElementById('mp-leadpop-form');
+  var msg = document.getElementById('mp-leadpop-msg');
+  var closeBtn = document.getElementById('mp-leadpop-close');
+
+  function showLead() {
+    if (localStorage.getItem(LS_LEAD_DONE)) return;
+    var later = parseInt(localStorage.getItem(LS_LEAD_LATER) || '0');
+    if (later && Date.now() - later < 7 * 24 * 3600 * 1000) return; // 7 días
+    pop.classList.add('show');
+    localStorage.setItem(LS_LEAD_SHOWN, String(Date.now()));
+    if (window.clarity) window.clarity('event', 'mp_lead_shown');
+  }
+  function hideLead(reason) {
+    pop.classList.remove('show');
+    if (reason === 'later') localStorage.setItem(LS_LEAD_LATER, String(Date.now()));
+    if (window.clarity) window.clarity('event', 'mp_lead_closed_' + (reason || 'x'));
+  }
+  closeBtn.addEventListener('click', function() { hideLead('later'); });
+  pop.addEventListener('click', function(e) { if (e.target === pop) hideLead('later'); });
+
+  form.addEventListener('submit', async function(e) {
+    e.preventDefault();
+    var email = form.email.value.trim().toLowerCase();
+    if (!email || email.indexOf('@') < 0) return;
+    var btn = form.querySelector('button.submit');
+    btn.disabled = true; btn.textContent = 'ENVIANDO...';
+    msg.innerHTML = '';
+    try {
+      var res = await fetch('https://api.accesoia.app/mp/subscribe', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: email, source: location.pathname || 'home' }),
+      });
+      var data = await res.json();
+      if (data.ok) {
+        msg.innerHTML = '<div class="ok">✓ Listo. Revisá tu inbox.</div>';
+        localStorage.setItem(LS_LEAD_DONE, '1');
+        if (window.clarity) window.clarity('event', 'mp_lead_converted');
+        setTimeout(function() { hideLead('done'); }, 2200);
+      } else {
+        msg.innerHTML = '<div class="err">Error: ' + (data.error || 'सेव नहीं हो सका') + '। फिर से कोशिश करें।</div>';
+        btn.disabled = false; btn.textContent = 'मुफ़्त टिकट पाएँ';
+      }
+    } catch (err) {
+      msg.innerHTML = '<div class="err">Sin conexión. Probá más tarde.</div>';
+      btn.disabled = false; btn.textContent = 'मुफ़्त टिकट पाएँ';
+    }
+  });
+
+  // Triggers: 25s en página + scroll 40%
+  var scrolled = false;
+  var SCROLL_THRESHOLD = 0.4;
+  function onScroll() {
+    if (scrolled) return;
+    var d = document.documentElement;
+    var ratio = (d.scrollTop + d.clientHeight) / d.scrollHeight;
+    if (ratio >= SCROLL_THRESHOLD) {
+      scrolled = true;
+      window.removeEventListener('scroll', onScroll);
+      setTimeout(showLead, 1200);
+    }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  setTimeout(function() {
+    if (!scrolled) showLead();
+  }, 25000);
+
+  // ===== PUSH NOTIFICATIONS =====
+  if (!('serviceWorker' in navigator) || !('PushManager' in window) || !('Notification' in window)) return;
+
+  var LS_PUSH_DONE = 'mp_push_done_v1';
+  var LS_PUSH_LATER = 'mp_push_later_v1';
+  var banner = document.getElementById('mp-pushbanner');
+  var btnYes = document.getElementById('mp-push-yes');
+  var btnNo = document.getElementById('mp-push-no');
+
+  // VAPID public key (compartida con Gambeta — mismo backend)
+  var VAPID_PUB = 'BEFve5dHpprXm4_8XprLJsyFz6yOHDAGPrEUtfMeuho9NPv_mxlgX6oKepYb0omlDprkieAH8lBRe91HRVkRN1s';
+  function b64ToUint8(b64) {
+    var pad = '='.repeat((4 - b64.length % 4) % 4);
+    var raw = atob((b64 + pad).replace(/-/g, '+').replace(/_/g, '/'));
+    var arr = new Uint8Array(raw.length);
+    for (var i = 0; i < raw.length; i++) arr[i] = raw.charCodeAt(i);
+    return arr;
+  }
+
+  function showPushBanner() {
+    if (localStorage.getItem(LS_PUSH_DONE)) return;
+    var later = parseInt(localStorage.getItem(LS_PUSH_LATER) || '0');
+    if (later && Date.now() - later < 7 * 24 * 3600 * 1000) return;
+    if (Notification.permission === 'denied') return;
+    banner.classList.add('show');
+    if (window.clarity) window.clarity('event', 'mp_push_banner_shown');
+  }
+  function hidePush() { banner.classList.remove('show'); }
+
+  btnNo.addEventListener('click', function() {
+    localStorage.setItem(LS_PUSH_LATER, String(Date.now()));
+    hidePush();
+    if (window.clarity) window.clarity('event', 'mp_push_later');
+  });
+
+  btnYes.addEventListener('click', async function() {
+    btnYes.disabled = true; btnYes.textContent = '...';
+    try {
+      var perm = await Notification.requestPermission();
+      if (perm !== 'granted') {
+        hidePush();
+        localStorage.setItem(LS_PUSH_LATER, String(Date.now()));
+        return;
+      }
+      var reg = await navigator.serviceWorker.ready;
+      var sub = await reg.pushManager.subscribe({
+        userVisibleOnly: true,
+        applicationServerKey: b64ToUint8(VAPID_PUB),
+      });
+      await fetch('https://api.accesoia.app/mp/push/subscribe', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(sub.toJSON()),
+      });
+      localStorage.setItem(LS_PUSH_DONE, '1');
+      hidePush();
+      if (window.clarity) window.clarity('event', 'mp_push_subscribed');
+    } catch (err) {
+      console.warn('[mp-push]', err);
+      hidePush();
+    }
+  });
+
+  // Mostrar después de 45s (no antes que el lead capture)
+  setTimeout(function() {
+    if (Notification.permission === 'default' && !localStorage.getItem(LS_PUSH_DONE)) {
+      showPushBanner();
+    }
+  }, 45000);
+})();
+</script>
+
+</body>
+</html>

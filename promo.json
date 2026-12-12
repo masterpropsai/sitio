@@ -1,0 +1,157 @@
+{
+ "dia": "2026-12-12",
+ "billetes": 90,
+ "niveles": {
+  "megalodon": 17,
+  "whale": 29,
+  "shark": 24,
+  "hunter": 20
+ },
+ "largo": {
+  "id": "WKD-M12",
+  "nivel": "megalodon",
+  "cuota": 2808.2,
+  "cupon": "L4ANQ",
+  "selecciones": [
+   {
+    "sel": "Gana Paderborn 07 o Empate",
+    "partido": "(ELV vs) Paderborn 07",
+    "liga": "Bundesliga",
+    "cuota": 1.49,
+    "fecha": "Dec 12 · 14:30"
+   },
+   {
+    "sel": "Gana Leeds o Empate",
+    "partido": "(LIV vs) Leeds",
+    "liga": "Premier League",
+    "cuota": 1.91,
+    "fecha": "Dec 12 · 15:00"
+   },
+   {
+    "sel": "Gana Martin Landaluce",
+    "partido": "(REI vs) Martin Landaluce",
+    "liga": "Next Generation",
+    "cuota": 1.47,
+    "fecha": "Dec 12 · 18:00"
+   },
+   {
+    "sel": "Gana RC Lens o Empate",
+    "partido": "(NIC vs) RC Lens",
+    "liga": "Ligue 1",
+    "cuota": 1.64,
+    "fecha": "Dec 12 · 19:45"
+   },
+   {
+    "sel": "Gana Stade Brestois 29",
+    "partido": "(TRO vs) Stade Brestois 29",
+    "liga": "Ligue 1",
+    "cuota": 1.81,
+    "fecha": "Dec 12 · 19:45"
+   },
+   {
+    "sel": "Gana Strasbourg",
+    "partido": "(ANG vs) Strasbourg",
+    "liga": "Ligue 1",
+    "cuota": 1.97,
+    "fecha": "Dec 12 · 19:45"
+   },
+   {
+    "sel": "Gana New England Revolution",
+    "partido": "(CHA vs) New England Revolution",
+    "liga": "MLS",
+    "cuota": 2.1,
+    "fecha": "Dec 12 · 23:30"
+   },
+   {
+    "sel": "Gana Ottawa Senators (con prórroga)",
+    "partido": "(EDM vs) Ottawa Senators",
+    "liga": "NHL",
+    "cuota": 1.7,
+    "fecha": "Dec 13 · 00:00"
+   },
+   {
+    "sel": "Gana Nashville Predators (con prórroga)",
+    "partido": "(SEA vs) Nashville Predators",
+    "liga": "NHL",
+    "cuota": 1.63,
+    "fecha": "Dec 13 · 03:00"
+   },
+   {
+    "sel": "Gana Bayern Múnich",
+    "partido": "(TSG vs) Bayern Múnich",
+    "liga": "Bundesliga",
+    "cuota": 1.87,
+    "fecha": "Dec 13 · 16:30"
+   },
+   {
+    "sel": "Gana Aston Villa",
+    "partido": "(COV vs) Aston Villa",
+    "liga": "Premier League",
+    "cuota": 2.1,
+    "fecha": "Dec 13 · 16:30"
+   },
+   {
+    "sel": "Gana Fiorentina",
+    "partido": "(PAR vs) Fiorentina",
+    "liga": "Serie A",
+    "cuota": 1.65,
+    "fecha": "Dec 13 · 17:00"
+   },
+   {
+    "sel": "Gana Olympique de Marseille o Empate",
+    "partido": "(LYO vs) Olympique de Marseille",
+    "liga": "Ligue 1",
+    "cuota": 1.72,
+    "fecha": "Dec 13 · 19:45"
+   },
+   {
+    "sel": "Gana Brisbane Roar o Empate",
+    "partido": "(ADE vs) Brisbane Roar",
+    "liga": "A League",
+    "cuota": 1.77,
+    "fecha": "Dec 15 · 08:30"
+   }
+  ],
+  "inicio": "2026-12-12T14:30:00Z"
+ },
+ "corto": {
+  "id": "SUN-H4",
+  "nivel": "hunter",
+  "cuota": 11.3,
+  "cupon": "V3CNQ",
+  "selecciones": [
+   {
+    "sel": "Gana Roma",
+    "partido": "(LAZ vs) Roma",
+    "liga": "Serie A",
+    "cuota": 2.12,
+    "fecha": "Dec 13 · 11:30"
+   },
+   {
+    "sel": "Gana Bayern Múnich",
+    "partido": "(TSG vs) Bayern Múnich",
+    "liga": "Bundesliga",
+    "cuota": 1.87,
+    "fecha": "Dec 13 · 16:30"
+   },
+   {
+    "sel": "Gana Fiorentina",
+    "partido": "(PAR vs) Fiorentina",
+    "liga": "Serie A",
+    "cuota": 1.65,
+    "fecha": "Dec 13 · 17:00"
+   },
+   {
+    "sel": "Gana Olympique de Marseille o Empate",
+    "partido": "(LYO vs) Olympique de Marseille",
+    "liga": "Ligue 1",
+    "cuota": 1.72,
+    "fecha": "Dec 13 · 19:45"
+   }
+  ],
+  "inicio": "2026-12-13T11:30:00Z"
+ },
+ "url": "https://masterprops.ai/",
+ "jugable": true,
+ "generado": "2026-12-12T09:10:04Z"
+}

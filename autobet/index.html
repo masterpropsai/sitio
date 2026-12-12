@@ -1,0 +1,1424 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<meta name="robots" content="noindex,nofollow"/>
+<meta name="description" content="AutoBet: estrategias automáticas de apuestas en vivo."/>
+<meta name="theme-color" content="#07110C"/>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%2307110C'/%3E%3Cpath fill='%23F5C451' d='M13.5 2 4 13.5h6L8.5 22 20 9.5h-6.5z'/%3E%3C/svg%3E"/>
+<title>AutoBet</title>
+<style>
+@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url('fonts/inter-latin.woff2') format('woff2')}
+@font-face{font-family:'Geist Mono';font-style:normal;font-weight:100 900;font-display:swap;src:url('fonts/geist-mono-latin.woff2') format('woff2')}
+:root{--fondo:#07110C;--panel:#101D18;--panel2:#0B1712;--line:rgba(255,255,255,.08);--texto:#F2F7F4;--tx2:#C3D4CB;--muted:#A9BDB3;--verde:#3BD98A;--gb:#5BE39C;--gbd:#2E8B57;--gold:#F5C451;--gold2:#D9A93A;--loss:#F97066;--goldline:rgba(245,196,81,.3)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--fondo);color:var(--texto);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;font-size:16px;line-height:1.5}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:6px}
+.mono{font-family:'Geist Mono',ui-monospace,Menlo,monospace;font-variant-numeric:tabular-nums}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- menú ---------- */
+.top{position:sticky;top:0;z-index:20;background:rgba(7,17,12,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:28px;height:64px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:19px;letter-spacing:-.01em;text-decoration:none}
+.logo svg{width:22px;height:22px}
+.logo b{color:var(--gold);font-weight:800}
+.nav{display:flex;gap:22px;flex:1}
+.nav a{text-decoration:none;color:var(--tx2);font-size:15px;font-weight:500;padding:8px 0}
+.nav a:hover,.nav a[aria-current]{color:var(--texto)}
+.nav a[aria-current]{box-shadow:inset 0 -2px 0 var(--gold)}
+.acc{display:flex;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:transparent;font-weight:600;font-size:15px;cursor:pointer;text-decoration:none;white-space:nowrap}
+.btn:hover{border-color:rgba(255,255,255,.22)}
+.btn.oro{background:linear-gradient(180deg,var(--gold),var(--gold2));border-color:var(--gold2);color:#1A1303}
+.btn.oro:hover{filter:brightness(1.06)}
+.btn.oro-l{border-color:var(--gold);color:var(--gold)}
+.btn.oro-l:hover{background:rgba(245,196,81,.1)}
+.btn.verde-l{border-color:var(--gbd);color:var(--gb)}
+.btn.verde-l:hover{background:rgba(59,217,138,.1)}
+.burger{display:none;margin-left:auto;width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:transparent;cursor:pointer;align-items:center;justify-content:center}
+.burger svg{width:22px;height:22px}
+
+/* ---------- hero ---------- */
+.hero{background:radial-gradient(ellipse 70% 60% at 50% -10%,rgba(245,196,81,.16),transparent 62%),radial-gradient(900px 520px at 72% 45%,#0B3A22 0%,#041009 62%,#020805 100%);border-bottom:1px solid var(--goldline);padding:44px 0 40px}
+.autor{display:flex;align-items:center;gap:20px}
+.avatar{flex:none;width:96px;height:96px;border-radius:18px;border:1px solid var(--goldline);background:linear-gradient(145deg,#1A2A1F,#0B1712);display:flex;align-items:center;justify-content:center}
+.avatar svg{width:44px;height:44px}
+.hero h1{margin:0;font-size:44px;line-height:1.05;letter-spacing:-.02em;font-weight:800}
+.hero .sub{margin:6px 0 0;color:var(--gold);font-size:24px;font-weight:600}
+.cifras{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.cifra{background:rgba(11,23,18,.78);border:1px solid var(--line);border-radius:14px;padding:14px 20px;min-width:150px}
+.cifra .n{font-size:26px;font-weight:600;color:var(--texto);line-height:1.1}
+.cifra .n.oro{color:var(--gold)}
+.cifra .l{font-size:13px;color:var(--muted);margin-top:4px}
+.aviso{margin-top:24px;background:rgba(16,29,24,.9);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:12px;padding:14px 18px;color:var(--tx2);font-size:14.5px}
+
+/* ---------- panel ---------- */
+main{padding:28px 0 96px}
+.panel{background:var(--panel2);border:1px solid var(--line);border-radius:22px;padding:22px 28px 10px}
+.barra{display:flex;flex-wrap:wrap;align-items:center;gap:16px;border-bottom:1px solid var(--line);padding-bottom:14px}
+.tabs{display:flex;gap:6px;flex:1;min-width:0;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;min-height:44px;padding:0 14px;border:0;background:transparent;color:var(--muted);font-size:17px;font-weight:600;cursor:pointer;border-radius:8px;position:relative}
+.tab:hover{color:var(--texto)}
+.tab[aria-selected=true]{color:var(--texto)}
+.tab[aria-selected=true]::after{content:"";position:absolute;left:14px;right:14px;bottom:2px;height:2px;border-radius:2px;background:var(--gold)}
+.filtros{display:flex;flex-wrap:wrap;gap:10px}
+.campo{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;background:var(--panel);border:1px solid var(--line);border-radius:10px}
+.campo:focus-within{border-color:var(--goldline)}
+.campo svg{width:16px;height:16px;flex:none;color:var(--muted)}
+.campo input{background:transparent;border:0;outline:0;width:170px;min-height:42px}
+.campo input::placeholder{color:var(--muted);opacity:1}
+.campo label{color:var(--tx2);font-size:14px;white-space:nowrap}
+.campo select{background:transparent;border:0;outline:0;min-height:42px;font-weight:600;cursor:pointer;padding-right:4px}
+.campo select option{background:#101D18;color:#F2F7F4}
+
+table{width:100%;border-collapse:collapse}
+thead th{text-align:left;font-weight:500;font-size:14px;color:var(--muted);padding:14px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+thead th button{background:transparent;border:0;padding:6px 0;min-height:24px;color:inherit;font-weight:inherit;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+thead th button:hover{color:var(--texto)}
+thead th button svg{width:10px;height:14px;opacity:.7}
+thead th[aria-sort=ascending] button svg .up,thead th[aria-sort=descending] button svg .dn{fill:var(--gold)}
+tbody td{padding:20px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover{background:rgba(245,196,81,.035)}
+.est{display:flex;align-items:center;gap:14px;min-width:0}
+.ico{flex:none;width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,var(--gold),var(--gold2));color:#1A1303;font-weight:800;font-size:15px}
+.ico.libre{background:linear-gradient(180deg,#5BE39C,#2E8B57);color:#04140B}
+.est .nom{font-size:17px;font-weight:600;display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.chip{display:inline-block;font-size:12px;font-weight:600;line-height:1;padding:4px 7px;border-radius:5px;background:rgba(255,255,255,.08);color:var(--tx2)}
+.chip.v{background:rgba(59,217,138,.14);color:var(--gb)}
+.chip.r{background:rgba(249,112,102,.14);color:#FFA198}
+.chip.o{background:rgba(245,196,81,.14);color:var(--gold)}
+.est .tipo{margin-top:6px}
+.num{font-size:18px;font-weight:500}
+.pos{color:var(--verde)}.neg{color:var(--loss)}
+.txt{font-size:15px;color:var(--texto);display:block;max-width:250px}.txt .s1{display:block;color:var(--tx2)}.txt .s2{display:block;font-weight:600}
+.ico{font-size:12px;letter-spacing:.02em}.tab .chip{margin-left:4px;vertical-align:2px}
+td.cta{text-align:right;white-space:nowrap}
+td.cta .btn{min-width:150px;min-height:44px}
+.btn svg{width:16px;height:16px}
+.vacio{padding:48px 10px;text-align:center;color:var(--muted)}
+.pie-tabla{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;padding:14px 10px 12px;color:var(--muted);font-size:13.5px;border-top:1px solid var(--line)}
+.ejemplo{color:var(--gold)}
+
+/* ---------- cómo funciona ---------- */
+.como{margin-top:56px}
+.badge{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--gb);border:1px solid var(--gbd);border-radius:999px;padding:5px 12px}
+.como h2{font-size:40px;line-height:1.1;letter-spacing:-.02em;margin:14px 0 8px;font-weight:800}
+.como .baj{color:var(--tx2);max-width:640px;margin:0 0 26px}
+.pasos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.paso{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}
+.paso .n{color:var(--gold);font-size:28px;font-weight:600}
+.paso h3{margin:8px 0 6px;font-size:19px}
+.paso p{margin:0;color:var(--tx2);font-size:15px}
+.final{margin-top:40px;border:1px solid var(--goldline);border-radius:18px;padding:26px 28px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;background:radial-gradient(ellipse 60% 120% at 0% 0%,rgba(245,196,81,.12),transparent 60%),var(--panel)}
+.final p{margin:0;font-size:20px;font-weight:600}
+.final span{display:block;color:var(--tx2);font-size:15px;font-weight:400;margin-top:2px}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:13.5px}
+
+/* ---------- diálogo ---------- */
+dialog{width:min(520px,calc(100vw - 32px));background:var(--panel);color:var(--texto);border:1px solid var(--goldline);border-radius:18px;padding:0}
+dialog::backdrop{background:rgba(2,8,5,.78)}
+.dg{padding:24px}
+.dg h2{margin:0 0 4px;font-size:24px;letter-spacing:-.01em}
+.dg .tp{color:var(--muted);font-size:14px;margin:0 0 16px}
+.dg dl{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 16px}
+.dg dl div{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.dg dt{font-size:12.5px;color:var(--muted)}
+.dg dd{margin:2px 0 0;font-size:16px}
+.dg pre{margin:0 0 16px;background:#06100B;border:1px solid var(--line);border-radius:10px;padding:14px;font-size:13.5px;white-space:pre-wrap;word-break:break-word;color:var(--tx2)}
+.dg .candado{display:flex;gap:12px;align-items:flex-start;background:rgba(245,196,81,.08);border:1px solid var(--goldline);border-radius:10px;padding:14px;margin:0 0 16px;color:var(--tx2);font-size:15px}
+.dg .candado svg{width:20px;height:20px;flex:none;color:var(--gold);margin-top:2px}
+.dg .acciones{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+.dg .acciones .btn{min-height:44px}
+.ok{color:var(--gb);font-size:14px;min-height:21px;margin:0 0 8px;text-align:right}
+/* ---------- cuenta ---------- */
+.nav-b{display:none}
+.cta-f label{display:block;font-size:14px;color:var(--tx2);margin:0 0 6px}
+.cta-f input{width:100%;min-height:48px;padding:0 14px;border-radius:10px;border:1px solid rgba(255,255,255,.22);background:#06100B;color:var(--texto);font:inherit;font-size:16px;margin:0 0 14px}
+.cta-f input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.cta-msg{min-height:22px;font-size:14.5px;color:var(--tx2);margin:0 0 12px}
+.cta-msg.bien{color:var(--gb)}
+.cta-msg.mal{color:#FFA198}
+.cta-quien{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:0 0 16px;font-size:15px;color:var(--tx2);word-break:break-all}
+.cta-quien b{color:var(--texto)}
+.sen .ap{font-weight:600;color:var(--texto)}
+.sen .lg{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+.sen h3{margin:26px 0 10px;font-size:18px;letter-spacing:-.01em}
+.sen h3:first-of-type{margin-top:0}
+.sen .panel+h3{margin-top:26px}
+
+/* ---------- vivo / futurista ---------- */
+body{background-image:linear-gradient(rgba(245,196,81,.032) 1px,transparent 1px),linear-gradient(90deg,rgba(245,196,81,.032) 1px,transparent 1px);background-size:44px 44px}
+.pt{display:inline-block;flex:none;width:8px;height:8px;border-radius:50%;background:var(--verde);animation:pulso 1.6s infinite}
+@keyframes pulso{0%{box-shadow:0 0 0 0 rgba(59,217,138,.65)}70%{box-shadow:0 0 0 9px rgba(59,217,138,0)}100%{box-shadow:0 0 0 0 rgba(59,217,138,0)}}
+.cinta{border-bottom:1px solid var(--goldline);background:#050D09;overflow:hidden;white-space:nowrap}
+.cinta .pista{display:inline-flex;animation:corre 40s linear infinite}
+.cinta .g{display:inline-flex;align-items:center;gap:44px;padding:9px 44px 9px 0;font-size:12.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--tx2)}
+.cinta .g span{display:inline-flex;align-items:center;gap:8px}
+.cinta b{color:var(--gold);font-weight:700}
+@keyframes corre{to{transform:translateX(-50%)}}
+.vivo{position:relative;margin-bottom:22px;border:1px solid rgba(59,217,138,.4);border-radius:22px;padding:22px 28px;background:radial-gradient(ellipse 50% 140% at 0% 50%,rgba(59,217,138,.13),transparent 62%),radial-gradient(ellipse 40% 120% at 100% 0%,rgba(245,196,81,.1),transparent 60%),var(--panel2);box-shadow:0 0 44px rgba(59,217,138,.08)}
+.v-cab{display:flex;align-items:center;gap:22px}
+.v-cab>div:nth-child(2){flex:1;min-width:0}
+.radar{position:relative;width:72px;height:72px;flex:none;border-radius:50%;background:radial-gradient(circle,#3BD98A 0 5px,rgba(59,217,138,.18) 6px 14px,transparent 15px)}
+.radar i{position:absolute;inset:0;border-radius:50%;border:1px solid var(--verde);opacity:0;animation:onda 2.4s ease-out infinite}
+.radar i:nth-child(2){animation-delay:.8s}.radar i:nth-child(3){animation-delay:1.6s}
+@keyframes onda{0%{transform:scale(.15);opacity:.9}100%{transform:scale(1);opacity:0}}
+.v-et{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--gb)}
+.vivo h2{margin:6px 0 2px;font-size:32px;line-height:1.1;letter-spacing:-.02em;font-weight:800}
+.vivo p{margin:0;color:var(--tx2);font-size:15.5px}
+.reloj{flex:none;text-align:right;font-size:26px;font-weight:500;color:var(--gold);line-height:1.1}
+.reloj small{display:block;font-size:11.5px;letter-spacing:.1em;color:var(--muted);font-family:Inter,sans-serif;text-transform:uppercase;margin-top:4px}
+.v-lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.v-lista:not(:empty){margin-top:18px}
+.v-ent{border:1px solid rgba(59,217,138,.45);border-radius:14px;padding:14px 16px;background:rgba(7,17,12,.72);animation:entra .5s ease-out}
+@keyframes entra{from{opacity:0;transform:translateY(8px)}}
+.v-ent .et{display:flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--gb)}
+.v-ent .par{font-size:18px;font-weight:700;margin-top:6px;overflow-wrap:break-word}
+.v-ent .li{font-size:13.5px;color:var(--muted)}
+.v-ent .me{margin-top:8px;font-size:15.5px;font-weight:600;color:var(--gold)}
+.alerta{position:fixed;left:16px;right:16px;bottom:16px;z-index:30;max-width:720px;margin:0 auto;display:flex;align-items:center;gap:12px;padding:12px 16px;border-radius:14px;border:1px solid rgba(59,217,138,.55);background:#0B1712;box-shadow:0 10px 40px rgba(0,0,0,.6),0 0 30px rgba(59,217,138,.18);font-size:15px}
+.alerta[hidden]{display:none}
+.alerta .tx{flex:1;min-width:0}
+.alerta .tx b{color:var(--gb)}
+.alerta .btn{min-height:40px}
+.panel{position:relative;overflow:hidden;border-color:var(--goldline);box-shadow:0 0 44px rgba(245,196,81,.06)}
+.panel::before{content:"";position:absolute;top:0;left:-40%;width:40%;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);animation:barre 4.5s linear infinite}
+@keyframes barre{to{left:100%}}
+.ico{position:relative}
+.ico::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:1.5px solid transparent;border-top-color:var(--gold);border-right-color:rgba(245,196,81,.35);animation:gira 2.6s linear infinite}
+.ico.libre::after{border-top-color:var(--verde);border-right-color:rgba(59,217,138,.35)}
+@keyframes gira{to{transform:rotate(360deg)}}
+.estado{display:flex;align-items:center;gap:8px;margin-top:8px;font-size:11.5px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--gb)}
+.btn.oro-l{box-shadow:0 0 16px rgba(245,196,81,.14)}
+.btn.verde-l{box-shadow:0 0 16px rgba(59,217,138,.16)}
+tbody tr{transition:background .2s}
+@media (max-width:900px){
+  .vivo{padding:18px 16px;border-radius:18px}
+  .v-cab{flex-wrap:wrap;gap:14px}
+  .radar{width:52px;height:52px}
+  .vivo h2{font-size:26px}
+  .reloj{flex:1 1 100%;text-align:left;font-size:20px}
+  .reloj small{display:inline;margin-left:8px}
+  .alerta{flex-wrap:wrap}
+}
+/* el brillo del hover llega de borde a borde del panel */
+.panel{padding-left:0;padding-right:0}
+.barra,.pie-tabla{margin-left:28px;margin-right:28px}
+.pie-tabla{padding-left:0;padding-right:0}
+thead th:first-child,tbody td:first-child{padding-left:28px}
+thead th:last-child,tbody td:last-child{padding-right:28px}
+tbody tr:hover{background:linear-gradient(90deg,rgba(245,196,81,.13),rgba(245,196,81,.04) 55%,rgba(245,196,81,.09))}
+@media (max-width:1140px){
+  .barra,.pie-tabla{margin-left:16px;margin-right:16px}
+  tbody tr{padding:18px 16px}
+  tbody td:first-child,tbody td:last-child{padding-left:0;padding-right:0}
+}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}}
+
+/* ---------- HUD ---------- */
+.hero h1{background:linear-gradient(180deg,#FFFFFF 20%,#F5C451 130%);-webkit-background-clip:text;background-clip:text;color:transparent}
+thead th{font-family:'Geist Mono',ui-monospace,monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+.cifra{position:relative;border-color:rgba(245,196,81,.22)}
+.cifra::before,.vivo::after,.paso::before{content:"";position:absolute;top:-1px;left:-1px;width:16px;height:16px;border-top:2px solid var(--gold);border-left:2px solid var(--gold);border-top-left-radius:inherit;pointer-events:none}
+.paso{position:relative}
+.vivo::after{border-color:var(--verde);width:22px;height:22px}
+.hoy{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.hoy.si{color:var(--gb)}.hoy.no{color:var(--muted)}.hoy.esc{color:var(--gold)}
+.barras{display:inline-flex;align-items:flex-end;gap:2px;height:14px}
+.barras i{width:3px;background:var(--gold);border-radius:1px;animation:eq 1.1s ease-in-out infinite}
+.barras i:nth-child(1){height:40%}.barras i:nth-child(2){height:100%;animation-delay:.15s}.barras i:nth-child(3){height:60%;animation-delay:.3s}.barras i:nth-child(4){height:85%;animation-delay:.45s}
+@keyframes eq{50%{transform:scaleY(.3)}}
+.barras i{transform-origin:bottom}
+tbody tr{position:relative}
+tbody tr:hover{background:linear-gradient(90deg,rgba(245,196,81,.08),transparent 60%)}
+.num{text-shadow:0 0 18px rgba(245,196,81,.12)}
+
+/* ---------- pelotas ---------- */
+.ico{width:54px;height:54px;color:var(--gold);background:radial-gradient(circle at 32% 24%,rgba(255,236,170,.55),rgba(245,196,81,.16) 42%,#06100B 80%);border:1px solid rgba(245,196,81,.6);box-shadow:0 0 22px rgba(245,196,81,.38),inset 0 -8px 14px rgba(0,0,0,.55),inset 0 0 12px rgba(245,196,81,.2)}
+.ico.libre{color:var(--verde);background:radial-gradient(circle at 32% 24%,rgba(190,255,220,.5),rgba(59,217,138,.16) 42%,#06100B 80%);border-color:rgba(59,217,138,.6);box-shadow:0 0 22px rgba(59,217,138,.38),inset 0 -8px 14px rgba(0,0,0,.55),inset 0 0 12px rgba(59,217,138,.2)}
+.ico svg{position:absolute;inset:0;width:100%;height:100%;border-radius:50%;filter:drop-shadow(0 0 2.5px currentColor)}
+.ico::after{inset:-6px}
+
+.ico,.ico.libre{background:none;border:0}
+.ico{box-shadow:0 0 22px rgba(245,196,81,.45),0 6px 12px rgba(0,0,0,.6)}
+.ico.libre{box-shadow:0 0 22px rgba(59,217,138,.5),0 6px 12px rgba(0,0,0,.6)}
+.ico svg{filter:none}
+
+/* ---------- celular ---------- */
+@media (max-width:900px){
+  .nav,.acc{display:none}
+  .burger{display:inline-flex}
+  .top.abierto .nav{display:flex;flex-direction:column;gap:0;position:absolute;left:0;right:0;top:64px;background:#07110C;border-bottom:1px solid var(--line);padding:8px 20px 16px}
+  .top.abierto .nav a{padding:13px 0;font-size:17px;border-bottom:1px solid var(--line);box-shadow:none}
+  .top.abierto .nav .nav-b{display:block;width:100%;text-align:left;padding:13px 0;font:inherit;font-size:17px;font-weight:600;color:var(--gold);background:none;border:0;cursor:pointer}
+  .hero{padding:28px 0}
+  .avatar{width:72px;height:72px;border-radius:14px}.avatar svg{width:34px;height:34px}
+  .hero h1{font-size:32px}.hero .sub{font-size:19px}
+  .cifra{flex:1 1 calc(50% - 6px);min-width:0;padding:12px 14px}.cifra .n{font-size:22px}
+  .como h2{font-size:30px}
+  .pasos{grid-template-columns:1fr}
+  .final{padding:20px}
+  .final .btn{width:100%;min-height:48px}
+  .dg dl{grid-template-columns:1fr}
+}
+@media (max-width:1140px){
+  .panel{padding:14px 14px 4px;border-radius:18px}
+  .barra{gap:12px}
+  .tabs{flex:1 1 100%}
+  .filtros{flex:1 1 100%}
+  .campo{flex:1 1 calc(50% - 5px);min-width:0}
+  .campo.busca{flex:1 1 100%}
+  .campo input{width:100%}
+  .campo select{flex:1;min-width:0}
+  table,tbody,tr,td{display:block}
+  thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  tbody tr{display:grid;grid-template-columns:1fr 1fr;gap:12px 14px;padding:18px 2px;border-bottom:1px solid var(--line)}
+  tbody tr:last-child{border-bottom:0}
+  tbody td{padding:0;border:0}
+  tbody td:first-child,td.cta,tbody td:nth-child(5),tbody td:nth-child(6){grid-column:1/-1}
+  .txt{max-width:none}
+  tbody td[data-l]::before{content:attr(data-l);display:block;font-size:12.5px;color:var(--muted);margin-bottom:2px}
+  td.cta .btn{width:100%}
+  .num{font-size:17px}
+}
+@media (max-width:560px){.campo{flex:1 1 100%}}
+@media (min-width:561px) and (max-width:1140px){
+  tbody tr{grid-template-columns:repeat(3,1fr)}
+  td.cta .btn{width:auto;min-width:220px}
+  td.cta{text-align:left}
+}
+@media (max-width:1140px){
+  .panel{padding-left:0;padding-right:0}
+  tbody tr{padding:18px 16px}
+}
+.cifras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:720px}
+.cifra{min-width:0;flex:none}
+@media (max-width:560px){.cifras{gap:8px}.cifra{padding:12px 12px}.cifra .n{font-size:22px}.cifra .l{font-size:12px;line-height:1.3}}
+/* ---------- máquina de dinero ---------- */
+.hero{position:relative;overflow:hidden}
+.hero .wrap{position:relative;z-index:1}
+.lluvia{position:absolute;inset:0;pointer-events:none}
+.lluvia span{position:absolute;top:-40px;font-family:'Geist Mono',monospace;font-weight:600;color:var(--gold);opacity:0;text-shadow:0 0 12px rgba(245,196,81,.7);animation:cae 11s linear infinite}
+@keyframes cae{0%{transform:translateY(0);opacity:0}12%{opacity:.34}80%{opacity:.22}100%{transform:translateY(560px);opacity:0}}
+.hero .sub{max-width:640px;line-height:1.3}
+.maq{position:relative;display:grid;grid-template-columns:repeat(3,1fr);max-width:720px;margin:26px 0 0;padding:0;list-style:none}
+.maq::before{content:"";position:absolute;top:8px;left:16.66%;right:16.66%;height:2px;background:linear-gradient(90deg,rgba(245,196,81,.25),rgba(245,196,81,.7),rgba(59,217,138,.8))}
+.maq li{position:relative;z-index:1;text-align:center;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--tx2)}
+.maq li::before{content:"";display:block;width:18px;height:18px;margin:0 auto 10px;border-radius:50%;background:#07110C;border:2px solid var(--gold);box-shadow:0 0 14px rgba(245,196,81,.7)}
+.maq li:nth-child(3){color:var(--gb)}
+.maq li:nth-child(3)::before{border-color:var(--verde);background:var(--verde);box-shadow:0 0 18px rgba(59,217,138,.9)}
+.maq i{position:absolute;top:2px;left:16.66%;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#FFF6D0,#F5C451 55%,#9A6A12);box-shadow:0 0 10px rgba(245,196,81,.8);animation:viaja 3.6s linear infinite}
+.maq i:nth-of-type(2){animation-delay:-1.2s}.maq i:nth-of-type(3){animation-delay:-2.4s}
+@keyframes viaja{0%{left:16.66%;opacity:0}10%{opacity:1}90%{opacity:1}100%{left:83.33%;opacity:0}}
+.onda{display:block;width:100%;height:44px;margin-top:22px}
+.onda path{fill:none;stroke:var(--gold);stroke-width:1.6;vector-effect:non-scaling-stroke;stroke-dasharray:260 2400;animation:late 5s linear infinite;filter:drop-shadow(0 0 4px rgba(245,196,81,.8))}
+@keyframes late{from{stroke-dashoffset:260}to{stroke-dashoffset:-2400}}
+@media (max-width:560px){.hero .sub{font-size:17px}.maq li{font-size:11px}}
+@media (prefers-reduced-motion:reduce){.lluvia{display:none}.maq i{display:none}.onda path{stroke-dasharray:none}}
+/* ---------- registro ---------- */
+.reg{margin-top:56px}
+.reg h2{font-size:40px;line-height:1.1;letter-spacing:-.02em;margin:14px 0 8px;font-weight:800}
+.reg .baj{color:var(--tx2);max-width:640px;margin:0 0 22px}
+.reg tbody td{padding-top:14px;padding-bottom:14px}
+.reg .ico{width:40px;height:40px}
+.reg .ico::after{inset:-4px}
+.reg .nom{font-size:16px}
+.ev{font-size:15px;color:var(--texto);overflow-wrap:break-word}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:116px;min-height:36px;padding:0 14px;border-radius:9px;border:1px solid;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.pill.g{color:var(--gb);border-color:var(--gbd);background:rgba(59,217,138,.08)}
+.pill.p{color:#FFA198;border-color:rgba(249,112,102,.5);background:rgba(249,112,102,.07)}
+.pill.v{color:var(--gold);border-color:var(--goldline);background:rgba(245,196,81,.08)}
+.pill.v .pt{background:var(--gold);animation:none}
+@media (max-width:900px){.reg h2{font-size:30px}}
+@media (max-width:1140px){.reg tbody tr{grid-template-columns:repeat(3,1fr)}.reg tbody td:nth-child(5),.reg tbody td:nth-child(6){grid-column:auto}.reg tbody td:nth-child(5){grid-column:1/-1}}
+@media (max-width:560px){.reg tbody tr{grid-template-columns:1fr 1fr}}
+@media (max-width:1140px){.reg tbody td{padding:0}.reg tbody tr{gap:10px 14px;padding:16px}}
+@media (max-width:560px){.reg tbody td:nth-child(6){grid-column:auto}.reg tbody td:nth-child(5){grid-column:1/-1;order:9}}
+.cifra{display:flex;align-items:baseline;gap:10px}
+.cifra .l{margin-top:0;font-size:15px}
+@media (max-width:560px){.cifra{gap:7px;padding:12px 10px}.cifra .l{font-size:12.5px}}
+/* ---------- Bip, el robot de Radar de Gol ---------- */
+.bip{position:fixed;right:16px;bottom:16px;z-index:30;display:flex;flex-direction:column;align-items:flex-end;gap:10px;pointer-events:none}
+.bip>*{pointer-events:auto}
+.bip-b{position:relative;display:flex;align-items:center;gap:8px;height:58px;padding:0 18px 0 8px;border-radius:999px;border:1px solid rgba(59,217,138,.6);background:#0B1712;color:var(--texto);font-weight:800;font-size:16px;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.6),0 0 26px rgba(59,217,138,.22)}
+.bip-b:hover{border-color:var(--verde)}
+.bip-b svg{width:44px;height:44px;flex:none}
+.bip-ojo{transform-box:fill-box;transform-origin:center;animation:parpadea 4.2s infinite}
+@keyframes parpadea{0%,91%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+.bip-ant{animation:antena 1.4s ease-in-out infinite}
+@keyframes antena{50%{opacity:.25}}
+.bip-b.salta{animation:salta .6s ease-in-out 7}
+@keyframes salta{0%,100%{transform:translateY(0)}30%{transform:translateY(-20px) rotate(-7deg)}55%{transform:translateY(0)}75%{transform:translateY(-8px) rotate(5deg)}}
+.bip-g{position:absolute;top:-6px;right:-4px;min-width:24px;height:24px;padding:0 6px;border-radius:12px;background:var(--verde);color:#04140B;font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center;box-shadow:0 0 14px rgba(59,217,138,.8)}
+.bip-g[hidden]{display:none}
+.bip-c{width:min(350px,calc(100vw - 32px));max-height:min(70vh,520px);overflow:auto;background:var(--panel);border:1px solid rgba(59,217,138,.5);border-radius:18px;padding:16px;box-shadow:0 16px 44px rgba(0,0,0,.7),0 0 30px rgba(59,217,138,.14)}
+.bip-c[hidden]{display:none}
+.bip-h{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.bip-n{font-size:20px;font-weight:800;letter-spacing:-.01em}
+.bip-r{flex:1;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gb)}
+.bip-x{width:36px;height:36px;border-radius:9px;border:1px solid var(--line);background:transparent;color:var(--tx2);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.bip-x svg{width:18px;height:18px}
+.bip-c p{margin:0 0 10px;color:var(--tx2);font-size:15px;line-height:1.45}
+.bip-c p b{color:var(--texto)}
+.bip-e{display:flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--gold)}
+.bip-u{margin-top:10px;padding-top:10px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted)}
+.bip-u b{color:var(--texto);font-weight:600}
+.bip-t{font-size:18px;font-weight:800;color:var(--gb);margin:0 0 10px}
+.bip-c .v-ent{margin-bottom:8px}
+@media (max-width:560px){.bip{right:12px;bottom:12px}.bip-b{height:52px}.bip-b svg{width:40px;height:40px}}
+@media (prefers-reduced-motion:reduce){.bip-b.salta{animation:none;outline:3px solid var(--verde)}}
+.candado-ev{display:inline-flex;align-items:center;gap:6px;color:var(--muted);font-size:14px}
+.candado-ev svg{width:14px;height:14px}
+/* ---------- Bip gráfico ---------- */
+.bip-c{gap:14px;display:flex;flex-direction:column;padding:18px;border-radius:20px}
+.bip-c[hidden]{display:none}
+.bip-h{margin:0;gap:12px}
+.bip-h>svg{width:52px;height:52px;flex:none}
+.bip-id{flex:1;min-width:0}
+.bip-n{display:block;font-size:22px;line-height:1.1}
+.bip-r{display:block;margin-top:3px;font-family:'Geist Mono',monospace}
+.bip-x{width:44px;height:44px;border-radius:11px}
+#bipT{display:flex;flex-direction:column;gap:14px}
+.bip-f{display:flex;align-items:center;gap:10px;background:var(--verde);color:#04140B;border-radius:12px;padding:10px 14px}
+.bip-f h2{margin:0;font-size:19px;font-weight:800;letter-spacing:-.01em;color:#04140B}
+.bip-f em{margin-left:auto;font:700 12px 'Geist Mono',monospace;letter-spacing:.08em}
+.bip-on{position:relative;width:14px;height:14px;flex:none}
+.bip-on i{position:absolute;inset:0;border-radius:50%;background:#04140B;animation:bonda 1.8s ease-out infinite}
+.bip-on b{position:absolute;inset:3px;border-radius:50%;background:#04140B}
+@keyframes bonda{0%{transform:scale(.4);opacity:.9}100%{transform:scale(1.6);opacity:0}}
+.bip-m{background:var(--panel2,#0B1712);border:1px solid var(--line);border-radius:16px;padding:16px 12px 12px}
+.bip-vs{display:flex;align-items:flex-start;gap:8px}
+.bip-eq{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:15px;font-weight:800;color:var(--texto);text-align:center;line-height:1.2;overflow-wrap:break-word}
+.bip-eq svg{width:56px;height:64px}
+.bip-vs>span{font:700 13px 'Geist Mono',monospace;color:var(--muted);padding-top:24px}
+.bip-li{text-align:center;font-size:13px;color:var(--muted);margin-top:10px}
+.bip-bo{display:flex;align-items:center;gap:12px;border:1.5px dashed #D9A93A;border-radius:16px;padding:14px;background:#171407}
+.bip-bo>svg{width:52px;height:52px;flex:none}
+.bip-bo .tx{flex:1;min-width:0}
+.bip-et{font:500 11.5px 'Geist Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--tx2)}
+.bip-ap{font-size:21px;font-weight:800;color:var(--gold);line-height:1.15}
+.bip-cu{text-align:right}
+.bip-cu b{display:block;font:700 26px/1 'Geist Mono',monospace;color:var(--texto)}
+.bip-cu span{display:block;font:500 11px 'Geist Mono',monospace;letter-spacing:.08em;color:var(--muted);margin-top:4px}
+.bip-cp{height:48px;border-radius:12px;border:0;background:var(--gold);color:#1A1203;font:800 16px Inter,sans-serif;display:flex;align-items:center;justify-content:center;gap:8px;cursor:pointer}
+.bip-cp svg{width:18px;height:18px}
+.bip-tt{margin:0;font-size:19px;font-weight:800;color:var(--texto);text-align:center}
+.bip-ra{position:relative;width:180px;height:180px;align-self:center}
+.bip-ra>svg{position:absolute;inset:0;width:100%;height:100%}
+.bip-ba{position:absolute;inset:2px;border-radius:50%;background:conic-gradient(from 0deg,rgba(59,217,138,.55),rgba(59,217,138,0) 28%,rgba(59,217,138,0));animation:bgira 3.2s linear infinite}
+@keyframes bgira{to{transform:rotate(360deg)}}
+.bip-ce{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:var(--bg,#07110C);border:1.5px solid var(--verde);display:flex;align-items:center;justify-content:center}
+.bip-ce svg{width:28px;height:28px}
+.bip-lat{animation:blat 1.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes blat{50%{transform:scale(1.3);opacity:.5}}
+.bip-ti{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.bip-ti div{background:var(--panel2,#0B1712);border:1px solid var(--line);border-radius:14px;padding:12px 6px;text-align:center}
+.bip-ti b{display:block;font:700 26px/1 'Geist Mono',monospace;color:var(--texto)}
+.bip-ti span{display:block;font:500 10.5px 'Geist Mono',monospace;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+.bip-av{display:flex;align-items:center;gap:10px;background:var(--panel2,#0B1712);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:14px;color:var(--tx2);line-height:1.35}
+.bip-av svg{width:22px;height:22px;flex:none}
+.bip-av b{color:var(--texto)}
+.bip-ul{border-top:1px solid var(--line);padding-top:14px}
+.bip-ul .ca{display:flex;justify-content:space-between;font:500 11.5px 'Geist Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.bip-ul .ca b{color:var(--gb);font-weight:500}
+.bip-ps{display:flex;gap:8px;flex-wrap:wrap}
+.bip-ps span{width:22px;height:22px;border-radius:50%;box-sizing:border-box;display:flex;align-items:center;justify-content:center}
+.bip-ps svg{width:12px;height:12px}
+.bip-ps .g{background:var(--verde)}
+.bip-ps .p{background:#2A1512;border:2px solid #E2725B}
+.bip-ps .v{border:2px solid var(--gold);animation:blat 1.2s ease-in-out infinite}
+.bip-ps .o{border:2px dashed var(--line)}
+@media (prefers-reduced-motion:reduce){.bip-ba,.bip-lat,.bip-on i,.bip-ps .v{animation:none}}
+.bip-c{max-height:min(84vh,680px)}
+.bip-es{display:flex;align-items:center;justify-content:center;width:64px;height:64px}
+.bip-es img{width:64px;height:64px;object-fit:contain;filter:drop-shadow(0 4px 10px rgba(0,0,0,.5))}
+.bip-es svg,.bip-es.sin img{display:none}
+.bip-es.sin svg{display:block}
+/* ---------- Página gráfica: anillos, rachas, barras, curva, ilustraciones ---------- */
+.gc{display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.bip-ps.mini{gap:5px;flex-wrap:nowrap}
+.bip-ps.mini span{width:14px;height:14px;border-width:1.5px}
+.bip-ps.mini svg{width:8px;height:8px}
+.roib{position:relative;display:block;width:84px;height:6px;border-radius:3px;background:rgba(255,255,255,.1)}
+.roib::after{content:"";position:absolute;left:50%;top:-3px;width:1.5px;height:12px;background:var(--muted);opacity:.6}
+.roib i{position:absolute;top:0;height:100%;border-radius:3px}
+.ea{display:flex;align-items:center;gap:12px}
+.afc{display:block;font-family:Inter,sans-serif;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#A9BDB3;margin-top:2px}
+.af .ok{color:var(--verde);font-weight:inherit}.af .ko{color:#FF8A78;font-weight:inherit}
+.ani{position:relative;width:52px;height:52px;flex:none;display:flex;align-items:center;justify-content:center}
+.ani svg{position:absolute;inset:0;width:100%;height:100%}
+.ani b{position:relative;font-size:12.5px;font-weight:700;color:var(--texto)}
+.v-ti{margin-top:18px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.v-ent.g{padding:14px;display:flex;flex-direction:column;gap:12px}
+.v-ent.g .bip-m{background:transparent;border:0;padding:0}
+.curva{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin-bottom:16px}
+.curva .ca{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.curva .ca span{font:500 11.5px 'Geist Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.curva .ca b{font:700 30px/1 'Geist Mono',monospace}
+.curva svg{display:block;width:100%;height:130px;margin-top:10px}
+.curva .nota{font-size:13.5px;color:var(--muted);margin-top:6px}
+.pill svg{width:14px;height:14px;flex:none}
+.paso .il{display:block;width:100%;height:96px;margin-bottom:14px;border-radius:12px;background:var(--panel2);border:1px solid var(--line)}
+@media (max-width:1140px){.gc{align-items:flex-end}}
+@media (max-width:560px){.v-ti{grid-template-columns:repeat(2,minmax(0,1fr))}.curva .ca b{font-size:24px}}
+/* Hero centrado en computadora */
+@media (min-width:900px){.hero .autor{flex-direction:column;align-items:center;text-align:center;gap:16px}.hero .sub{margin-left:auto;margin-right:auto;max-width:720px}.hero h1{font-size:56px}.cifras,.maq{margin-left:auto;margin-right:auto}}
+/* Bip entero a la vista, sin desplazamiento interno */
+.bip-c{max-height:none;overflow:visible;gap:12px;padding:16px}
+#bipT{gap:12px}
+.bip-ra{width:150px;height:150px}
+.bip-ul{padding-top:12px}
+.bip-pu{animation:bvaga 7s ease-in-out infinite alternate;transform-box:fill-box}
+@keyframes bvaga{0%{transform:translate(0,0)}25%{transform:translate(var(--dx),calc(var(--dy)*-.6))}50%{transform:translate(calc(var(--dx)*-.5),var(--dy))}75%{transform:translate(calc(var(--dx)*.7),calc(var(--dy)*.4))}100%{transform:translate(calc(var(--dx)*-1),calc(var(--dy)*-1))}}
+@media (max-height:700px){.bip-c{gap:9px;padding:13px}#bipT{gap:9px}.bip-h>svg{width:42px;height:42px}.bip-ra{width:112px;height:112px}.bip-tt{font-size:17px}.bip-ti div{padding:8px 4px}.bip-ti b{font-size:21px}.bip-av{padding:8px 10px;font-size:13px}.bip-eq svg,.bip-es,.bip-es img{width:46px;height:52px}.bip-m{padding:10px}.bip-bo{padding:10px}.bip-bo>svg{width:42px;height:42px}.bip-cp{height:42px}.bip-f{padding:8px 12px}.bip-b{height:48px}.bip-b svg{width:36px;height:36px}}
+@media (max-height:560px){.bip-ra{width:84px;height:84px}.bip-av{display:none}}
+@media (prefers-reduced-motion:reduce){.bip-pu{animation:none}}
+/* El menú fijo no tapa el destino al saltar a una sección */
+#vivo,#registro,#como,#estrategias{scroll-margin-top:calc(var(--alto-top,72px) + 20px)}
+/* Varias entradas a la vez: una por pantalla, con flechas */
+.bip-rs{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;color:var(--tx2);font-size:15px;line-height:1.4;padding:18px 14px}
+.bip-rs>svg{width:34px;height:34px;color:var(--gold)}
+.bip-rs b{font-size:19px;color:var(--texto)}
+.bip-pg{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.bip-pg button{width:44px;height:40px;border-radius:12px;border:1px solid #2E8B57;background:#0B1712;color:#5BE39C;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.bip-pg button svg{width:20px;height:20px}
+.bip-pg span{font:700 14px 'Geist Mono',monospace;color:var(--texto);letter-spacing:.04em;text-transform:uppercase}
+.bip-pg i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#2A4035;margin:0 3px;vertical-align:middle}
+.bip-pg i.a{background:var(--gold)}
+.ev .mf{display:inline-block;margin:0 4px;padding:2px 8px;border-radius:8px;background:#0B1712;border:1px solid #2E8B57;color:#F2F7F4;font-weight:700;white-space:nowrap}
+.ev .esc-i{width:30px;height:30px;object-fit:contain;vertical-align:middle}
+.ev .vs{color:#A9BDB3;margin:0 4px}
+.ev .mfl{display:block;margin-top:3px;font:600 11px 'Geist Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:#A9BDB3}
+/* el cartel del cierre vuelve a centrar su texto (una regla de .final lo pasaba a bloque) */
+.final .pill{display:inline-flex;flex:none}
+/* Repaso de diseño (9-dic) */
+@media (max-width:760px){
+  .tabs{flex-wrap:wrap;overflow:visible;gap:2px}
+  .tab{font-size:15.5px;padding:0 10px}
+  .tab[aria-selected=true]::after{left:10px;right:10px}
+  .gc{align-items:flex-start}
+  td[data-l] .num{text-align:left}
+  footer{padding-bottom:104px}
+}
+@media (min-width:900px){
+  .v-lista{grid-template-columns:repeat(auto-fit,minmax(440px,1fr))}
+  .v-ent.g{flex-direction:row;flex-wrap:wrap;align-items:center;gap:12px 20px;padding:16px 20px}
+  .v-ent.g .et{flex:1 1 100%}
+  .v-ent.g .bip-m,.v-ent.g .bip-bo{flex:1 1 0;min-width:0}
+}
+/* ---------- Festejo de gol: cartel, confeti y toda la página tiembla ---------- */
+html.tiembla body{overflow-x:clip}
+html.tiembla body>*:not(dialog):not(.gol){animation:tiembla .11s linear 10}
+@keyframes tiembla{0%,100%{transform:translate(0,0) rotate(0)}20%{transform:translate(-9px,5px) rotate(-.5deg)}40%{transform:translate(8px,-6px) rotate(.5deg)}60%{transform:translate(-7px,-4px) rotate(-.3deg)}80%{transform:translate(9px,6px) rotate(.4deg)}}
+.gol{position:fixed;inset:0;z-index:60;pointer-events:none;overflow:hidden;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse 70% 55% at 50% 50%,rgba(4,16,9,.94),rgba(4,16,9,.72) 60%,rgba(4,16,9,0) 100%);animation:golfx 4.2s ease-out forwards}
+.gol[hidden]{display:none}
+@keyframes golfx{0%{opacity:0}6%,82%{opacity:1}100%{opacity:0}}
+.gol-c{position:relative;display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;padding:0 16px;animation:golpop .7s cubic-bezier(.2,1.6,.4,1) both}
+@keyframes golpop{0%{transform:scale(.2) rotate(-8deg)}100%{transform:scale(1) rotate(0)}}
+.gol-c>svg{width:clamp(72px,16vw,128px);height:clamp(72px,16vw,128px);animation:golbola .7s ease-in-out infinite alternate}
+@keyframes golbola{0%{transform:translateY(0) rotate(-14deg)}100%{transform:translateY(-22px) rotate(14deg)}}
+.gol-c b{font-size:clamp(64px,17vw,190px);font-weight:800;line-height:.95;letter-spacing:-.03em;color:var(--gold);text-shadow:0 6px 0 #6B4E0C,0 0 60px rgba(245,196,81,.55)}
+.gol-c span{font-size:clamp(19px,3.4vw,32px);font-weight:800;color:var(--texto)}
+.gol-c em{font:700 clamp(13px,2vw,17px) 'Geist Mono',monospace;font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:var(--gb)}
+.gol>i{position:absolute;top:-24px;width:10px;height:18px;border-radius:2px;animation:golcae 3s linear forwards}
+@keyframes golcae{0%{transform:translateY(0) rotate(0)}100%{transform:translateY(112vh) rotate(var(--r,540deg))}}
+.bip-f.gol-f{background:var(--gold)}
+.bip-f.gol-f svg{width:26px;height:26px;flex:none}
+.bip-ok{display:flex;align-items:center;justify-content:center;gap:8px;height:48px;border-radius:12px;background:var(--verde);color:#04140B;font-weight:800;font-size:16px}
+.bip-ok svg{width:18px;height:18px}
+@media (prefers-reduced-motion:reduce){.gol>i{display:none}}
+/* ====== ENOJO de Martingalo (11-dic, Mauro): se calienta con cada fallo hasta acertar. n0 tranquilo · n1 caliente · n2 enojado · n3 furioso · g acertó · q se quemó ====== */
+.ico.mg{box-shadow:0 0 22px var(--mgc,rgba(245,196,81,.45)),0 6px 12px rgba(0,0,0,.6)}
+.ico.mg svg{overflow:visible;border-radius:0}
+.ico.mg-n1{--mgc:rgba(245,154,60,.55)}.ico.mg-n2{--mgc:rgba(238,106,58,.65)}.ico.mg-n3{--mgc:rgba(229,64,47,.85)}.ico.mg-g{--mgc:rgba(59,217,138,.6)}.ico.mg-q{--mgc:rgba(107,122,114,.3)}
+.ico.mg-n1::after{border-top-color:#F59A3C;border-right-color:rgba(245,154,60,.35)}
+.ico.mg-n2::after{border-top-color:#EE6A3A;border-right-color:rgba(238,106,58,.35);animation-duration:1.6s}
+.ico.mg-n3::after{border-top-color:#E5402F;border-right-color:rgba(229,64,47,.45);animation-duration:.8s}
+.ico.mg-g::after{border-top-color:var(--verde);border-right-color:rgba(59,217,138,.35)}
+.ico.mg-q::after{border-color:transparent;animation:none}
+.mg-hu{transform-box:fill-box;transform-origin:center;animation:mghumo 1.9s ease-out infinite;opacity:0}
+.mg-hu.b{animation-delay:.6s}.mg-hu.c{animation-delay:1.2s}
+@keyframes mghumo{0%{transform:translateY(3px) scale(.5);opacity:0}30%{opacity:.9}100%{transform:translateY(-7px) scale(1.25);opacity:0}}
+.ico.mg-n2 .mg-ca{animation:mgtemb .45s linear infinite}
+.ico.mg-n3 .mg-ca{animation:mgtemb .16s linear infinite}
+@keyframes mgtemb{0%,100%{transform:translate(0,0)}25%{transform:translate(-.9px,.5px)}50%{transform:translate(.8px,-.5px)}75%{transform:translate(-.5px,-.7px)}}
+.ico.mg-g .mg-ca{transform-box:fill-box;transform-origin:center bottom;animation:mgsalta .7s ease-in-out infinite}
+@keyframes mgsalta{50%{transform:translateY(-5px) scale(1.04,.97)}}
+.mg-t{font-weight:700}.estado.mg-e{margin-top:5px}
+.mg-t.n0{color:var(--gold)}.mg-t.n1{color:#F5A45C}.mg-t.n2{color:#F58A6A}.mg-t.n3{color:#FF8A78}.mg-t.g{color:var(--verde)}.mg-t.q{color:#A9BDB3}
+.mg-ba{display:inline-flex;gap:3px;align-items:flex-end}
+.mg-ba i{display:block;width:5px;border-radius:2px;background:#1C2E26}
+.mg-ba i:nth-child(1){height:7px}.mg-ba i:nth-child(2){height:10px}.mg-ba i:nth-child(3){height:13px}
+.mg-ba.n1 i:nth-child(1){background:#F59A3C}
+.mg-ba.n2 i:nth-child(-n+2){background:#EE6A3A}
+.mg-ba.n3 i{background:#E5402F;animation:mgbar .5s ease-in-out infinite}
+@keyframes mgbar{50%{opacity:.45}}
+tbody tr.f-n3{animation:mglate 1.3s ease-in-out infinite}
+@keyframes mglate{0%,100%{background-color:rgba(229,64,47,.03)}50%{background-color:rgba(229,64,47,.15)}}
+tbody tr.f-n2{background-color:rgba(238,106,58,.05)}
+/* Ciclos de Martingalo, públicos (11-dic, Mauro): una cara por ciclo abierto; sin partido, apuesta ni monto */
+.cic-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:12px;list-style:none;margin:0;padding:0}
+.cic-c{background:#101D18;border:1px solid var(--line);border-radius:14px;padding:20px 12px 16px;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}
+.cic-c .ico{width:60px;height:60px}
+.cic-c .mg-t{font-size:15px;letter-spacing:.06em;text-transform:uppercase}
+.cic-c .cic-e{display:flex;align-items:center;gap:7px;font-size:13px;font-weight:600;color:var(--tx2,#C3D4CB)}
+.cic-c.f-n2{border-color:rgba(238,106,58,.5)}
+.cic-c.f-n3{border-color:rgba(229,64,47,.8);animation:mglate 1.3s ease-in-out infinite}
+.cic-c.f-g{border-color:rgba(59,217,138,.5)}
+.cic h3{margin:28px 0 12px;font-size:18px;letter-spacing:-.01em}
+.cic-u{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:0;padding:0}
+.cic-u li{display:flex;align-items:center;gap:10px;background:#0B1712;border:1px solid var(--line);border-radius:12px;padding:8px 14px 8px 10px;font-size:13px;color:var(--tx2,#C3D4CB)}
+.cic-u svg{width:30px;height:30px;overflow:visible;flex:none}
+.cic-u .mg-t{font-size:13px}
+.bip-fu{border-color:rgba(229,64,47,.6);background:rgba(229,64,47,.1)}
+.bip-fu svg{flex:none;width:34px;height:34px;overflow:visible}
+.bip-fu b{color:#FF8A78}
+
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<radialGradient id="gBk" cx="36%" cy="27%" r="80%"><stop offset="0" stop-color="#FFC98A"/><stop offset=".3" stop-color="#F28C2E"/><stop offset=".72" stop-color="#B34C0D"/><stop offset="1" stop-color="#431703"/></radialGradient>
+<radialGradient id="gFt" cx="36%" cy="27%" r="80%"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".48" stop-color="#E6EBE8"/><stop offset=".84" stop-color="#8C9892"/><stop offset="1" stop-color="#333E39"/></radialGradient>
+<radialGradient id="gMu" cx="36%" cy="27%" r="80%"><stop offset="0" stop-color="#FFF6D0"/><stop offset=".3" stop-color="#F5C451"/><stop offset=".72" stop-color="#9A6A12"/><stop offset="1" stop-color="#2A1A02"/></radialGradient>
+<radialGradient id="gSom" cx="46%" cy="42%" r="56%"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".7"/></radialGradient>
+<radialGradient id="gLuz" cx="34%" cy="22%" r="26%"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<filter id="fGr" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="1.7" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.1 -.25"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<linearGradient id="gAro" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9A6A12"/><stop offset=".5" stop-color="#FFF1B8"/><stop offset="1" stop-color="#C9952A"/></linearGradient>
+<radialGradient id="gReb" cx="72%" cy="82%" r="38%"><stop offset="0" stop-color="#FFD98A" stop-opacity=".55"/><stop offset="1" stop-color="#FFD98A" stop-opacity="0"/></radialGradient>
+<radialGradient id="gSat1" cx="35%" cy="30%" r="70%"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".5" stop-color="#FFE9A6"/><stop offset="1" stop-color="#B07C18"/></radialGradient>
+<radialGradient id="gSat2" cx="35%" cy="30%" r="70%"><stop offset="0" stop-color="#E9FFF3"/><stop offset=".5" stop-color="#3BD98A"/><stop offset="1" stop-color="#14613B"/></radialGradient>
+<filter id="fGl" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.3"/></filter>
+<clipPath id="cM"><circle cx="24" cy="24" r="13"/></clipPath>
+<clipPath id="cB"><circle cx="24" cy="24" r="22"/></clipPath>
+</defs></svg>
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="logo" href="#" aria-label="Inicio">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5C451" d="M13.5 2 4 13.5h6L8.5 22 20 9.5h-6.5z"/></svg>
+      <span>Auto<b>Bet</b></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a href="#estrategias" aria-current="page">Estrategias</a>
+      <a href="#como">Cómo funciona</a>
+      <a href="#registro">Registro</a>
+      <a href="https://gambeta.ai/">Gambeta</a>
+      <a href="https://masterprops.ai/">MasterProps</a>
+      <button type="button" class="nav-b" data-cuenta>Ingresar</button>
+    </nav>
+    <div class="acc">
+      <button type="button" class="btn" data-cuenta>Ingresar</button>
+      <a class="btn oro" href="#estrategias">Ver estrategias</a>
+    </div>
+    <button class="burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="cinta" aria-hidden="true"><div class="pista" id="pista"></div></div>
+
+<section class="hero">
+<div class="lluvia" aria-hidden="true"><span style="left:4%;animation-delay:-0.0s;animation-duration:9.0s;font-size:18px">$</span><span style="left:13%;animation-delay:-3.5s;animation-duration:12.0s;font-size:14px">$</span><span style="left:22%;animation-delay:-6.0s;animation-duration:10.0s;font-size:22px">$</span><span style="left:34%;animation-delay:-1.5s;animation-duration:13.0s;font-size:15px">$</span><span style="left:46%;animation-delay:-7.5s;animation-duration:11.0s;font-size:20px">$</span><span style="left:57%;animation-delay:-4.0s;animation-duration:9.5s;font-size:14px">$</span><span style="left:66%;animation-delay:-9.0s;animation-duration:12.5s;font-size:24px">$</span><span style="left:75%;animation-delay:-2.0s;animation-duration:10.5s;font-size:16px">$</span><span style="left:84%;animation-delay:-5.5s;animation-duration:13.5s;font-size:19px">$</span><span style="left:93%;animation-delay:-8.0s;animation-duration:11.5s;font-size:15px">$</span></div>
+  <div class="wrap">
+    <div class="autor">
+      <div class="avatar" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path fill="#F5C451" d="M13.5 2 4 13.5h6L8.5 22 20 9.5h-6.5z"/></svg>
+      </div>
+      <div>
+        <h1>AutoBet</h1>
+        <p class="sub">Estrategias automáticas en vivo. Contrata, relájate y mira el dinero caer en tu cuenta.</p>
+      </div>
+    </div>
+    <div class="cifras">
+      <div class="cifra"><div class="n mono" id="cTot">0</div><div class="l">Activas</div></div>
+      <div class="cifra"><div class="n mono" id="cGra" style="color:var(--verde)">0</div><div class="l">Gratis</div></div>
+      <div class="cifra"><div class="n mono oro" id="cPro">0</div><div class="l">Con plan</div></div>
+    </div>
+    <ol class="maq" aria-label="Cómo trabaja la máquina">
+      <li>Detecta</li><li>Entra sola</li><li>Cobra</li>
+      <i aria-hidden="true"></i><i aria-hidden="true"></i><i aria-hidden="true"></i>
+    </ol>
+    <svg class="onda" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 40h180l14-26 16 44 14-30h200l12-18 14 34 12-16h220l14-30 16 46 14-28h190l12-14 12 26h246"/></svg>
+  </div>
+</section>
+
+<main id="estrategias">
+  <div class="wrap">
+    <section class="vivo" id="vivo" aria-labelledby="vTit">
+      <div class="v-cab">
+        <div class="radar" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div>
+          <div class="v-et"><span class="pt" aria-hidden="true"></span> Sistema interno · En vivo <span class="chip v">Gratis</span></div>
+          <h2 id="vTit">Radar de Gol</h2>
+          <p id="vEst" aria-live="polite"></p>
+        </div>
+        <div class="reloj mono" aria-hidden="true"><span id="reloj">--:--:--</span><small>Sistema en línea</small></div>
+      </div>
+      <div class="bip-ti v-ti" id="vTi"></div>
+      <div class="v-lista" id="vLista"></div>
+    </section>
+    <div class="panel">
+      <div class="barra">
+        <div class="tabs" role="tablist" aria-label="Tipo de estrategia" id="tabs"></div>
+        <div class="filtros">
+          <div class="campo busca">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <label class="sr" for="q">Buscar estrategia</label>
+            <input id="q" type="search" placeholder="Buscar estrategia" autocomplete="off"/>
+          </div>
+          <div class="campo">
+            <label for="fDep">Deporte:</label>
+            <select id="fDep"><option value="">Todos</option><option value="NBA">NBA</option><option value="Fútbol">Fútbol</option><option value="Multi">Multi</option></select>
+          </div>
+          <div class="campo">
+            <label for="fAcc">Acceso:</label>
+            <select id="fAcc"><option value="">Todas</option><option value="gratis">Gratis</option><option value="plan">Con plan</option></select>
+          </div>
+        </div>
+      </div>
+
+      <table id="tabla">
+        <caption class="sr">Estrategias disponibles</caption>
+        <thead>
+          <tr>
+            <th scope="col">Estrategia</th>
+            <th scope="col" data-k="u"><button type="button">Resultado total <svg viewBox="0 0 10 14" aria-hidden="true"><path class="up" fill="currentColor" d="M5 0 9.5 5.5h-9z"/><path class="dn" fill="currentColor" d="M5 14 .5 8.5h9z"/></svg></button></th>
+            <th scope="col" data-k="roi"><button type="button">ROI <svg viewBox="0 0 10 14" aria-hidden="true"><path class="up" fill="currentColor" d="M5 0 9.5 5.5h-9z"/><path class="dn" fill="currentColor" d="M5 14 .5 8.5h9z"/></svg></button></th>
+            <th scope="col" data-k="dias"><button type="button">Antigüedad <svg viewBox="0 0 10 14" aria-hidden="true"><path class="up" fill="currentColor" d="M5 0 9.5 5.5h-9z"/><path class="dn" fill="currentColor" d="M5 14 .5 8.5h9z"/></svg></button></th>
+            <th scope="col">Aciertos / fallos</th>
+            <th scope="col">Hoy</th>
+            <th scope="col"><span class="sr">Acción</span></th>
+          </tr>
+        </thead>
+        <tbody id="filas"></tbody>
+      </table>
+      <div class="pie-tabla">
+        <span id="cuenta" aria-live="polite"></span>
+        <span class="ejemplo">Resultado y rendimiento se muestran cuando haya historial real.</span>
+      </div>
+    </div>
+
+    <section class="reg cic" id="ciclos" aria-labelledby="ciTit" hidden>
+      <span class="badge">Martingalo</span>
+      <h2 id="ciTit">Cada fallo lo enoja más</h2>
+      <p class="baj">Cada cara es un ciclo abierto de Martingalo. Con cada fallo de ese ciclo se enoja más, hasta acertar. El partido y la apuesta son del plan.</p>
+      <div id="ciCuerpo"></div>
+    </section>
+
+    <section class="reg sen" id="senales" aria-labelledby="sTit" hidden>
+      <span class="badge">Tu cuenta</span>
+      <h2 id="sTit">Tus señales</h2>
+      <p class="baj">Todas las estrategias, con el partido, la apuesta, la cuota y el monto. Solo las ves vos, con tu cuenta.</p>
+      <div id="sCuerpo"></div>
+    </section>
+
+    <section class="reg" id="registro" aria-labelledby="rTit">
+      <span class="badge">Registro en vivo</span>
+      <h2 id="rTit">Cada entrada, una por una</h2>
+      <p class="baj">Todo lo que hace el sistema queda anotado acá: estrategia, cuota, resultado y cuándo fue.</p>
+      <div class="curva" id="rCurva"></div>
+      <div class="panel">
+        <table>
+          <caption class="sr">Últimas entradas del sistema</caption>
+          <thead><tr>
+            <th scope="col">Estrategia</th><th scope="col">Resultado</th><th scope="col">Cuota</th><th scope="col">Cuándo</th><th scope="col">Evento</th><th scope="col">Estado</th>
+          </tr></thead>
+          <tbody id="rFilas"></tbody>
+        </table>
+        <div class="pie-tabla"><span id="rCuenta"></span><span class="ejemplo" id="rNota"></span></div>
+      </div>
+    </section>
+
+    <section class="como" id="como">
+      <span class="badge">Cómo funciona</span>
+      <h2>Elegís, conectás y AutoBet apuesta por vos</h2>
+      <p class="baj">Todas son apuestas en vivo y AutoBet las hace por vos. Cómo decide cada estrategia es interno: acá ves sus números. Una es gratis; el resto se desbloquea con un plan.</p>
+      <div class="pasos">
+        <div class="paso"><svg class="il" viewBox="0 0 240 96" aria-hidden="true"><g fill="#1C2E26"><rect x="52" y="52" width="20" height="26" rx="4"/><rect x="82" y="40" width="20" height="38" rx="4"/><rect x="142" y="46" width="20" height="32" rx="4"/><rect x="172" y="58" width="20" height="20" rx="4"/></g><rect x="112" y="20" width="20" height="58" rx="4" fill="#F5C451"/><path d="M122 6l5 8h-10z" fill="#F5C451"/><path d="M40 80h164" stroke="#2E8B57" stroke-width="2" stroke-linecap="round"/></svg><div class="n mono">01</div><h3>Elegí una estrategia</h3><p>Mirá sus números: resultado, ROI, aciertos, fallos y si hoy tiene entrada.</p></div>
+        <div class="paso"><svg class="il" viewBox="0 0 240 96" aria-hidden="true"><circle cx="64" cy="48" r="24" fill="#0B1712" stroke="#3BD98A" stroke-width="2.5"/><circle cx="64" cy="41" r="8" fill="#3BD98A"/><path d="M48 62c3-9 29-9 32 0" fill="none" stroke="#3BD98A" stroke-width="2.5" stroke-linecap="round"/><path d="M94 48h52" stroke="#F5C451" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 9"/><circle cx="176" cy="48" r="24" fill="#0B1712" stroke="#F5C451" stroke-width="2.5"/><path d="M180 30l-15 21h10l-3 15 15-21h-10z" fill="#F5C451"/></svg><div class="n mono">02</div><h3>Conectá tu cuenta</h3><p>Contratás el plan y conectás tu cuenta de apuestas una sola vez. No hay nada que copiar ni configurar.</p></div>
+        <div class="paso"><svg class="il" viewBox="0 0 240 96" aria-hidden="true"><rect x="38" y="26" width="52" height="44" rx="14" fill="#F5C451"/><rect x="46" y="34" width="36" height="22" rx="9" fill="#06100B"/><circle cx="57" cy="45" r="4" fill="#3BD98A"/><circle cx="71" cy="45" r="4" fill="#3BD98A"/><path d="M64 26v-9" stroke="#F5C451" stroke-width="2.5" stroke-linecap="round"/><circle cx="64" cy="14" r="4" fill="#3BD98A"/><path d="M102 48h30" stroke="#3BD98A" stroke-width="3" stroke-linecap="round"/><path d="M128 40l9 8-9 8" fill="none" stroke="#3BD98A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><g fill="#F5C451" stroke="#8A5E10" stroke-width="1.5"><ellipse cx="178" cy="66" rx="22" ry="7"/><ellipse cx="178" cy="56" rx="22" ry="7"/><ellipse cx="178" cy="46" rx="22" ry="7"/><ellipse cx="178" cy="36" rx="22" ry="7"/></g><text x="178" y="40" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="10" fill="#5A3C05">$</text></svg><div class="n mono">03</div><h3>AutoBet apuesta por vos</h3><p>Nuestro sistema hace las entradas en vivo en tu cuenta. Vos seguís el resultado desde acá.</p></div>
+      </div>
+      <div class="final">
+        <p>Desbloqueá todas las estrategias<span>Los planes se abren muy pronto.</span></p>
+        <span class="pill v">Próximamente</span>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer><div class="wrap">Juego responsable: apostar implica riesgo de perder dinero. Solo para mayores de 18 años.</div></footer>
+
+<div class="gol" id="gol" aria-hidden="true" hidden></div>
+<div class="bip" id="bip">
+  <div class="bip-c" id="bipC" role="dialog" aria-label="Bip, el robot de Radar de Gol y Localista" hidden>
+    <div class="bip-h" id="bipH"><span class="bip-id"><span class="bip-n">Bip</span><span class="bip-r">Robot de Radar de Gol y Localista</span></span>
+      <button type="button" class="bip-x" id="bipX" aria-label="Minimizar a Bip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+    <div id="bipT" aria-live="polite"></div>
+  </div>
+  <button type="button" class="bip-b" id="bipB" aria-expanded="false" aria-controls="bipC" aria-label="Abrir a Bip, el robot de Radar de Gol y Localista">
+    <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M24 11V5.5" stroke="#F5C451" stroke-width="2" stroke-linecap="round"/><circle class="bip-ant" cx="24" cy="4.5" r="3" fill="#3BD98A"/><rect x="3" y="20" width="5" height="11" rx="2.5" fill="#9A6A12"/><rect x="40" y="20" width="5" height="11" rx="2.5" fill="#9A6A12"/><rect x="7" y="10.5" width="34" height="29" rx="10" fill="url(#gMu)"/><rect x="7" y="10.5" width="34" height="29" rx="10" fill="url(#gSom)" opacity=".55"/><rect x="11.5" y="16" width="25" height="15.5" rx="7" fill="#06100B"/><g fill="#3BD98A"><ellipse class="bip-ojo" cx="18.5" cy="23.5" rx="3" ry="3.6"/><ellipse class="bip-ojo" cx="29.5" cy="23.5" rx="3" ry="3.6"/></g><path d="M20 35.2h8" stroke="#06100B" stroke-width="1.8" stroke-linecap="round"/><ellipse cx="17" cy="14" rx="6" ry="2" fill="#fff" opacity=".35"/></svg><span class="bip-l">Bip</span><span class="bip-g" id="bipG" hidden>1</span>
+  </button>
+</div>
+
+<dialog id="dlg" aria-labelledby="dTit">
+  <div class="dg">
+    <h2 id="dTit"></h2>
+    <p class="tp" id="dTipo"></p>
+    <dl id="dDatos"></dl>
+    <div id="dCuerpo"></div>
+    <p class="ok" id="dOk" role="status"></p>
+    <div class="acciones" id="dAcc"></div>
+  </div>
+</dialog>
+
+<dialog id="cDlg" aria-labelledby="cTit">
+  <div class="dg">
+    <h2 id="cTit">Ingresar</h2>
+    <div id="cFuera">
+      <p class="tp">Sin contraseña: te mandamos un link a tu mail y entrás con un toque.</p>
+      <form class="cta-f" id="cForm" novalidate>
+        <label for="cMail">Tu mail</label>
+        <input id="cMail" name="email" type="email" autocomplete="email" inputmode="email" required/>
+        <p class="cta-msg" id="cMsg" role="status"></p>
+        <div class="acciones"><button type="button" class="btn" data-x>Cerrar</button><button type="submit" class="btn oro" id="cEnviar">Enviarme el link</button></div>
+      </form>
+    </div>
+    <div id="cDentro" hidden>
+      <p class="cta-quien">Entraste como <b id="cQuien"></b><br><span id="cAcc"></span></p>
+      <div class="acciones"><button type="button" class="btn" id="cSalir">Cerrar sesión</button><button type="button" class="btn oro" data-x>Listo</button></div>
+    </div>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  /* ====== DATOS: SOLO NÚMEROS. El funcionamiento de cada estrategia es interno y NO va en esta página.
+     pnl y roi en %, dias de antigüedad, ent = entradas, ac = aciertos: null hasta tener historial real
+     hoy: null = escaneando · true = hay entrada hoy · false = hoy sin entrada · gratis:true = se publica sin plan */
+  var TIPOS = [
+    {k:'A',n:'Tipo A · Solo entrada'},
+    {k:'B',n:'Tipo B · Entrada y salida',pronto:true}
+  ];
+  var E = [
+    {id:'nba1',sig:'NBA',dep:'NBA',tipo:'A',nom:'Rebote',u:null,roi:null,dias:null,ent:null,ac:null,hoy:null,gratis:false},
+    {id:'nba2',sig:'NBA',dep:'NBA',tipo:'A',nom:'Active',u:null,roi:null,dias:null,ent:null,ac:null,hoy:null,gratis:false},
+    {id:'fut3',sig:'FUT',dep:'Fútbol',tipo:'A',nom:'Radar de Gol',u:null,roi:null,dias:null,ent:null,ac:null,hoy:null,gratis:true},
+    {id:'fut4',sig:'FUT',dep:'Fútbol',tipo:'A',nom:'Localista',u:null,roi:null,dias:null,ent:null,ac:null,hoy:null,gratis:false},
+    {id:'mul5',sig:'MULTI',dep:'Multi',tipo:'A',nom:'Martingalo',u:null,roi:null,dias:null,ent:null,ac:null,hoy:null,gratis:false}
+  ];
+  var URL_PLAN = '#como'; /* link de compra: a definir */
+
+  var $ = function(id){return document.getElementById(id)};
+  var est = {tipo:'A',q:'',acc:'',dep:'',k:'',asc:false};
+  var fmt = function(n){return n==null?'—':(n>0?'+':n<0?'−':'')+Math.abs(n).toFixed(2).replace('.',',')+'%'};
+  var nn = function(n){return n==null?'—':String(n)};
+  var uni = function(u){return u==null?'—':(u>0?'+':u<0?'−':'')+Math.abs(u).toFixed(2).replace('.',',')+' u'};
+  var hoy = function(e){return e.hoy===true?'<span class="hoy si"><span class="pt" aria-hidden="true"></span>Hay entrada</span>':e.n24?'<span class="hoy si">'+e.n24+(e.n24===1?' entrada':' entradas')+' en 24 h</span>':'<span class="hoy esc"><span class="barras" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Escaneando</span>'};
+  var cls = function(n){return n>0?'pos':n<0?'neg':''};
+  var edad = function(d){return d==null?'Nueva':'<span class="num mono">'+d+'</span> '+(d===1?'día':'días')};
+  var esc = function(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+  var SV = '<svg viewBox="0 0 48 48"><g clip-path="url(#cB)">';
+  var FIN = '<circle cx="24" cy="24" r="22" fill="url(#gSom)"/><circle cx="24" cy="24" r="22" fill="url(#gLuz)"/></g></svg>';
+  var PEL = {
+    'NBA': SV+'<circle cx="24" cy="24" r="22" fill="url(#gBk)"/><circle cx="24" cy="24" r="22" fill="#2B1205" filter="url(#fGr)" opacity=".55"/>'+
+      '<path fill="none" stroke="#2B1205" stroke-width="1.5" stroke-linecap="round" d="M20 2.6C26.5 16 26.5 32 20 45.4M2.2 20.5C16 27.5 32 27.5 45.8 20.5M6.5 9.5C15.5 17 15 33 5.5 37.5M40.5 7.5C32 16 32.5 33 41.5 39.5"/>'+FIN,
+    'Fútbol': SV+'<circle cx="24" cy="24" r="22" fill="url(#gFt)"/>'+
+      '<path fill="none" stroke="#5B6660" stroke-width=".9" d="M24 15V8.5M32.56 21.22l6.18-2.01M29.29 31.28l3.82 5.26M18.71 31.28l-3.82 5.26M15.44 21.22l-6.18-2.01"/>'+
+      '<g fill="#111714" stroke="#111714" stroke-width=".7" stroke-linejoin="round"><path d="M24 15l8.56 6.22-3.27 10.06H18.71l-3.27-10.06z"/>'+
+      '<path d="M14.36 4.23L24 8.5l9.64-4.27L36-6H12z"/><path d="M39.83 8.72l-1.09 10.49 7.05 7.85L56 24 50 4z"/><path d="M43.42 34.33l-10.31 2.21-5.29 9.13L32 56l20-12z"/>'+
+      '<path d="M20.18 45.67l-5.29-9.13-10.31-2.21L-4 44l20 12z"/><path d="M2.21 27.06l7.05-7.85L8.17 8.72-2 4l-6 20z"/></g>'+FIN,
+    'Multi': '<svg viewBox="0 0 48 48">'+
+      '<g fill="none" stroke="#7A5510" stroke-width="1.5" opacity=".85"><ellipse cx="24" cy="24" rx="21.5" ry="7" transform="rotate(-32 24 24)"/><ellipse cx="24" cy="24" rx="21.5" ry="7" transform="rotate(32 24 24)"/></g>'+
+      '<circle cx="24" cy="24" r="13" fill="url(#gMu)"/><circle cx="24" cy="24" r="13" fill="url(#gSom)"/><circle cx="24" cy="24" r="13" fill="url(#gReb)"/><circle cx="24" cy="24" r="13" fill="url(#gLuz)"/>'+
+      '<g clip-path="url(#cM)" fill="none" stroke="#1E1202" stroke-width="2.6" opacity=".45"><path d="M2.5 24A21.5 7 0 0 0 45.5 24" transform="translate(0 1.7) rotate(-32 24 24)"/><path d="M2.5 24A21.5 7 0 0 0 45.5 24" transform="translate(0 1.7) rotate(32 24 24)"/></g>'+
+      '<g fill="none" stroke-linecap="round"><g stroke="#F5C451" stroke-width="3.4" opacity=".35" filter="url(#fGl)"><path d="M2.5 24A21.5 7 0 0 0 45.5 24" transform="rotate(-32 24 24)"/><path d="M2.5 24A21.5 7 0 0 0 45.5 24" transform="rotate(32 24 24)"/></g>'+
+      '<g stroke="#8A5E10" stroke-width="2.6"><path d="M2.5 24A21.5 7 0 0 0 45.5 24" transform="rotate(-32 24 24)"/><path d="M2.5 24A21.5 7 0 0 0 45.5 24" transform="rotate(32 24 24)"/></g>'+
+      '<g stroke="url(#gAro)" stroke-width="1.3"><path d="M2.5 24A21.5 7 0 0 0 45.5 24" transform="translate(0 -.35) rotate(-32 24 24)"/><path d="M2.5 24A21.5 7 0 0 0 45.5 24" transform="translate(0 -.35) rotate(32 24 24)"/></g></g>'+
+      '<g transform="rotate(-32 24 24)"><circle r="2.6" fill="url(#gSat1)"><animateMotion dur="5s" begin="0s" repeatCount="indefinite" path="M2.5 24A21.5 7 0 0 0 45.5 24A21.5 7 0 0 0 2.5 24"/><animate attributeName="opacity" dur="5s" begin="0s" repeatCount="indefinite" values="1;1;0;0;1" keyTimes="0;0.46;0.54;0.96;1"/></circle></g>'+
+      '<g transform="rotate(32 24 24)"><circle r="2.1" fill="url(#gSat2)"><animateMotion dur="7s" begin="-2.5s" repeatCount="indefinite" path="M2.5 24A21.5 7 0 0 0 45.5 24A21.5 7 0 0 0 2.5 24"/><animate attributeName="opacity" dur="7s" begin="-2.5s" repeatCount="indefinite" values="1;1;0;0;1" keyTimes="0;0.46;0.54;0.96;1"/></circle></g>'+'</svg>'
+  };
+  var CAND = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>';
+  var gTIL = '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 6.5l2.5 2.5 4.5-5.5" fill="none" stroke="#04140B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  var gCRZ = '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 3l6 6M9 3l-6 6" stroke="#F0907C" stroke-width="2" stroke-linecap="round"/></svg>';
+  function gPuntos(id, n){
+    var ul = (REG || []).filter(function(r){ return r.e === id; }).slice(0, n).reverse();
+    if(!ul.length){ var ee = E.filter(function(x){ return x.id === id; })[0]; ul = String((ee && ee.ult) || '').slice(0, n).split('').reverse().map(function(c){ return {res:c}; }); }
+    var s = ul.map(function(r){ return r.res === 'g' ? '<span class="g" role="img" aria-label="Ganada">'+gTIL+'</span>' : r.res === 'p' ? '<span class="p" role="img" aria-label="Perdida">'+gCRZ+'</span>' : '<span class="v" role="img" aria-label="En juego"></span>'; }).join('');
+    for(var k = ul.length; k < n; k++) s += '<span class="o" aria-hidden="true"></span>';
+    return '<div class="bip-ps mini">'+s+'</div>';
+  }
+  function gAF(e, cls){
+    if(e.cic) return '<span class="'+cls+' af" role="img" aria-label="'+e.cic.g+(e.cic.g === 1 ? ' ciclo ganado' : ' ciclos ganados')+', '+e.cic.q+(e.cic.q === 1 ? ' quemado' : ' quemados')+'"><b class="ok">'+e.cic.g+'</b> / <b class="ko">'+e.cic.q+'</b><small class="afc">ciclos</small></span>';
+    if(e.cerr == null || e.ac == null) return '<span class="'+cls+'">—</span>';
+    var a = e.ac, f = Math.max(0, e.cerr - e.ac);
+    return '<span class="'+cls+' af" role="img" aria-label="'+a+(a === 1 ? ' acierto' : ' aciertos')+', '+f+(f === 1 ? ' fallo' : ' fallos')+'"><b class="ok">'+a+'</b> / <b class="ko">'+f+'</b></span>';
+  }
+  function gAnillo(ac, cerr){
+    var pr = cerr ? ac / cerr : null, C = 2 * Math.PI * 18;
+    return '<span class="ani"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="18" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="5"'+(pr == null ? ' stroke-dasharray="3 5"' : '')+'/>'+
+      (pr == null ? '' : '<circle cx="22" cy="22" r="18" fill="none" stroke="#3BD98A" stroke-width="5" stroke-linecap="round" stroke-dasharray="'+(C*pr).toFixed(1)+' '+C.toFixed(1)+'" transform="rotate(-90 22 22)"/>')+
+      '</svg><b class="mono">'+(pr == null ? '—' : Math.round(pr*100)+'%')+'</b></span>';
+  }
+  function gRoi(r){
+    var w = r == null ? 0 : Math.min(50, Math.abs(r) / 2);
+    return '<span class="roib" aria-hidden="true"><i style="'+(r >= 0 ? 'left:50%' : 'right:50%')+';width:'+w+'%;background:'+(r >= 0 ? 'var(--verde)' : 'var(--loss)')+'"></i></span>';
+  }
+  function gEscudo(nom, c, logo){
+    var l = esc((String(nom || '?').trim().charAt(0) || '?').toUpperCase());
+    var s = '<svg viewBox="0 0 56 64" aria-hidden="true"><path d="M28 2l24 7v22c0 15-10 25-24 31C14 56 4 46 4 31V9z" fill="#0B1712" stroke="'+c+'" stroke-width="2.5"/><path d="M28 9l17 5v17c0 11-7 18-17 23z" fill="'+c+'" opacity=".22"/><text x="28" y="40" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="22" fill="'+c+'">'+l+'</text></svg>';
+    return logo && /^https:\/\/media\.api-sports\.io\//.test(logo) ? '<span class="bip-es"><img src="'+esc(logo)+'" alt="" width="64" height="64" referrerpolicy="no-referrer">'+s+'</span>' : s;
+  }
+  document.addEventListener('error', function(ev){ var i = ev.target; if(i && i.tagName === 'IMG' && i.parentNode && i.parentNode.classList.contains('bip-es')) i.parentNode.classList.add('sin'); }, true);
+  function gCurva(){
+    var ch = (REG || []).filter(function(r){ return (r.res === 'g' || r.res === 'p') && r.u != null; }).slice().reverse();
+    var W = 600, H = 130, acc = 0, ys = [0];
+    ch.forEach(function(r){ acc += r.u; ys.push(acc); });
+    if(ys.length < 2) return '<div class="ca"><span>Resultado acumulado · unidades</span><b>—</b></div><svg viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="none" aria-hidden="true"><path d="M0 '+(H/2)+'H'+W+'" stroke="rgba(255,255,255,.18)" stroke-width="2" stroke-dasharray="6 8" fill="none"/></svg><div class="nota">La curva se dibuja con la primera entrada cerrada.</div>';
+    var mn = Math.min.apply(null, ys), mx = Math.max.apply(null, ys), sp = (mx - mn) || 1;
+    var X = function(i){ return (i / (ys.length - 1) * W).toFixed(1); }, Y = function(v){ return (10 + (1 - (v - mn) / sp) * (H - 20)).toFixed(1); };
+    var pts = ys.map(function(v, i){ return X(i)+' '+Y(v); }), col = acc >= 0 ? '#3BD98A' : '#F97066';
+    return '<div class="ca"><span>Resultado acumulado · unidades</span><b class="'+cls(acc)+'">'+uni(Math.round(acc*100)/100)+'</b></div>'+
+      '<svg viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="none" role="img" aria-label="Curva del resultado acumulado"><defs><linearGradient id="gCu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="'+col+'" stop-opacity=".35"/><stop offset="1" stop-color="'+col+'" stop-opacity="0"/></linearGradient></defs>'+
+      '<path d="M0 '+Y(0)+'H'+W+'" stroke="rgba(255,255,255,.18)" stroke-width="1.5" stroke-dasharray="4 6" fill="none" vector-effect="non-scaling-stroke"/>'+
+      '<path d="M'+pts.join('L')+'L'+W+' '+H+'L0 '+H+'Z" fill="url(#gCu)"/><path d="M'+pts.join('L')+'" fill="none" stroke="'+col+'" stroke-width="2.5" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg>'+
+      '<div class="nota">'+ch.length+(ch.length === 1 ? ' entrada cerrada' : ' entradas cerradas')+' con cuota registrada.</div>';
+  }
+
+  $('cTot').textContent = E.length;
+  $('cGra').textContent = E.filter(function(e){return e.gratis}).length;
+  $('cPro').textContent = E.filter(function(e){return !e.gratis}).length;
+
+  $('tabs').innerHTML = TIPOS.map(function(t,i){
+    return '<button class="tab" role="tab" type="button" aria-selected="'+(i===0)+'" tabindex="'+(i===0?0:-1)+'" data-t="'+t.k+'">'+esc(t.n)+(t.pronto?' <span class="chip o">Pronto</span>':'')+'</button>';
+  }).join('');
+
+  /* ====== ENOJO de Martingalo: {n:0..3, hoy, fin:{r:'g'|'q', ts}} desde el sistema. Prueba: ?demo=1&enojo=0|1|2|3|g|q ====== */
+  var ENOJO = null;
+  function enojoFase(){ var en = ENOJO || {}, f = en.fin; if(f && Date.now() - f.ts < 15 * 60000) return f.r === 'g' ? 'g' : 'q'; return 'n' + Math.max(0, Math.min(3, en.n | 0)); }
+  var MG_TXT = {n0:'Tranquilo', n1:'Calentando', n2:'Enojado', n3:'Furioso', g:'¡Acertó!', q:'Se quemó'};
+  function gCara(f){
+    var C = {n0:['#F5C451','#8A5E10'], n1:['#F59A3C','#8A4A0C'], n2:['#EE6A3A','#7A2A10'], n3:['#E5402F','#6A1208'], g:['#3BD98A','#14633B'], q:['#6B7A72','#2A332E']}[f] || ['#F5C451','#8A5E10'];
+    var T = '#1A0D03', n = f.charAt(0) === 'n' ? +f.charAt(1) : 0, s = '<svg viewBox="0 0 48 48" aria-hidden="true">';
+    var hu = function(x, y, k){ return '<path class="mg-hu'+(k ? ' '+k : '')+'" d="M'+x+' '+y+'c-2.4-1.6-2.4-3.8 0-5.2 2.2-1.4 2.2-3.4 0-4.8" fill="none" stroke="'+(f === 'q' ? '#A9BDB3' : '#F2F7F4')+'" stroke-width="1.8" stroke-linecap="round"/>'; };
+    if(n === 1) s += hu(24, 9);
+    if(n === 2) s += hu(18, 10) + hu(30, 10, 'b');
+    if(n === 3) s += hu(15, 11) + hu(24, 8, 'b') + hu(33, 11, 'c');
+    if(f === 'q') s += hu(24, 9);
+    s += '<g class="mg-ca"><circle cx="24" cy="27" r="17" fill="'+C[0]+'" stroke="'+C[1]+'" stroke-width="1.6"/><ellipse cx="18" cy="19" rx="7" ry="4" fill="#fff" opacity=".22"/>';
+    if(f === 'g') s += '<path d="M14 26q3.5-4.5 7 0M27 26q3.5-4.5 7 0" fill="none" stroke="'+T+'" stroke-width="2.2" stroke-linecap="round"/><path d="M15 32q9 10 18 0z" fill="'+T+'"/>';
+    else if(f === 'q') s += '<path d="M14.5 23.5l5 5M19.5 23.5l-5 5M28.5 23.5l5 5M33.5 23.5l-5 5" stroke="'+T+'" stroke-width="2" stroke-linecap="round"/><path d="M16 36q2-2.4 4 0t4 0 4 0 4 0" fill="none" stroke="'+T+'" stroke-width="2" stroke-linecap="round"/>';
+    else {
+      var b = [0, 1.6, 3.6, 5.4][n];   /* cuánto se inclinan las cejas */
+      s += '<circle cx="17.5" cy="27" r="2.4" fill="'+T+'"/><circle cx="30.5" cy="27" r="2.4" fill="'+T+'"/>';
+      s += '<path d="M12.5 '+(21.5 - b * .5)+'L21.5 '+(21.5 + b * .55)+'M35.5 '+(21.5 - b * .5)+'L26.5 '+(21.5 + b * .55)+'" stroke="'+T+'" stroke-width="'+(2 + n * .35)+'" stroke-linecap="round"/>';
+      s += n === 0 ? '<path d="M17 33q7 5.5 14 0" fill="none" stroke="'+T+'" stroke-width="2.2" stroke-linecap="round"/>'
+        : n === 1 ? '<path d="M18 35h12" stroke="'+T+'" stroke-width="2.2" stroke-linecap="round"/>'
+        : n === 2 ? '<path d="M17 37q7-5.5 14 0" fill="none" stroke="'+T+'" stroke-width="2.4" stroke-linecap="round"/>'
+        : '<rect x="15.5" y="32" width="17" height="6.5" rx="2" fill="#F2F7F4" stroke="'+T+'" stroke-width="1.6"/><path d="M19.75 32v6.5M24 32v6.5M28.25 32v6.5M15.5 35.25h17" stroke="'+T+'" stroke-width="1.1"/>';
+    }
+    return s + '</g></svg>';
+  }
+  function gEnojo(){
+    var f = enojoFase(), hoy = ENOJO && ENOJO.hoy && f.charAt(0) === 'n' && f !== 'n0';
+    return ' · <span class="mg-ba '+f+'" aria-hidden="true"><i></i><i></i><i></i></span><span class="mg-t '+f+'">'+MG_TXT[f]+(hoy ? ' · entra hoy' : '')+'</span>';
+  }
+  function pintar(){
+    var l = E.filter(function(e){
+      return e.tipo===est.tipo && (!est.dep||e.dep===est.dep) &&
+        (!est.acc||(est.acc==='gratis')===!!e.gratis) &&
+        (!est.q||(e.nom+' '+e.dep).toLowerCase().indexOf(est.q)>-1);
+    });
+    if(est.k) l.sort(function(a,b){
+      var x=a[est.k]==null?-1e9:a[est.k], y=b[est.k]==null?-1e9:b[est.k];
+      return est.asc?x-y:y-x;
+    });
+    /* Orden por defecto: la gratuita primera; el resto de mayor a menor ganancia (sin número, al final) */
+    else l.sort(function(a,b){
+      if(!!a.gratis!==!!b.gratis) return a.gratis?-1:1;
+      var x=a.u==null?-1e9:a.u, y=b.u==null?-1e9:b.u;
+      if(x!==y) return y-x;
+      x=a.roi==null?-1e9:a.roi; y=b.roi==null?-1e9:b.roi;
+      return y-x;
+    });
+    var vacio = est.tipo==='B'
+      ? 'Las estrategias de Tipo B (entrada y salida) todavía no están disponibles. Próximamente.'
+      : 'No hay estrategias con ese filtro.';
+    var fz = enojoFase();
+    $('filas').innerHTML = l.length ? l.map(function(e){
+      var mg = false;   /* (11-dic, Mauro) el enojo va por CICLO (filaSen), no en la fila general */
+      return '<tr'+(mg?' class="f-'+fz+'"':'')+'>'+
+        '<td><div class="est"><span class="ico mono'+(e.gratis?' libre':'')+(mg?' mg mg-'+fz:'')+'" aria-hidden="true">'+(mg?gCara(fz):(PEL[e.dep]||''))+'</span><div>'+
+          '<div class="nom">'+esc(e.nom)+' <span class="chip v">'+esc(e.dep)+'</span></div>'+
+          '<div class="tipo"><span class="chip r">En vivo</span> <span class="chip">Solo entrada</span> <span class="chip '+(e.gratis?'v':'o')+'">'+(e.gratis?'Gratis':'Plan')+'</span></div>'+
+          '<div class="estado"><span class="pt" aria-hidden="true"></span>Activa'+(mg?gEnojo():'')+'</div>'+
+        '</div></div></td>'+
+        '<td data-l="Resultado total"><div class="gc"><span class="num mono '+cls(e.u)+'">'+uni(e.u)+'</span>'+(e.cic ? '<small class="afc">ciclos cerrados</small>' : gPuntos(e.id,6))+'</div></td>'+
+        '<td data-l="ROI"><div class="gc"><span class="num mono '+cls(e.roi)+'">'+fmt(e.roi)+'</span>'+gRoi(e.roi)+'</div></td>'+
+        '<td data-l="Antigüedad">'+edad(e.dias)+'</td>'+
+        '<td data-l="Aciertos / fallos"><div class="ea">'+(e.cic ? gAnillo(e.cic.g, e.cic.g + e.cic.q) : gAnillo(e.ac,e.cerr))+gAF(e,'num mono')+'</div></td>'+
+        '<td data-l="Hoy">'+hoy(e)+'</td>'+
+        '<td class="cta"><button type="button" class="btn '+(e.gratis?'verde-l':'oro-l')+'" data-id="'+e.id+'">'+(e.gratis?'<span class="pt" aria-hidden="true"></span>Ver en vivo':CAND+'Contratar')+'</button></td>'+
+      '</tr>';
+    }).join('') : '<tr><td class="vacio" colspan="7">'+vacio+'</td></tr>';
+    $('cuenta').textContent = l.length+(l.length===1?' estrategia':' estrategias');
+  }
+
+  $('tabs').addEventListener('click',function(ev){
+    var b = ev.target.closest('.tab'); if(!b) return;
+    est.tipo = b.dataset.t;
+    [].forEach.call(this.children,function(c){var s=c===b;c.setAttribute('aria-selected',s);c.tabIndex=s?0:-1});
+    pintar();
+  });
+  $('tabs').addEventListener('keydown',function(ev){
+    if(ev.key!=='ArrowRight'&&ev.key!=='ArrowLeft') return;
+    var t=[].slice.call(this.children), i=t.indexOf(document.activeElement); if(i<0) return;
+    var n=t[(i+(ev.key==='ArrowRight'?1:t.length-1))%t.length]; n.focus(); n.click();
+  });
+  $('q').addEventListener('input',function(){est.q=this.value.trim().toLowerCase();pintar()});
+  $('fAcc').addEventListener('change',function(){est.acc=this.value;pintar()});
+  $('fDep').addEventListener('change',function(){est.dep=this.value;pintar()});
+  document.querySelectorAll('thead th[data-k]').forEach(function(th){
+    th.querySelector('button').addEventListener('click',function(){
+      var k=th.dataset.k; est.asc = est.k===k ? !est.asc : false; est.k=k;
+      document.querySelectorAll('thead th[data-k]').forEach(function(o){o.removeAttribute('aria-sort')});
+      th.setAttribute('aria-sort',est.asc?'ascending':'descending');
+      pintar();
+    });
+  });
+
+  var dlg = $('dlg');
+  $('filas').addEventListener('click',function(ev){
+    var b = ev.target.closest('button[data-id]'); if(!b) return;
+    var e = E.filter(function(x){return x.id===b.dataset.id})[0]; if(!e) return;
+    if(e.gratis){ $('vivo').scrollIntoView({behavior:'smooth',block:'start'}); $('vTit').setAttribute('tabindex','-1'); $('vTit').focus({preventScroll:true}); if(bipC.hidden) bipAbrir(true); return; }
+    $('dTit').textContent = e.nom;
+    $('dTipo').textContent = e.dep+' · En vivo · Solo entrada';
+    $('dDatos').innerHTML =
+      '<div><dt>Resultado total</dt><dd class="mono '+cls(e.u)+'">'+uni(e.u)+'</dd></div>'+
+      '<div><dt>ROI</dt><dd class="mono '+cls(e.roi)+'">'+fmt(e.roi)+'</dd></div>'+
+      '<div><dt>Aciertos / fallos</dt><dd>'+gAF(e,'mono')+'</dd></div>'+
+      '<div><dt>Hoy</dt><dd>'+hoy(e)+'</dd></div>';
+    $('dOk').textContent = '';
+    $('dCuerpo').innerHTML = '<div class="candado">'+CAND+'<span>El funcionamiento de esta estrategia es interno. Con un plan, AutoBet hace sus entradas en vivo por vos.</span></div>';
+    $('dAcc').innerHTML = '<button type="button" class="btn" data-x>Cerrar</button><span class="pill v">Planes: próximamente</span>';
+    dlg.showModal();
+  });
+  dlg.addEventListener('click',function(ev){ if(ev.target===dlg||ev.target.closest('[data-x]')) dlg.close(); });
+
+  var medirTop = function(){ document.documentElement.style.setProperty('--alto-top', $('top').offsetHeight + 'px'); };
+  medirTop(); window.addEventListener('resize', medirTop);
+  $('burger').addEventListener('click',function(){
+    var a = $('top').classList.toggle('abierto');
+    this.setAttribute('aria-expanded',a); this.setAttribute('aria-label',a?'Cerrar menú':'Abrir menú');
+  });
+  $('nav').addEventListener('click',function(){ $('top').classList.remove('abierto'); $('burger').setAttribute('aria-expanded','false'); });
+
+  /* ====== ENTRADAS EN VIVO del sistema interno (Radar de Gol) ======
+     Se llena desde el sistema cuando hay partido y entrada automática: {local, visita, liga, merc}
+     Vacío = "escaneando". No se explica la regla: es interna. Vista de prueba: ?demo=1 */
+  /* «Más de 0.5 goles» se muestra corto: «+0.5 goles» */
+  /* Liga + bandera del país de la liga + emoji del deporte (10-dic, Mauro): «⚽ Mexico · Liga MX 🇲🇽», «🏒 NHL 🇺🇸🇨🇦»: deporte antes, bandera después, nunca pegados al texto.
+     El país llega en inglés del proveedor; el mapa nombre → código sale del propio navegador. */
+  var PAISES = null;
+  function nrmPais(t){ return String(t || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/&/g, 'and').replace(/[^a-z]+/g, ' ').trim(); }
+  function banderaIso(c){ return String.fromCodePoint(127397 + c.charCodeAt(0), 127397 + c.charCodeAt(1)); }
+  function banderaPais(nombre){
+    var k = nrmPais(nombre); if(!k) return '';
+    var FIJO = { world: '🌍', england: '🏴󠁧󠁢󠁥󠁮󠁧󠁿', scotland: '🏴󠁧󠁢󠁳󠁣󠁴󠁿', wales: '🏴󠁧󠁢󠁷󠁬󠁳󠁿', 'northern ireland': '🇬🇧' };
+    if(FIJO[k]) return FIJO[k];
+    var ALIAS = { usa: 'US', turkey: 'TR', 'czech republic': 'CZ', 'ivory coast': 'CI', bosnia: 'BA', macedonia: 'MK', 'north macedonia': 'MK', 'congo dr': 'CD', 'dr congo': 'CD', 'hong kong': 'HK', macao: 'MO', palestine: 'PS', 'chinese taipei': 'TW', 'cape verde': 'CV', swaziland: 'SZ', burma: 'MM', myanmar: 'MM', kosovo: 'XK', uae: 'AE', 'south korea': 'KR', 'north korea': 'KP', russia: 'RU', iran: 'IR', syria: 'SY', vietnam: 'VN', laos: 'LA', moldova: 'MD', tanzania: 'TZ', bolivia: 'BO', venezuela: 'VE', brunei: 'BN', gambia: 'GM', curacao: 'CW' };
+    if(ALIAS[k]) return banderaIso(ALIAS[k]);
+    if(!PAISES){
+      PAISES = {};
+      try {
+        var dn = new Intl.DisplayNames(['en'], { type: 'region' }), A = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+        for(var i = 0; i < 26; i++) for(var j = 0; j < 26; j++){ var c = A[i] + A[j], n; try { n = dn.of(c); } catch (_) { n = null; } if(n && n !== c && !/unknown/i.test(n)) PAISES[nrmPais(n)] = c; }
+      } catch (_) {}
+    }
+    return PAISES[k] ? banderaIso(PAISES[k]) : '';
+  }
+  function ligaTxt(liga, e){
+    liga = String(liga || '').trim(); if(!liga) return '';
+    var US = { NHL: ['🇺🇸🇨🇦', '🏒'], NBA: ['🇺🇸', '🏀'], NFL: ['🇺🇸', '🏈'] }, u = US[liga.toUpperCase()];
+    var ban = u ? u[0] : (liga.indexOf(' · ') > 0 ? banderaPais(liga.split(' · ')[0]) : '');
+    var dep = u ? u[1] : (e === 'nba1' || e === 'nba2' ? '🏀' : '⚽');
+    return '<span aria-hidden="true">' + dep + '</span> ' + esc(liga) + (ban ? ' <span aria-hidden="true">' + ban + '</span>' : '');   // siempre un espacio entre emoji y texto
+  }
+  function mTxt(m){ return String(m || '').replace(/^M[aá]s de\s+/i, '+').replace(/^Menos de\s+/i, '-'); }
+  var VIVO = [];
+  if(/[?&]demo=1/.test(location.search)) VIVO = [{id:'demo',cuota:1.8,el:'https://media.api-sports.io/football/teams/435.png',ev:'https://media.api-sports.io/football/teams/451.png',local:'Equipo local',visita:'Equipo visitante',liga:'Partido de prueba',merc:'Más de 0.5 goles'}];
+  function pintarVivo(){
+    var n = VIVO.length;
+    $('vEst').textContent = n
+      ? (n===1?'1 entrada automática activa ahora.':n+' entradas automáticas activas ahora.')
+      : 'Escaneando partidos en vivo. Cuando el sistema entra, la entrada aparece acá y en toda la página, gratis.';
+    var p3 = E.filter(function(e){ return e.id === 'fut3'; })[0] || {};
+    $('vTi').innerHTML = '<div><b>'+nn(MIRA)+'</b><span>Partidos ahora</span></div><div><b style="color:var(--gold)">'+nn(p3.ent)+'</b><span>Entradas</span></div><div><b style="color:var(--verde)">'+nn(p3.ac)+'</b><span>Acertadas</span></div><div><b>'+(p3.cerr ? Math.round(p3.ac/p3.cerr*100)+'%' : '—')+'</b><span>Acierto</span></div>';
+    $('vLista').innerHTML = VIVO.map(function(v){
+      return '<div class="v-ent g"><div class="et"><span class="pt" aria-hidden="true"></span> Entrada automática</div>'+
+        '<div class="bip-m"><div class="bip-vs"><div class="bip-eq">'+gEscudo(v.local,'#3BD98A',v.el)+esc(v.local)+'</div><span aria-hidden="true">VS</span><div class="bip-eq">'+gEscudo(v.visita,'#F5C451',v.ev)+esc(v.visita)+'</div></div><div class="bip-li">'+ligaTxt(v.liga, v.e)+'</div></div>'+
+        '<div class="bip-bo">'+(PEL['Fútbol']||'')+'<div class="tx"><div class="bip-et">La apuesta</div><div class="bip-ap">'+esc(mTxt(v.merc))+'</div></div>'+(v.cuota ? '<div class="bip-cu"><b>x'+Number(v.cuota).toFixed(2).replace('.',',')+'</b><span>CUOTA</span></div>' : '')+'</div></div>';
+    }).join('');
+    bip();
+    var it = VIVO.map(function(v){return '<span><i class="pt"></i><b>Entrada automática</b> '+esc(v.local)+' – '+esc(v.visita)+' · '+esc(mTxt(v.merc))+'</span>'});
+    it.push('<span><i class="pt"></i>Sistema interno en línea</span>',
+      '<span><b>'+E.length+'</b> estrategias activas</span>',
+      '<span><b>Radar de Gol</b> gratis en cada entrada</span>',
+      '<span>Todas las entradas son en vivo</span>',
+      '<span><b>Tipo B</b> próximamente</span>');
+    var g = '<div class="g">'+it.join('')+'</div>';
+    $('pista').innerHTML = g+g+g+g;
+  }
+  function reloj(){ var d=new Date(), z=function(x){return (x<10?'0':'')+x}; $('reloj').textContent = z(d.getHours())+':'+z(d.getMinutes())+':'+z(d.getSeconds()); }
+  reloj(); setInterval(reloj,1000);
+
+  /* ====== REGISTRO de entradas (más nuevas primero) ======
+     {e: id de estrategia, ev: evento, cuota, res: 'g' ganada | 'p' perdida | 'v' en juego, u: unidades, min: hace cuántos minutos}
+     Vacío hasta conectar el sistema. NO cargar entradas inventadas: la vista de prueba es solo con ?demo=1 */
+  var REG = [];
+  var DEMO = /[?&]demo=1/.test(location.search);
+  if(DEMO) REG = [
+    {e:'fut3',ev:'Equipo A – Equipo B',cuota:1.52,res:'v',u:null,min:4},
+    {id:'demo4',e:'fut4',ev:null,cuota:null,res:'v',u:null,min:2},
+    {e:'nba1',ev:'Equipo C – Equipo D',cuota:1.90,res:'v',u:null,min:11},
+    {e:'fut4',ev:'Equipo E – Equipo F',cuota:1.74,res:'g',u:0.74,min:96,mf:[1,1]},
+    {e:'fut3',ev:'Equipo G – Equipo H',cuota:1.48,res:'g',u:0.48,min:141,mf:[1,0]},
+    {e:'nba2',ev:'Equipo I – Equipo J',cuota:1.87,res:'p',u:-1,min:205,mf:[101,97]},
+    {e:'mul5',ev:'Equipo K – Equipo L',cuota:1.95,res:'g',u:0.95,min:262},
+    {e:'nba1',ev:'Equipo M – Equipo N',cuota:1.83,res:'g',u:0.83,min:1500},
+    {e:'fut4',ev:'Equipo O – Equipo P',cuota:1.66,res:'p',u:-1,min:1620}
+  ];
+  if(DEMO) E.forEach(function(e){ var l = REG.filter(function(r){ return r.e === e.id; }), c = l.filter(function(r){ return r.res !== 'v'; }); e.ent = l.length; e.cerr = c.length; e.ac = c.filter(function(r){ return r.res === 'g'; }).length; e.u = c.length ? Math.round(c.reduce(function(s, r){ return s + r.u; }, 0) * 100) / 100 : null; e.roi = c.length ? Math.round(e.u / c.length * 1000) / 10 : null; e.dias = 12; if(e.id === 'mul5') e.cic = {g:3, q:1}; });
+  var hace = function(m){return m<60?'hace '+m+' min':m<1440?'hace '+Math.round(m/60)+' h':'hace '+Math.round(m/1440)+(Math.round(m/1440)===1?' día':' días')};
+  var EST = {g:'<span class="pill g"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 6.5l2.5 2.5 4.5-5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Ganada</span>',p:'<span class="pill p"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 3l6 6M9 3l-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Perdida</span>',v:'<span class="pill v"><span class="pt" aria-hidden="true"></span>En juego</span>'};
+  /* Escudos de NHL, NBA y NFL: el motor solo trae los de fútbol y básquet, así que acá salen por el nombre del equipo.
+     Formato «sigla:nombre[,otro nombre]». Equipo que no está en la lista = se escribe el nombre, como antes. */
+  var LG = {
+    nhl:'ana:anaheim ducks|bos:boston bruins|buf:buffalo sabres|cgy:calgary flames|car:carolina hurricanes|chi:chicago blackhawks|col:colorado avalanche|cbj:columbus blue jackets|dal:dallas stars|det:detroit red wings|edm:edmonton oilers|fla:florida panthers|la:los angeles kings,la kings|min:minnesota wild|mtl:montreal canadiens|nsh:nashville predators|nj:new jersey devils|nyi:new york islanders,ny islanders|nyr:new york rangers,ny rangers|ott:ottawa senators|phi:philadelphia flyers|pit:pittsburgh penguins|sj:san jose sharks|sea:seattle kraken|stl:st louis blues,saint louis blues|tb:tampa bay lightning|tor:toronto maple leafs|utah:utah mammoth,utah hockey club,utah|van:vancouver canucks|vgk:vegas golden knights|wsh:washington capitals|wpg:winnipeg jets',
+    nba:'atl:atlanta hawks|bos:boston celtics|bkn:brooklyn nets|cha:charlotte hornets|chi:chicago bulls|cle:cleveland cavaliers|dal:dallas mavericks|den:denver nuggets|det:detroit pistons|gs:golden state warriors|hou:houston rockets|ind:indiana pacers|lac:los angeles clippers,la clippers|lal:los angeles lakers,la lakers|mem:memphis grizzlies|mia:miami heat|mil:milwaukee bucks|min:minnesota timberwolves|no:new orleans pelicans|ny:new york knicks|okc:oklahoma city thunder|orl:orlando magic|phi:philadelphia 76ers|phx:phoenix suns|por:portland trail blazers|sac:sacramento kings|sa:san antonio spurs|tor:toronto raptors|utah:utah jazz|wsh:washington wizards',
+    nfl:'ari:arizona cardinals|atl:atlanta falcons|bal:baltimore ravens|buf:buffalo bills|car:carolina panthers|chi:chicago bears|cin:cincinnati bengals|cle:cleveland browns|dal:dallas cowboys|den:denver broncos|det:detroit lions|gb:green bay packers|hou:houston texans|ind:indianapolis colts|jax:jacksonville jaguars|kc:kansas city chiefs|lv:las vegas raiders|lac:los angeles chargers,la chargers|lar:los angeles rams,la rams|mia:miami dolphins|min:minnesota vikings|ne:new england patriots|no:new orleans saints|nyg:new york giants,ny giants|nyj:new york jets,ny jets|phi:philadelphia eagles|pit:pittsburgh steelers|sf:san francisco 49ers|sea:seattle seahawks|tb:tampa bay buccaneers|ten:tennessee titans|wsh:washington commanders'
+  }, LGM = null;
+  function nrmEq(s){ return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, ' ').trim(); }
+  function logoDe(nom, logo){
+    if(logo && /^https:\/\/media\.api-sports\.io\/(football|basketball)\/teams\/\d+\.png$/.test(logo)) return logo;
+    if(!LGM){ LGM = {}; Object.keys(LG).forEach(function(l){ LG[l].split('|').forEach(function(t){ var p = t.split(':'); p[1].split(',').forEach(function(n){ LGM[n] = 'https://a.espncdn.com/combiner/i?img=/i/teamlogos/'+l+'/500-dark/'+p[0]+'.png&h=96&w=96'; }); }); }); }
+    return LGM[nrmEq(nom)] || null;
+  }
+  /* Evento con el marcador final en el medio: «Local 2 – 1 Visita» */
+  function evMf(r){
+    var m = r.mf, p = String(r.ev).split(' – ');
+    if(p.length !== 2) return '<span class="ev">'+esc(r.ev)+'</span>';
+    /* Escudo en lugar del nombre cuando lo hay (el nombre queda como texto alternativo y al pasar el mouse); si la imagen falla, vuelve el nombre */
+    var eq = function(nom, logo){ logo = logoDe(nom, logo); return logo ? '<img class="esc-i" src="'+esc(logo)+'" alt="'+esc(nom)+'" title="'+esc(nom)+'" width="30" height="30" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(document.createTextNode(this.alt))">' : esc(nom); };
+    var medio = m && m.length === 2 ? ' <b class="mf mono" aria-label="Final '+(+m[0])+' a '+(+m[1])+'">'+(+m[0])+' – '+(+m[1])+'</b> ' : ' <span class="vs" aria-hidden="true">–</span> ';
+    return '<span class="ev">'+eq(p[0], r.le)+medio+eq(p[1], r.lv)+(m && m.length === 2 ? '<small class="mfl">Final</small>' : '')+'</span>';
+  }
+  function pintarReg(){
+    $('rFilas').innerHTML = REG.length ? REG.map(function(r){
+      var e = E.filter(function(x){return x.id===r.e})[0]; if(!e) return '';
+      return '<tr>'+
+        '<td><div class="est"><span class="ico'+(e.gratis?' libre':'')+'" aria-hidden="true">'+(PEL[e.dep]||'')+'</span><div>'+
+          '<div class="nom">'+esc(e.nom)+' <span class="chip v">'+esc(e.dep)+'</span></div>'+
+          '<div class="tipo"><span class="chip r">En vivo</span> <span class="chip '+(e.gratis?'v':'o')+'">'+(e.gratis?'Gratis':'Plan')+'</span></div></div></div></td>'+
+        '<td data-l="Resultado"><span class="num mono '+cls(r.u)+'">'+uni(r.u)+'</span></td>'+
+        '<td data-l="Cuota"><span class="num mono">'+(r.cuota?'x'+r.cuota.toFixed(2).replace('.',','):'—')+'</span></td>'+
+        '<td data-l="Cuándo"><span class="num mono">'+hace(r.min!=null?r.min:Math.max(0,Math.round((Date.now()-r.ts)/60000)))+'</span></td>'+
+        '<td data-l="Evento">'+(r.ev?evMf(r):'<span class="candado-ev">'+CAND+'Solo con plan</span>')+'</td>'+
+        '<td data-l="Estado">'+(EST[r.res]||'')+'</td></tr>';
+    }).join('') : '<tr><td class="vacio" colspan="6">Todavía no hay entradas registradas. Aparecen acá en cuanto el sistema hace la primera.</td></tr>';
+    $('rCurva').innerHTML = gCurva();
+    $('rCuenta').textContent = REG.length+(REG.length===1?' entrada':' entradas');
+    $('rNota').textContent = DEMO ? 'Vista de prueba: estas entradas son de ejemplo, no son resultados reales.' : '';
+  }
+  pintarReg();
+
+  /* ====== BIP, el robot de Radar de Gol y Localista: popup minimizado que salta cuando hay entrada.
+     Radar de Gol (gratis) muestra partido y apuesta. Localista (plan) avisa que entró: el partido y la apuesta solo
+     los ve la cuenta con acceso (llegan del servidor en `sen`); al resto, «partido reservado». ====== */
+  var bipB = $('bipB'), bipC = $('bipC'), vistas = [], T0 = document.title, parp = 0;
+  try { vistas = JSON.parse(localStorage.getItem('ab_vistas') || '[]') || []; } catch (_) { vistas = []; }
+  function bipAbrir(a){
+    bipC.hidden = !a; bipB.setAttribute('aria-expanded', a);
+    bipB.setAttribute('aria-label', (a ? 'Minimizar' : 'Abrir') + ' a Bip, el robot de Radar de Gol y Localista');
+    if(a) $('bipG').hidden = true; else $('bipG').hidden = !bipLista().length;
+  }
+  function bipLista(){
+    var L = VIVO.map(function(v){ return {id:v.id, e:v.e || 'fut3', local:v.local, visita:v.visita, el:v.el, ev:v.ev, liga:v.liga, merc:v.merc, cuota:v.cuota}; });
+    var R = (typeof REG === 'undefined' || !REG) ? [] : REG;
+    var sv = ((typeof SEN !== 'undefined' && SEN && SEN.vivas) || []).filter(function(x){ return x.e === 'fut4' && x.id; });
+    if(sv.length) sv.forEach(function(x){ L.push({id:x.id, e:'fut4', local:x.local, visita:x.visita, el:x.le, ev:x.lv, liga:x.liga, merc:x.ap, cuota:x.cuota}); });
+    else R.filter(function(r){ return r.e === 'fut4' && r.res === 'v' && r.id; }).forEach(function(r){ L.push({id:r.id, e:'fut4', rs:true}); });
+    return L;
+  }
+  function bipNom(id){ var e = E.filter(function(x){ return x.id === id; })[0]; return e ? e.nom : 'Radar de Gol'; }
+  var MIRA = DEMO ? 37 : null;
+  /* un puntito por partido en vivo (máx. 14), cada uno vagando por el radar */
+  function puntosRadar(){
+    var n = Math.max(3, Math.min(14, MIRA == null ? 5 : MIRA)), s = '';
+    for(var k = 0; k < n; k++){
+      var a = (k * 137.5 + 20) * Math.PI / 180, r = 34 + ((k * 29) % 50);
+      var x = (95 + Math.cos(a) * r).toFixed(1), y = (95 + Math.sin(a) * r).toFixed(1);
+      var dx = (10 + (k * 7) % 12) * (k % 2 ? 1 : -1), dy = (8 + (k * 5) % 12) * (k % 3 ? 1 : -1);
+      s += '<circle class="bip-pu" cx="'+x+'" cy="'+y+'" r="'+(k % 4 === 0 ? 5 : 4)+'" fill="'+(k % 5 === 3 ? '#F5C451' : k % 2 ? '#5BE39C' : '#3BD98A')+'" style="--dx:'+dx+'px;--dy:'+dy+'px;animation-duration:'+(5 + (k * 1.3) % 5).toFixed(1)+'s;animation-delay:-'+(k * 0.9).toFixed(1)+'s"/>';
+    }
+    return s;
+  }
+  $('bipT').addEventListener('error', function(ev){ var i = ev.target; if(i && i.tagName === 'IMG' && i.parentNode) i.parentNode.classList.add('sin'); }, true);
+  $('bipH').insertBefore(bipB.querySelector('svg').cloneNode(true), $('bipH').firstChild);
+  $('bipT').addEventListener('click', function(ev){
+    var b = ev.target.closest('[data-copia]'); if(!b) return;
+    var fin = function(){ b.lastChild.textContent = 'Copiada'; setTimeout(function(){ if(b.lastChild) b.lastChild.textContent = 'Copiar apuesta'; }, 1800); };
+    try { navigator.clipboard.writeText(b.getAttribute('data-copia')).then(fin, fin); } catch (_) { fin(); }
+  });
+  bipB.addEventListener('click', function(){ bipAbrir(bipC.hidden); });
+  $('bipX').addEventListener('click', function(){ bipAbrir(false); bipB.focus(); });
+  bipC.addEventListener('keydown', function(ev){ if(ev.key === 'Escape'){ bipAbrir(false); bipB.focus(); } });
+  function bipSuena(){
+    try {
+      var C = window.AudioContext || window.webkitAudioContext; if(!C) return;
+      var c = new C(), t = c.currentTime;
+      [880, 1320].forEach(function(f, i){ var o = c.createOscillator(), g = c.createGain(); o.type = 'sine'; o.frequency.value = f; g.gain.setValueAtTime(.0001, t + i*.16); g.gain.exponentialRampToValueAtTime(.12, t + i*.16 + .02); g.gain.exponentialRampToValueAtTime(.0001, t + i*.16 + .14); o.connect(g); g.connect(c.destination); o.start(t + i*.16); o.stop(t + i*.16 + .16); });
+    } catch (_) {}
+  }
+  function bipSalta(nom){
+    bipAbrir(true);
+    bipB.classList.remove('salta'); void bipB.offsetWidth; bipB.classList.add('salta');
+    bipSuena();
+    clearInterval(parp); var k = 0;
+    parp = setInterval(function(){ document.title = (k++ % 2) ? T0 : '● ENTRADA de '+(nom || 'Radar de Gol')+' · AutoBet'; if(k > 40){ clearInterval(parp); document.title = T0; } }, 900);
+  }
+  /* ====== GOL: una entrada que estaba en juego pasa a ganada → cartel, confeti, sonido y tiembla toda la página.
+     Solo festeja lo que cambió con la página abierta (nunca al cargar). Prueba: ?demo=1&gol=1 ====== */
+  var GOLV = null, golT = 0, golVistos = [];
+  function golSuena(){
+    try {
+      var C = window.AudioContext || window.webkitAudioContext; if(!C) return;
+      var c = new C(), t = c.currentTime;
+      [523, 659, 784, 1047, 784, 1047, 1319].forEach(function(f, i){ var o = c.createOscillator(), g = c.createGain(), a = t + i*.13, d = i === 6 ? .6 : .12; o.type = 'triangle'; o.frequency.value = f; g.gain.setValueAtTime(.0001, a); g.gain.exponentialRampToValueAtTime(.16, a + .02); g.gain.exponentialRampToValueAtTime(.0001, a + d); o.connect(g); g.connect(c.destination); o.start(a); o.stop(a + d + .02); });
+    } catch (_) {}
+  }
+  function festejar(g){
+    if(!g || !g.id || golVistos.indexOf(g.id) >= 0) return; golVistos.push(g.id);
+    var nom = bipNom(g.e), o = $('gol'), h = document.documentElement, s = '', col = ['#F5C451', '#3BD98A', '#5BE39C', '#F2F7F4', '#D9A93A'];
+    for(var k = 0; k < 60; k++) s += '<i style="left:'+((k * 37 + 11) % 100)+'%;background:'+col[k % 5]+';animation-delay:'+((k * 53) % 140 / 100).toFixed(2)+'s;animation-duration:'+(2 + (k * 17) % 16 / 10).toFixed(1)+'s;--r:'+((k % 2 ? 1 : -1) * (360 + (k * 71) % 540))+'deg"></i>';
+    o.innerHTML = s+'<div class="gol-c">'+(PEL['Fútbol']||'')+'<b>¡GOOOL!</b>'+(g.local ? '<span>'+esc(g.local+' – '+g.visita)+'</span>' : '')+'<em>'+esc(nom)+' · entrada ganada</em></div>';
+    o.hidden = true; void o.offsetWidth; o.hidden = false;
+    h.classList.remove('tiembla'); void h.offsetWidth; h.classList.add('tiembla');
+    setTimeout(function(){ h.classList.remove('tiembla'); }, 1250);
+    setTimeout(function(){ o.hidden = true; o.innerHTML = ''; }, 4300);
+    try { if(navigator.vibrate && navigator.userActivation && navigator.userActivation.hasBeenActive) navigator.vibrate([140, 60, 140, 60, 320]); } catch (_) {}
+    GOLV = g; clearTimeout(golT); golT = setTimeout(function(){ GOLV = null; bip(); }, 20000);
+    bip(); bipAbrir(true);
+    bipB.classList.remove('salta'); void bipB.offsetWidth; bipB.classList.add('salta');
+    golSuena();
+    clearInterval(parp); var n = 0;
+    parp = setInterval(function(){ document.title = (n++ % 2) ? T0 : '¡GOOOL! '+nom+' ganó · AutoBet'; if(n > 20){ clearInterval(parp); document.title = T0; } }, 900);
+  }
+  /* compara lo que estaba en juego antes de la lectura con el registro nuevo */
+  function golesDe(antes){
+    var R = (typeof REG === 'undefined' || !REG) ? [] : REG;
+    antes.forEach(function(v){
+      var r = R.filter(function(x){ return x.id && x.id === v.id && x.res === 'g'; })[0]; if(!r) return;
+      var p = String(r.ev || '').split(' – ');
+      festejar({id: v.id, e: v.e, local: v.local || p[0] || '', visita: v.visita || p[1] || '', el: v.el || r.le, ev: v.ev || r.lv, liga: v.liga, merc: v.merc, cuota: r.cuota || v.cuota});
+    });
+  }
+  function bipFuria(){
+    if(!(enojoFase() === 'n3' && ENOJO && ENOJO.hoy)) return;
+    var k = new Date().toISOString().slice(0, 10), v = null;
+    try { v = localStorage.getItem('ab_furia'); } catch (_) {}
+    if(v === k) return;
+    if(!DEMO) try { localStorage.setItem('ab_furia', k); } catch (_) {}
+    bipAbrir(true);
+    bipB.classList.remove('salta'); void bipB.offsetWidth; bipB.classList.add('salta');
+    bipSuena();
+    clearInterval(parp); var n = 0;
+    parp = setInterval(function(){ document.title = (n++ % 2) ? T0 : 'Martingalo está FURIOSO · AutoBet'; if(n > 20){ clearInterval(parp); document.title = T0; } }, 900);
+  }
+  var bipIdx = 0;
+  function bip(){
+    var L = bipLista(), n = L.length, R = (typeof REG === 'undefined' || !REG) ? [] : REG;
+    var nv0 = L.filter(function(v){ return v.id && vistas.indexOf(v.id) < 0; })[0];
+    if(nv0){ bipIdx = L.indexOf(nv0); GOLV = null; }
+    if(bipIdx >= n) bipIdx = Math.max(0, n - 1);
+    var eid = GOLV ? GOLV.e : n ? L[bipIdx].e : 'fut3', nom = bipNom(eid);
+    var p3 = E.filter(function(e){ return e.id === 'fut3'; })[0] || {};
+    var pe = E.filter(function(e){ return e.id === eid; })[0] || {};
+    var TIL = '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 6.5l2.5 2.5 4.5-5.5" fill="none" stroke="#04140B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+    var CRZ = '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 3l6 6M9 3l-6 6" stroke="#F0907C" stroke-width="2" stroke-linecap="round"/></svg>';
+    var ul = R.filter(function(r){ return r.e === eid; }).slice(0, 10).reverse();
+    var pts = ul.map(function(r){ return r.res === 'g' ? '<span class="g" role="img" aria-label="Ganada">'+TIL+'</span>' : r.res === 'p' ? '<span class="p" role="img" aria-label="Perdida">'+CRZ+'</span>' : '<span class="v" role="img" aria-label="En juego"></span>'; }).join('');
+    for(var k = ul.length; k < 8; k++) pts += '<span class="o" aria-hidden="true"></span>';
+    var fur = '';
+    var pie = fur+'<div class="bip-ul"><div class="ca"><span>Últimas de '+esc(nom)+'</span><b>'+(pe.cerr ? pe.ac+' de '+pe.cerr : 'Todavía ninguna')+'</b></div><div class="bip-ps">'+pts+'</div></div>';
+    var escudo = function(nom, c, logo){ if(logo && /^https:\/\/media\.api-sports\.io\//.test(logo)) return '<span class="bip-es"><img src="'+esc(logo)+'" alt="" width="64" height="64" referrerpolicy="no-referrer">'+escudo(nom, c)+'</span>'; var l = esc((String(nom || '?').trim().charAt(0) || '?').toUpperCase()); return '<svg viewBox="0 0 56 64" aria-hidden="true"><path d="M28 2l24 7v22c0 15-10 25-24 31C14 56 4 46 4 31V9z" fill="#0B1712" stroke="'+c+'" stroke-width="2.5"/><path d="M28 9l17 5v17c0 11-7 18-17 23z" fill="'+c+'" opacity=".22"/><text x="28" y="40" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="22" fill="'+c+'">'+l+'</text></svg>'; };
+    var COP = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 4H6.5A2.5 2.5 0 0 0 4 6.5V16"/></svg>';
+    var FL = function(d){ return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+(d < 0 ? 'M15 5l-7 7 7 7' : 'M9 5l7 7-7 7')+'"/></svg>'; };
+    var pag = n > 1 ? '<div class="bip-pg"><button type="button" data-pg="-1" aria-label="Entrada anterior">'+FL(-1)+'</button><span aria-live="polite">Entrada '+(bipIdx + 1)+' de '+n+' '+L.map(function(_, k){ return '<i'+(k === bipIdx ? ' class="a"' : '')+'></i>'; }).join('')+'</span><button type="button" data-pg="1" aria-label="Entrada siguiente">'+FL(1)+'</button></div>' : '';
+    var gv = GOLV;
+    $('bipT').innerHTML = gv
+      ? '<div class="bip-f gol-f">'+(PEL['Fútbol']||'')+'<h2>¡GOOOL!</h2><em>GANADA</em></div>'+
+        (gv.local ? '<div class="bip-m"><div class="bip-vs"><div class="bip-eq">'+escudo(gv.local,'#3BD98A',gv.el)+esc(gv.local)+'</div><span aria-hidden="true">VS</span><div class="bip-eq">'+escudo(gv.visita,'#F5C451',gv.ev)+esc(gv.visita)+'</div></div>'+(gv.liga ? '<div class="bip-li">'+ligaTxt(gv.liga, gv.e)+'</div>' : '')+'</div>' : '')+
+        (gv.merc || gv.cuota ? '<div class="bip-bo">'+(PEL['Fútbol']||'')+'<div class="tx"><div class="bip-et">La apuesta</div><div class="bip-ap">'+esc(mTxt(gv.merc) || nom)+'</div></div>'+(gv.cuota ? '<div class="bip-cu"><b>x'+Number(gv.cuota).toFixed(2).replace('.',',')+'</b><span>CUOTA</span></div>' : '')+'</div>' : '')+
+        '<div class="bip-ok">'+TIL+'<span>Entrada ganada</span></div>'+pie
+      : n
+      ? '<div class="bip-f"><span class="bip-on" aria-hidden="true"><i></i><b></b></span><h2>¡Entrada de '+esc(nom)+'!</h2><em>EN VIVO</em></div>'+pag+[L[bipIdx]].map(function(v){
+          if(v.rs) return '<div class="bip-m bip-rs">'+CAND+'<b>Partido reservado</b><span>'+esc(nom)+' acaba de entrar en un partido en vivo. El partido y la apuesta son del plan.</span></div>'+
+            '<button type="button" class="bip-cp" data-plan="'+esc(v.e)+'">'+CAND+'<span>Ver '+esc(nom)+'</span></button>';
+          return '<div class="bip-m"><div class="bip-vs"><div class="bip-eq">'+escudo(v.local,'#3BD98A',v.el)+esc(v.local)+'</div><span aria-hidden="true">VS</span><div class="bip-eq">'+escudo(v.visita,'#F5C451',v.ev)+esc(v.visita)+'</div></div><div class="bip-li">'+ligaTxt(v.liga, v.e)+'</div></div>'+
+            '<div class="bip-bo">'+(PEL['Fútbol']||'')+'<div class="tx"><div class="bip-et">La apuesta</div><div class="bip-ap">'+esc(mTxt(v.merc))+'</div></div>'+(v.cuota ? '<div class="bip-cu"><b>x'+Number(v.cuota).toFixed(2).replace('.',',')+'</b><span>CUOTA</span></div>' : '')+'</div>'+
+            '<button type="button" class="bip-cp" data-copia="'+esc(v.local+' – '+v.visita+' · '+mTxt(v.merc))+'">'+COP+'<span>Copiar apuesta</span></button>';
+        }).join('')+pie
+      : '<h2 class="bip-tt">Estoy mirando el fútbol en vivo</h2>'+
+        '<div class="bip-ra" aria-hidden="true"><svg viewBox="0 0 190 190"><circle cx="95" cy="95" r="93" fill="#0B1712" stroke="#2E8B57" stroke-width="1.5"/><circle cx="95" cy="95" r="62" fill="none" stroke="#1C2E26" stroke-width="1.5"/><circle cx="95" cy="95" r="31" fill="none" stroke="#1C2E26" stroke-width="1.5"/><path d="M95 2v186M2 95h186" stroke="#1C2E26" stroke-width="1.5"/>'+puntosRadar()+'</svg><div class="bip-ba"></div><div class="bip-ce">'+(PEL['Fútbol']||'')+'</div></div>'+
+        '<div class="bip-ti"><div><b>'+nn(MIRA)+'</b><span>Partidos ahora</span></div><div><b style="color:var(--gold)">'+nn(p3.ent)+'</b><span>Entradas</span></div><div><b style="color:var(--verde)">'+nn(p3.ac)+'</b><span>Acertadas</span></div></div>'+
+        '<div class="bip-av"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h6l-1 8 9-12h-6z" fill="#F5C451"/></svg><span>Cuando Radar de Gol o Localista entran, <b>salto y te aviso</b>.</span></div>'+pie;
+    $('bipG').textContent = n; $('bipG').hidden = !n || !bipC.hidden;
+    var nuevas = L.filter(function(v){ return v.id && vistas.indexOf(v.id) < 0; });
+    if(nuevas.length){
+      vistas = vistas.concat(nuevas.map(function(v){ return v.id; })).slice(-60);
+      if(!DEMO) try { localStorage.setItem('ab_vistas', JSON.stringify(vistas)); } catch (_) {}
+      bipSalta(bipNom(nuevas[0].e));
+    }
+    if(!n){ clearInterval(parp); document.title = T0; }
+  }
+
+  $('bipT').addEventListener('click', function(ev){ var b = ev.target.closest && ev.target.closest('[data-plan]'); if(!b) return; var f = $('filas').querySelector('button[data-id="'+b.getAttribute('data-plan')+'"]'); bipAbrir(false); if(f) f.click(); });
+  $('bipT').addEventListener('click', function(ev){ var b = ev.target.closest && ev.target.closest('[data-pg]'); if(!b) return; var n = bipLista().length; if(n < 2) return; var d = +b.getAttribute('data-pg'); bipIdx = (bipIdx + d + n) % n; bip(); var f = $('bipT').querySelector('[data-pg="'+d+'"]'); if(f) f.focus(); });
+
+  /* ====== DATOS EN VIVO del detector (solo números y entradas; las reglas viven en el servidor) ====== */
+  var API = 'https://api.accesoia.app/autobet/estado', ultimo = '';
+
+  /* ====== CUENTA: link de un solo uso al mail; la sesión queda en este navegador. Las señales llegan del servidor
+     solo a la cuenta con acceso: esta página no trae ninguna regla. ====== */
+  var CTA = 'https://api.accesoia.app/autobet/cuenta/', TOK = null, CUENTA = null, SEN = null;
+  try { TOK = localStorage.getItem('ab_tok') || null; } catch (_) {}
+  var cDlg = $('cDlg');
+  function cMsg(t, c){ var m = $('cMsg'); m.textContent = t || ''; m.className = 'cta-msg' + (c ? ' ' + c : ''); }
+  function pintarCuenta(){
+    var dentro = !!(TOK && CUENTA);
+    [].forEach.call(document.querySelectorAll('[data-cuenta]'), function(b){ b.textContent = dentro ? 'Mi cuenta' : 'Ingresar'; });
+    $('cTit').textContent = dentro ? 'Mi cuenta' : 'Ingresar';
+    $('cFuera').hidden = dentro; $('cDentro').hidden = !dentro;
+    if(dentro){ $('cQuien').textContent = CUENTA.email; $('cAcc').textContent = CUENTA.acceso === 'todo' ? 'Acceso a todas las señales de todas las estrategias.' : 'Cuenta gratis: ves la estrategia gratuita. Los planes se abren muy pronto.'; }
+  }
+  function salir(){ TOK = null; CUENTA = null; SEN = null; ultimo = ''; try { localStorage.removeItem('ab_tok'); } catch (_) {} pintarCuenta(); pintarSen(); }
+  document.addEventListener('click', function(ev){
+    if(!ev.target.closest('[data-cuenta]')) return;
+    $('top').classList.remove('abierto'); cMsg(''); pintarCuenta(); cDlg.showModal();
+    if(!(TOK && CUENTA)) $('cMail').focus();
+  });
+  cDlg.addEventListener('click', function(ev){ if(ev.target === cDlg || ev.target.closest('[data-x]')) cDlg.close(); });
+  $('cSalir').addEventListener('click', function(){ salir(); cDlg.close(); });
+  $('cForm').addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var m = $('cMail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[a-zA-Z]{2,}$/.test(m)){ cMsg('Revisá el mail: parece incompleto.', 'mal'); $('cMail').focus(); return; }
+    var b = $('cEnviar'); b.disabled = true; cMsg('Enviando…');
+    fetch(CTA + 'entrar', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: m }) })
+      .then(function(r){ return r.json().then(function(j){ return { st: r.status, j: j }; }); })
+      .then(function(x){
+        if(x.j && x.j.ok) cMsg('Listo. Te mandamos un link a ' + m + '. Abrilo desde este mismo navegador. Vence en 20 minutos; si no lo ves, mirá en Spam.', 'bien');
+        else cMsg(x.st === 429 ? 'Demasiados intentos. Probá de nuevo en un rato.' : 'No pudimos mandar el mail. Probá de nuevo en un minuto.', 'mal');
+      }).catch(function(){ cMsg('No pudimos conectar. Revisá tu conexión y probá de nuevo.', 'mal'); })
+      .then(function(){ b.disabled = false; });
+  });
+  /* Llegó desde el link del mail: ?k=código → sesión. El código se saca de la dirección enseguida. */
+  (function(){
+    var m = /[?&]k=([a-f0-9]{48})(?:&|$)/.exec(location.search); if(!m) return;
+    try { history.replaceState(null, '', location.pathname + location.hash); } catch (_) {}
+    fetch(CTA + 'sesion', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ k: m[1] }) })
+      .then(function(r){ return r.json(); })
+      .then(function(j){
+        if(j && j.ok && j.token){ TOK = j.token; CUENTA = { email: j.email, acceso: j.acceso }; try { localStorage.setItem('ab_tok', TOK); } catch (_) {} ultimo = ''; pintarCuenta(); traer(); cDlg.showModal(); }
+        else { pintarCuenta(); cDlg.showModal(); cMsg('Ese link ya se usó o venció. Pedí uno nuevo acá abajo.', 'mal'); }
+      }).catch(function(){});
+  })();
+  function cuando(t){ var d = new Date(t); return d.toLocaleDateString('es', { weekday: 'short', day: 'numeric', month: 'short' }) + ' · ' + d.toLocaleTimeString('es', { hour: '2-digit', minute: '2-digit' }); }
+  function filaSen(x, tipo){
+    var e = E.filter(function(y){ return y.id === x.e; })[0] || { nom: x.e, dep: '' };
+    var est = tipo === 'a' ? '<span class="pill">Agendada</span>' : (EST[x.res] || '');
+    /* Enojo POR CICLO (11-dic, Mauro: «cada vez que falle, en ese ciclo cada vez se enoje más»): la cara sale del monto de esa entrada (2 → calentando, 4 → enojado, 8 → furioso).
+       Cerrada: ganó → festeja; perdió → un nivel más; perdió la última → se quemó. */
+    var fz = null;
+    if(x.e === 'mul5' && x.stake >= 2){
+      var k = Math.max(1, Math.min(3, Math.round(Math.log(x.stake) / Math.LN2)));
+      fz = tipo !== 'h' || (x.res !== 'g' && x.res !== 'p') ? 'n' + k : x.res === 'g' ? 'g' : k >= 3 ? 'q' : 'n' + (k + 1);
+    }
+    return '<tr'+(fz ? ' class="f-'+fz+'"' : '')+'>'+
+      '<td><div class="est"><span class="ico'+(fz ? ' mg mg-'+fz : '')+'" aria-hidden="true">'+(fz ? gCara(fz) : (PEL[e.dep]||''))+'</span><div><div class="nom">'+esc(e.nom)+'</div>'+(fz ? '<div class="estado mg-e"><span class="mg-ba '+fz+'" aria-hidden="true"><i></i><i></i><i></i></span><span class="mg-t '+fz+'">'+MG_TXT[fz]+'</span></div>' : '')+'</div></div></td>'+
+      '<td data-l="Apuesta"><span class="ap">'+esc(x.ap || '—')+'</span></td>'+
+      '<td data-l="Monto"><span class="num mono">'+(x.stake != null ? x.stake + ' u' : '—')+'</span></td>'+
+      '<td data-l="Cuota"><span class="num mono">'+(x.cuota ? 'x' + x.cuota.toFixed(2).replace('.', ',') : '—')+'</span></td>'+
+      '<td data-l="Evento">'+evMf({ ev: x.local + ' – ' + x.visita, mf: x.mf, le: x.le, lv: x.lv })+(x.liga ? '<span class="lg">'+ligaTxt(x.liga, x.e)+'</span>' : '')+'</td>'+
+      '<td data-l="Cuándo"><span class="num mono">'+(tipo === 'a' ? esc(cuando(x.t0)) : hace(Math.max(0, Math.round((Date.now() - x.ts) / 60000))))+'</span></td>'+
+      '<td data-l="Estado">'+est+(tipo === 'h' && x.u != null ? ' <span class="num mono '+cls(x.u)+'">'+uni(x.u)+'</span>' : '')+'</td></tr>';
+  }
+  function tablaSen(tit, filas, tipo, vacio){
+    return '<h3>'+tit+'</h3><div class="panel"><table><caption class="sr">'+tit+'</caption><thead><tr><th scope="col">Estrategia</th><th scope="col">Apuesta</th><th scope="col">Monto</th><th scope="col">Cuota</th><th scope="col">Evento</th><th scope="col">Cuándo</th><th scope="col">Estado</th></tr></thead><tbody>'+
+      (filas.length ? filas.map(function(x){ return filaSen(x, tipo); }).join('') : '<tr><td class="vacio" colspan="7">'+vacio+'</td></tr>')+'</tbody></table></div>';
+  }
+  var CIC_E = {v:'<span class="pt" aria-hidden="true"></span>En juego', h:'Entra hoy', e:'Espera su partido'};
+  function pintarCic(){
+    var s = $('ciclos'), en = ENOJO || {}, L = en.ciclos || [], U = en.cerr || [];
+    if(!L.length && !U.length){ s.hidden = true; $('ciCuerpo').innerHTML = ''; return; }
+    s.hidden = false;
+    $('ciCuerpo').innerHTML = (L.length ? '<ul class="cic-g">'+L.map(function(c){
+        var f = 'n' + Math.max(1, Math.min(3, c.n | 0));
+        return '<li class="cic-c f-'+f+'"><span class="ico mg mg-'+f+'" aria-hidden="true">'+gCara(f)+'</span><span class="mg-t '+f+'">'+MG_TXT[f]+'</span><span class="cic-e">'+(CIC_E[c.est] || CIC_E.e)+'</span></li>';
+      }).join('')+'</ul>' : '<p class="baj">Ahora no hay ningún ciclo abierto: Martingalo está tranquilo.</p>')+
+      (U.length ? '<h3>Últimos ciclos cerrados</h3><ul class="cic-u">'+U.map(function(u){
+        var f = u.r === 'g' ? 'g' : 'q';
+        return '<li>'+gCara(f)+'<span class="mg-t '+f+'">'+MG_TXT[f]+'</span><span class="num mono">'+hace(Math.max(0, Math.round((Date.now() - u.ts) / 60000)))+'</span></li>';
+      }).join('')+'</ul>' : '');
+  }
+  function pintarSen(){
+    var s = $('senales');
+    if(!SEN){ s.hidden = true; $('sCuerpo').innerHTML = ''; return; }
+    s.hidden = false;
+    $('sCuerpo').innerHTML = tablaSen('En juego ahora', SEN.vivas || [], 'v', 'Ahora no hay ninguna entrada en juego.')+
+      tablaSen('Agendadas', SEN.prox || [], 'a', 'No hay entradas agendadas.')+
+      tablaSen('Últimas cerradas', SEN.hist || [], 'h', 'Todavía no hay entradas cerradas.');
+  }
+  function aplicar(d){
+    E.forEach(function(e){
+      var x = d.estr && d.estr[e.id]; if(!x) return;
+      e.ent = x.ent; e.ac = x.ac; e.cerr = x.cerr; e.ult = x.ult || ''; e.cic = x.cg != null && x.cq != null ? {g:x.cg, q:x.cq} : null; e.roi = x.roi; e.u = x.u; e.dias = x.ent ? x.dias : null; e.hoy = x.viva ? true : null; e.n24 = x.viva ? 0 : x.n24;
+    });
+    var antes = bipLista();
+    VIVO = d.vivo || []; REG = d.reg || []; MIRA = d.mirando == null ? null : d.mirando;
+    ENOJO = d.enojo || null;
+    if(TOK){ if(d.cuenta){ CUENTA = d.cuenta; SEN = d.sen || null; } else salir(); }   // sesión vencida: se cierra sola
+    pintar(); pintarReg(); pintarVivo(); pintarCuenta(); pintarSen(); pintarCic();
+    golesDe(antes);
+  }
+  function traer(){
+    fetch(API, TOK ? { cache: 'no-store', headers: { Authorization: 'Bearer ' + TOK } } : { cache: 'no-store' }).then(function(r){ return r.json(); }).then(function(d){
+      if(!d || !d.ok) return;
+      ENOJO = d.enojo || null; var s = JSON.stringify([d.estr, d.vivo, d.reg, d.mirando, d.cuenta, d.sen, d.enojo && [d.enojo.ciclos, d.enojo.cerr], enojoFase()]); if(s === ultimo) return; ultimo = s;
+      aplicar(d);
+    }).catch(function(){});
+  }
+  if(!DEMO){ traer(); setInterval(traer, 30000); document.addEventListener('visibilitychange', function(){ if(!document.hidden) traer(); }); }
+
+  if(DEMO){ var mq = /[?&]enojo=([0-3gq])/.exec(location.search); if(mq) ENOJO = /[gq]/.test(mq[1]) ? {n:0, hoy:false, fin:{r:mq[1], ts:Date.now()}} : {n:+mq[1], hoy:true, fin:null}; }
+  pintarVivo();
+  pintar();
+  pintarCuenta();
+  if(DEMO && /[?&]ciclo=1/.test(location.search)){ var dm = function(st, res){ return {e:'mul5', local:'Equipo K', visita:'Equipo L', liga:'Liga de ejemplo', ap:'Apuesta de ejemplo', stake:st, cuota:1.9, t0:Date.now() + 3600000, ts:Date.now() - 600000, res:res || 'v', u:res === 'g' ? st * .9 : res === 'p' ? -st : null}; }; SEN = {vivas:[dm(2), dm(4), dm(8)], prox:[dm(4)], hist:[dm(4, 'g'), dm(2, 'p'), dm(4, 'p'), dm(8, 'p')]}; pintarSen(); ENOJO = {n:3, hoy:true, fin:null, ciclos:[{n:3, est:'v'}, {n:2, est:'h'}, {n:2, est:'e'}, {n:1, est:'v'}, {n:1, est:'e'}], cerr:[{r:'g', ts:Date.now() - 3600000}, {r:'q', ts:Date.now() - 26 * 3600000}]}; pintarCic(); }
+  if(DEMO && /[?&]gol=1/.test(location.search)) setTimeout(function(){ festejar({id:'demo-gol', e:'fut3', local:'Equipo A', visita:'Equipo B', liga:'Liga de ejemplo', merc:'Más de 0.5 goles', cuota:1.53}); }, 1200);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+/* Navbar único de MasterProps: portada, blog y páginas legales en todos los idiomas.
+   El HTML lo estampa scripts/navbar.py; lo que cambia por página (idioma, enlace activo, selector de idioma)
+   lo pone ese script. Lo propio de la portada en celular (desplegable de idioma, links que se esconden al bajar)
+   sigue en template.html. */
+.navbar {
+  position: sticky; top: 0; z-index: 100;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 12px max(1.1rem, calc((100% - 1176px) / 2));
+  background: rgba(11,10,8,0.92); border-bottom: 1px solid rgba(245,239,224,0.08);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+}
+.navbar .logo {
+  direction: ltr; unicode-bidi: isolate; display: inline-flex; align-items: baseline;
+  font-family: 'Orbitron', sans-serif; font-size: 1.3rem; font-weight: 900; letter-spacing: 2px;
+  color: #d4a520; -webkit-text-fill-color: #d4a520; background: none; text-shadow: none; text-decoration: none;
+}
+.navbar .logo span { color: #b8ad96; -webkit-text-fill-color: #b8ad96; font-family: 'Inter', sans-serif; font-size: 0.7rem; letter-spacing: 0; margin-left: 4px; vertical-align: baseline; }
+.navbar .nav-links { display: flex; flex: 1; justify-content: center; gap: 4px; }
+.navbar .nav-links a {
+  display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px;
+  border-radius: 999px; border: 1px solid transparent; color: #c9bfa8; font-size: 0.88rem; font-weight: 600;
+  text-decoration: none; transition: all 0.3s;
+}
+/* Hover sin borde: con borde parecía un segundo botón seleccionado pegado al activo. El activo también responde. */
+.navbar .nav-links a:hover { color: #f5efe0; background: rgba(245,239,224,0.06); border-color: transparent; }
+.navbar .nav-links a.active { color: #f5efe0; background: rgba(212,165,32,0.12); border-color: rgba(212,165,32,0.35); }
+.navbar .nav-links a.active:hover { background: rgba(212,165,32,0.2); border-color: rgba(212,165,32,0.55); }
+/* Las 18 banderas quedan en el HTML (Google, sin JS) y mp-chip.js las convierte en el chip «ES · 2.50».
+   Se ocultan acá y no en ese script, que carga con defer: antes se veían un instante y el menú saltaba. */
+.navbar .lang-switcher, .navbar .lang-toggle { display: none; }
+
+/* Menú centrado en la página: con flex + space-between quedaba centrado entre el logo y el chip de idioma,
+   que miden distinto. Dos columnas laterales iguales lo centran de verdad. */
+@media (min-width: 769px) {
+  .navbar { display: grid; grid-template-columns: 1fr auto 1fr; }
+  .navbar .logo { justify-self: start; }
+  .navbar #mpReg, .navbar .lang-switcher { justify-self: end; }
+}
+
+/* Celular: logo + idioma arriba, los tres links abajo en partes iguales */
+@media (max-width: 768px) {
+  .navbar { flex-wrap: wrap; gap: 8px 10px; padding: 8px 1.1rem; overflow-anchor: none; }
+  .navbar .logo { font-size: 1rem; letter-spacing: 1px; }
+  .navbar .nav-links { order: 3; flex: 1 1 100%; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+  .navbar .nav-links a { justify-content: center; min-height: 38px; padding: 0 8px; font-size: 0.84rem; border-color: rgba(245,239,224,0.1); }
+  /* Reserva el alto del chip (40px) en la primera fila: sin esto los links bajaban cuando aparecía */
+  .navbar::after { content: ''; order: 1; height: 40px; }
+}
+@media (max-width: 360px) {
+  .navbar .logo { font-size: 0.86rem; letter-spacing: 0.5px; }
+  .navbar .nav-links a { white-space: nowrap; font-size: 0.78rem; padding: 0 4px; }
+}

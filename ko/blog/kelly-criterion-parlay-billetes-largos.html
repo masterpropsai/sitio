@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>🧮 팔레이에 적용한 켈리 기준: 베팅 금액 최적화하는 법</title>
+<meta name="description" content="켈리 기준은 엣지에 따라 뱅크롤의 몇 %를 걸어야 하는지 최적 비율을 알려줍니다. 수치 예시와 안전한 &quot;부분 켈리&quot;까지, 팔레이에 맞게 정리했습니다.">
+<link rel="canonical" href="https://masterprops.ai/ko/blog/kelly-criterion-parlay-billetes-largos">
+<link rel="alternate" hreflang="es" href="https://masterprops.ai/blog/kelly-criterion-parlay-billetes-largos">
+<link rel="alternate" hreflang="en" href="https://masterprops.ai/en/blog/kelly-criterion-parlay-billetes-largos">
+<link rel="alternate" hreflang="pt" href="https://masterprops.ai/pt/blog/kelly-criterion-parlay-billetes-largos">
+<link rel="alternate" hreflang="it" href="https://masterprops.ai/it/blog/kelly-criterion-parlay-billetes-largos">
+<link rel="alternate" hreflang="fr" href="https://masterprops.ai/fr/blog/kelly-criterion-parlay-billetes-largos">
+<link rel="alternate" hreflang="ru" href="https://masterprops.ai/ru/blog/kelly-criterion-parlay-billetes-largos">
+<link rel="alternate" hreflang="de" href="https://masterprops.ai/de/blog/kelly-criterion-parlay-billetes-largos">
+<link rel="alternate" hreflang="nl" href="https://masterprops.ai/nl/blog/kelly-criterion-parlay-billetes-largos">
+<link rel="alternate" hreflang="pl" href="https://masterprops.ai/pl/blog/kelly-criterion-parlay-billetes-largos">
+<link rel="alternate" hreflang="tr" href="https://masterprops.ai/tr/blog/kelly-criterion-parlay-billetes-largos">
+<link rel="alternate" hreflang="ar" href="https://masterprops.ai/ar/blog/kelly-criterion-parlay-billetes-largos">
+<link rel="alternate" hreflang="zh" href="https://masterprops.ai/zh/blog/kelly-criterion-parlay-billetes-largos">
+<link rel="alternate" hreflang="ja" href="https://masterprops.ai/ja/blog/kelly-criterion-parlay-billetes-largos">
+<link rel="alternate" hreflang="ko" href="https://masterprops.ai/ko/blog/kelly-criterion-parlay-billetes-largos">
+<link rel="alternate" hreflang="id" href="https://masterprops.ai/id/blog/kelly-criterion-parlay-billetes-largos">
+<link rel="alternate" hreflang="vi" href="https://masterprops.ai/vi/blog/kelly-criterion-parlay-billetes-largos">
+<link rel="alternate" hreflang="th" href="https://masterprops.ai/th/blog/kelly-criterion-parlay-billetes-largos">
+<link rel="alternate" hreflang="hi" href="https://masterprops.ai/hi/blog/kelly-criterion-parlay-billetes-largos">
+<link rel="alternate" hreflang="x-default" href="https://masterprops.ai/blog/kelly-criterion-parlay-billetes-largos">
+<meta property="og:title" content="🧮 팔레이에 적용한 켈리 기준: 베팅 금액 최적화하는 법">
+<meta property="og:description" content="켈리 기준은 엣지에 따라 뱅크롤의 몇 %를 걸어야 하는지 최적 비율을 알려줍니다. 수치 예시와 안전한 &quot;부분 켈리&quot;까지, 팔레이에 맞게 정리했습니다.">
+<meta property="og:url" content="https://masterprops.ai/ko/blog/kelly-criterion-parlay-billetes-largos">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://masterprops.ai/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="🧮 팔레이에 적용한 켈리 기준: 베팅 금액 최적화하는 법">
+<meta name="twitter:description" content="켈리 기준은 엣지에 따라 뱅크롤의 몇 %를 걸어야 하는지 최적 비율을 알려줍니다. 수치 예시와 안전한 &quot;부분 켈리&quot;까지, 팔레이에 맞게 정리했습니다.">
+<meta name="twitter:image" content="https://masterprops.ai/og-image.png">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#d4a520">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Orbitron:wght@700;900&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "팔레이에 적용한 켈리 기준: 베팅 금액 최적화하는 법 | MasterProps", "description": "켈리 기준은 엣지에 따라 뱅크롤의 몇 %를 걸어야 하는지 최적 비율을 알려줍니다. 수치 예시와 안전한 \"부분 켈리\"까지, 팔레이에 맞게 정리했습니다.", "datePublished": "2026-06-25", "author": {"@type": "Organization", "name": "MasterProps"}, "publisher": {"@type": "Organization", "name": "MasterProps", "logo": {"@type": "ImageObject", "url": "https://masterprops.ai/icon-512.png"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://masterprops.ai/ko/blog/kelly-criterion-parlay-billetes-largos"}, "image": "https://masterprops.ai/og-image.png", "inLanguage": "ko"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "왜 풀 켈리가 아니라 부분 켈리인가요?", "acceptedAnswer": {"@type": "Answer", "text": "풀 켈리는 확률을 완벽하게 추정한다고 가정하기 때문입니다. 현실에서는 추정에 오차가 있고 — 확률이 10% 틀리면 30% 이상 더 걸게 됩니다. 부분 켈리(1/4 또는 1/2)는 최적 성장을 크게 잃지 않으면서 그런 오차를 막아 줍니다."}}, {"@type": "Question", "name": "추정 확률이 틀리면 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "실제 확률을 과대평가하면(근거보다 자신감이 크면) 켈리가 더 많이 걸게 만들고 장기적으로 뱅크롤을 잃게 됩니다. 그래서 항상 켈리 1/4을 쓰세요 — 그 오차를 막아 줍니다."}}, {"@type": "Question", "name": "엣지가 아주 작아도(1-2%) 켈리가 쓸모 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네, 하지만 베팅 금액이 아주 작아집니다(엣지 1%에서 켈리 1/4이면 뱅크롤의 약 0.05%). 실전에서는 엣지 3% 미만은 따라 베팅할 만한 가치가 없습니다 — 추정 오차가 엣지보다 크기 때문입니다."}}, {"@type": "Question", "name": "\"배당이 좋아 보이면\" 켈리보다 더 걸어도 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "수학적으로는 아닙니다. \"배당이 좋아 보인다\"는 느낌은 인지 편향일 수 있습니다. 공식이 뱅크롤의 2%라고 하는데 5%를 걸면 장기 EV는 줄고 변동성은 커집니다. 켈리를 무시하는 사람은 언젠가 뱅크롤을 날리기 쉽습니다."}}, {"@type": "Question", "name": "이미 연패 중이어도 켈리가 통하나요?", "acceptedAnswer": {"@type": "Answer", "text": "네, 오히려 그럴 때 더 그렇습니다. 켈리는 베팅 금액을 현재 뱅크롤의 %로 정하므로 잃으면 자동으로 줄어듭니다. \"만회\"하려고 더 거는 것(역마틴게일)은 파산으로 가는 지름길입니다. 켈리는 현재 뱅크롤을 지키도록 강제합니다."}}]}</script>
+<link rel="stylesheet" href="/nav.css?v=2">
+<style>
+:root{--bg:#0a0a0f;--card:#111118;--gold:#d4a520;--gold-l:#f0c850;--gold-d:#a07d18;--text:#f0ece0;--text-s:#8a8578;--green:#22c55e;--red:#ef4444;--border:rgba(212,165,32,0.18);--pink:#ff335c}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;min-height:100vh}
+.container{max-width:780px;margin:0 auto;padding:36px 24px 80px}
+.crumb{font-size:.8rem;color:var(--text-s);margin-bottom:18px}
+.crumb a{color:var(--gold);text-decoration:none}
+.badge{display:inline-block;background:linear-gradient(135deg,var(--gold),var(--gold-l));color:#000;font-weight:800;font-size:.7rem;padding:4px 12px;border-radius:30px;letter-spacing:1px;text-transform:uppercase;margin-bottom:14px}
+h1{font-family:'Orbitron',sans-serif;font-size:2.2rem;font-weight:900;line-height:1.18;color:var(--text);margin-bottom:18px;letter-spacing:-.5px}
+.meta{display:flex;gap:16px;font-size:.82rem;color:var(--text-s);margin-bottom:30px;padding-bottom:24px;border-bottom:1px solid var(--border)}
+.hero{background:linear-gradient(135deg,rgba(212,165,32,0.08),rgba(212,165,32,0.02));border:1px solid var(--border);border-radius:16px;padding:24px;margin-bottom:28px;font-size:1.05rem}
+.hero b{color:var(--gold)}
+h2{font-family:'Poppins',sans-serif;font-size:1.5rem;font-weight:800;color:var(--text);margin-top:38px;margin-bottom:14px;line-height:1.3}
+h3{font-family:'Poppins',sans-serif;font-size:1.15rem;font-weight:700;color:var(--gold-l);margin-top:24px;margin-bottom:10px}
+p{margin-bottom:16px;font-size:1.02rem;color:#e8e4d8}
+ul,ol{margin:0 0 18px 22px}
+li{margin-bottom:8px;color:#e8e4d8}
+strong{color:var(--gold-l);font-weight:700}
+em{color:var(--text);font-style:normal;background:rgba(212,165,32,0.08);padding:1px 6px;border-radius:4px}
+blockquote{border-left:3px solid var(--gold);padding:8px 16px;margin:18px 0;background:rgba(212,165,32,0.05);color:var(--text-s);font-style:italic}
+table{width:100%;border-collapse:collapse;margin:18px 0;background:var(--card);border-radius:10px;overflow:hidden}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--border);font-size:.92rem}
+th{background:rgba(212,165,32,0.12);color:var(--gold);font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:.5px}
+td{color:#e8e4d8}
+.cta-box{background:linear-gradient(135deg,var(--card),rgba(212,165,32,0.04));border:1.5px solid var(--gold);border-radius:14px;padding:24px;margin:30px 0;text-align:center}
+.cta-box h3{font-family:'Orbitron',sans-serif;color:var(--gold);margin-top:0;font-size:1.2rem;margin-bottom:8px}
+.cta-box p{margin-bottom:14px;font-size:.95rem}
+.cta-btn{display:inline-block;background:linear-gradient(135deg,var(--gold),var(--gold-l));color:#000;font-weight:800;padding:12px 26px;border-radius:30px;text-decoration:none;font-size:.95rem;letter-spacing:.5px;transition:transform .2s}
+.cta-btn:hover{transform:scale(1.04)}
+.related{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px;margin-top:36px}
+.related h3{margin-top:0;color:var(--gold);font-family:'Orbitron',sans-serif;font-size:1rem;letter-spacing:.5px;text-transform:uppercase}
+.related-list{list-style:none;margin:0;padding:0}
+.related-list li{margin:8px 0;padding:0}
+.related-list a{color:#e8e4d8;text-decoration:none;font-size:.95rem;display:block;padding:6px 0;border-bottom:1px solid rgba(212,165,32,0.06);transition:color .2s}
+.related-list a:hover{color:var(--gold)}
+.related-list a::before{content:"→ ";color:var(--gold);font-weight:700}
+.footer{text-align:center;padding:30px 20px;color:var(--text-s);font-size:.85rem;border-top:1px solid var(--border);margin-top:50px}
+.footer a{color:var(--gold);text-decoration:none}
+@media(max-width:600px){h1{font-size:1.6rem}h2{font-size:1.25rem}.container{padding:24px 18px 60px}}
+
+/* a11y */
+.crumb a, .footer a, .container p a, .container li a, .hero-blog a { text-decoration: underline; }
+</style>
+<script src="/mp-pv.js" defer></script>
+<script src="/mp-chip.js?v=2" defer></script>
+<link rel="stylesheet" href="/blog/blog.css?v=7">
+</head>
+<body>
+<nav class="navbar" id="mp-nav">
+  <a class="logo" href="/ko/" aria-label="MasterProps">MASTERPROPS<span>.ai</span></a>
+  <div class="nav-links">
+    <a href="/ko/#billetes">조합</a>
+    <a href="/ko/blog/" class="active">블로그</a>
+    <a href="https://gambeta.ai">Gambeta</a>
+  </div>
+  <div class="lang-switcher" id="mp-langs"><a class="lang-flag" href="/blog/kelly-criterion-parlay-billetes-largos" hreflang="es" lang="es" title="Español"><img src="https://flagcdn.com/w40/ar.png" width="20" height="15" alt="Español"></a><a class="lang-flag" href="/en/blog/kelly-criterion-parlay-billetes-largos" hreflang="en" lang="en" title="English"><img src="https://flagcdn.com/w40/us.png" width="20" height="15" alt="English"></a><a class="lang-flag" href="/pt/blog/kelly-criterion-parlay-billetes-largos" hreflang="pt" lang="pt" title="Português"><img src="https://flagcdn.com/w40/br.png" width="20" height="15" alt="Português"></a><a class="lang-flag" href="/it/blog/kelly-criterion-parlay-billetes-largos" hreflang="it" lang="it" title="Italiano"><img src="https://flagcdn.com/w40/it.png" width="20" height="15" alt="Italiano"></a><a class="lang-flag" href="/fr/blog/kelly-criterion-parlay-billetes-largos" hreflang="fr" lang="fr" title="Français"><img src="https://flagcdn.com/w40/fr.png" width="20" height="15" alt="Français"></a><a class="lang-flag" href="/ru/blog/kelly-criterion-parlay-billetes-largos" hreflang="ru" lang="ru" title="Русский"><img src="https://flagcdn.com/w40/ru.png" width="20" height="15" alt="Русский"></a><a class="lang-flag" href="/de/blog/kelly-criterion-parlay-billetes-largos" hreflang="de" lang="de" title="Deutsch"><img src="https://flagcdn.com/w40/de.png" width="20" height="15" alt="Deutsch"></a><a class="lang-flag" href="/nl/blog/kelly-criterion-parlay-billetes-largos" hreflang="nl" lang="nl" title="Nederlands"><img src="https://flagcdn.com/w40/nl.png" width="20" height="15" alt="Nederlands"></a><a class="lang-flag" href="/pl/blog/kelly-criterion-parlay-billetes-largos" hreflang="pl" lang="pl" title="Polski"><img src="https://flagcdn.com/w40/pl.png" width="20" height="15" alt="Polski"></a><a class="lang-flag" href="/tr/blog/kelly-criterion-parlay-billetes-largos" hreflang="tr" lang="tr" title="Türkçe"><img src="https://flagcdn.com/w40/tr.png" width="20" height="15" alt="Türkçe"></a><a class="lang-flag" href="/ar/blog/kelly-criterion-parlay-billetes-largos" hreflang="ar" lang="ar" title="العربية"><img src="https://flagcdn.com/w40/sa.png" width="20" height="15" alt="العربية"></a><a class="lang-flag" href="/zh/blog/kelly-criterion-parlay-billetes-largos" hreflang="zh" lang="zh" title="简体中文"><img src="https://flagcdn.com/w40/cn.png" width="20" height="15" alt="简体中文"></a><a class="lang-flag" href="/ja/blog/kelly-criterion-parlay-billetes-largos" hreflang="ja" lang="ja" title="日本語"><img src="https://flagcdn.com/w40/jp.png" width="20" height="15" alt="日本語"></a><a class="lang-flag active" href="/ko/blog/kelly-criterion-parlay-billetes-largos" hreflang="ko" lang="ko" title="한국어"><img src="https://flagcdn.com/w40/kr.png" width="20" height="15" alt="한국어"></a><a class="lang-flag" href="/id/blog/kelly-criterion-parlay-billetes-largos" hreflang="id" lang="id" title="Bahasa Indonesia"><img src="https://flagcdn.com/w40/id.png" width="20" height="15" alt="Bahasa Indonesia"></a><a class="lang-flag" href="/vi/blog/kelly-criterion-parlay-billetes-largos" hreflang="vi" lang="vi" title="Tiếng Việt"><img src="https://flagcdn.com/w40/vn.png" width="20" height="15" alt="Tiếng Việt"></a><a class="lang-flag" href="/th/blog/kelly-criterion-parlay-billetes-largos" hreflang="th" lang="th" title="ไทย"><img src="https://flagcdn.com/w40/th.png" width="20" height="15" alt="ไทย"></a><a class="lang-flag" href="/hi/blog/kelly-criterion-parlay-billetes-largos" hreflang="hi" lang="hi" title="हिन्दी"><img src="https://flagcdn.com/w40/in.png" width="20" height="15" alt="हिन्दी"></a></div></nav>
+<main>
+<article class="container">
+<div class="crumb"><a href="/ko/">MasterProps</a> · <a href="/ko/blog/">블로그</a> · 뱅크롤</div>
+<span class="badge">뱅크롤</span>
+<h1>팔레이에 적용한 켈리 기준: 수학적으로 최적인 베팅 금액 계산</h1>
+<div class="meta">
+<span>📅 2026년 6월 25일</span>
+<span>⏱️ 읽는 시간 약 6분</span>
+<span>🤖 MasterProps AI</span>
+</div>
+<div class="hero">1956년 수학자 <b>존 켈리(John Kelly)</b>는 엣지에 따라 뱅크롤의 몇 %를 걸어야 하는지 최적 비율을 알려주는 공식을 발표했습니다. 파산 없이 기하급수적으로 성장하기 위한 수학적 토대입니다. 팔레이에 적용하려면 몇 가지 조정이 필요합니다 — 실제 숫자로 설명합니다.</div>
+
+<h2>🧮 기본 공식</h2>
+<p>단폴더라면:</p>
+<p><strong>Kelly% = (배당 × 확률 - 1) / (배당 - 1)</strong></p>
+<p>여기서:</p>
+<ul>
+<li><strong>배당</strong>: 소수점 배당(예: 2.10).</li>
+<li><strong>확률</strong>: 내가 추정한 실제 성공 확률(0에서 1 사이).</li>
+</ul>
+<blockquote>예: 배당 2.10, 실제 확률 55%(0.55). Kelly% = (2.10 × 0.55 - 1) / (2.10 - 1) = (1155 - 1) / 1.10 = 0155 / 1.10 = 14.1%. 즉 뱅크롤의 14%를 걸어야 합니다.</blockquote>
+
+<h2>⚠️ 풀 켈리가 위험한 이유</h2>
+<p>켈리는 실제 확률을 정확히 안다고 가정합니다. 현실에서는 추정에 오차가 있고 — 확률이 5%만 틀려도 최적 뱅크롤보다 30-40% 더 걸게 될 수 있습니다.</p>
+<p>프로들은 <strong>부분 켈리</strong>를 씁니다: 공식이 알려주는 켈리의 1/4 또는 1/2만 거는 것입니다. 그러면:</p>
+<ul>
+<li>변동성을 크게 줄입니다.</li>
+<li>추정 오차에 강해집니다.</li>
+<li>엣지가 진짜라면 여전히 장기 성장을 극대화합니다.</li>
+</ul>
+
+<h2>📊 팔레이에 적용한 켈리</h2>
+<p>서로 독립된 N개 폴더의 조합이라면:</p>
+<p><strong>팔레이 Kelly% = (총배당 × 총확률 - 1) / (총배당 - 1)</strong></p>
+<p>여기서 총확률 = 폴더1_확률 × 폴더2_확률 × ... × 폴더N_확률 (독립을 가정).</p>
+
+<h2>🎯 구체적인 예: x10 팔레이</h2>
+<p>배당과 추정 확률이 있는 4개 폴더:</p>
+<table>
+<thead><tr><th>폴더</th><th>배당</th><th>추정 확률</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>1.80</td><td>60%</td></tr>
+<tr><td>2</td><td>1.85</td><td>58%</td></tr>
+<tr><td>3</td><td>1.65</td><td>65%</td></tr>
+<tr><td>4</td><td>1.95</td><td>56%</td></tr>
+</tbody>
+</table>
+<p>총 배당: 1.80 × 1.85 × 1.65 × 1.95 = <em>10.71</em></p>
+<p>총 확률: 0.60 × 0.58 × 0.65 × 0.56 = <em>12.66%</em></p>
+<p>Kelly% = (10.71 × 0.1266 - 1) / (10.71 - 1) = (1356 - 1) / 9.71 = <strong>3.66%</strong></p>
+<p>부분 켈리(1/4): 뱅크롤의 <strong>0.92%</strong>. 뱅크롤이 $50000라면 $460입니다.</p>
+
+<h2>🚨 켈리가 마이너스로 나올 때 (베팅하지 마세요)</h2>
+<p>추정 확률이 1/배당보다 <em>낮으면</em> 켈리는 마이너스가 나옵니다. 배당이 충분히 주지 않는다는 뜻 — 그 베팅은 EV가 마이너스입니다. "감이 온다"며 그래도 베팅하는 것이야말로 프로와 취미 베터를 가르는 지점입니다.</p>
+
+<h2>💡 부분 켈리 빠른 표</h2>
+<p>총 추정 엣지가 X%인 팔레이라면:</p>
+<table>
+<thead><tr><th>추정 엣지</th><th>풀 켈리</th><th>켈리 1/4 (권장)</th></tr></thead>
+<tbody>
+<tr><td>+5%</td><td>~5%</td><td>~1.25%</td></tr>
+<tr><td>+10%</td><td>~10%</td><td>~2.5%</td></tr>
+<tr><td>+20%</td><td>~20%</td><td>~5%</td></tr>
+<tr><td>+30%</td><td>~30%</td><td>~7.5%</td></tr>
+</tbody>
+</table>
+
+<h2>⚖️ 황금률</h2>
+<p>켈리 외에도 모든 프로가 지키는 실전 규칙이 있습니다:</p>
+<blockquote><strong>켈리가 뭐라고 하든 조합 하나에 뱅크롤의 5% 이상은 절대 걸지 마세요.</strong> "도박꾼의 파산"(한 번의 연패로 전부 잃는 것)을 막으려면, 수학적으로 더 걸 수 있을 때도 베팅 금액을 작게 유지해야 합니다.</blockquote>
+
+<h2>🤖 MasterProps는 이렇게 씁니다</h2>
+<p>시스템은 짜는 조합마다 부분 켈리(1/4)를 계산해 권장 베팅 금액을 공개합니다. 자신의 리스크 관리에 맞게 조정해도 되지만, 이 수치를 기준으로 삼으면 가장 흔한 두 가지 실수를 피할 수 있습니다: 엣지가 높을 때 너무 적게 거는 것(기회를 놓침)과 엣지가 약할 때 너무 많이 거는 것(변동성에 노출됨).</p>
+
+<h2>❓ 자주 묻는 질문</h2>
+<h3>왜 풀 켈리가 아니라 부분 켈리인가요?</h3>
+<p>풀 켈리는 확률을 완벽하게 추정한다고 가정하기 때문입니다. 현실에서는 추정에 오차가 있고 — 확률이 10% 틀리면 30% 이상 더 걸게 됩니다. 부분 켈리(1/4 또는 1/2)는 최적 성장을 크게 잃지 않으면서 그런 오차를 막아 줍니다.</p>
+<h3>추정 확률이 틀리면 어떻게 되나요?</h3>
+<p>실제 확률을 과대평가하면(근거보다 자신감이 크면) 켈리가 더 많이 걸게 만들고 장기적으로 뱅크롤을 잃게 됩니다. 그래서 항상 켈리 1/4을 쓰세요 — 그 오차를 막아 줍니다.</p>
+<h3>엣지가 아주 작아도(1-2%) 켈리가 쓸모 있나요?</h3>
+<p>네, 하지만 베팅 금액이 아주 작아집니다(엣지 1%에서 켈리 1/4이면 뱅크롤의 약 0.05%). 실전에서는 엣지 3% 미만은 따라 베팅할 만한 가치가 없습니다 — 추정 오차가 엣지보다 크기 때문입니다.</p>
+<h3>&quot;배당이 좋아 보이면&quot; 켈리보다 더 걸어도 되나요?</h3>
+<p>수학적으로는 아닙니다. &quot;배당이 좋아 보인다&quot;는 느낌은 인지 편향일 수 있습니다. 공식이 뱅크롤의 2%라고 하는데 5%를 걸면 장기 EV는 줄고 변동성은 커집니다. 켈리를 무시하는 사람은 언젠가 뱅크롤을 날리기 쉽습니다.</p>
+<h3>이미 연패 중이어도 켈리가 통하나요?</h3>
+<p>네, 오히려 그럴 때 더 그렇습니다. 켈리는 베팅 금액을 현재 뱅크롤의 %로 정하므로 잃으면 자동으로 줄어듭니다. &quot;만회&quot;하려고 더 거는 것(역마틴게일)은 파산으로 가는 지름길입니다. 켈리는 현재 뱅크롤을 지키도록 강제합니다.</p>
+<div class="cta-box">
+<h3>🎯 실제 조합을 보시겠어요?</h3>
+<p>AI가 매일 짜는 x10+ 조합. 무료, 가입 필요 없음. DBbet에서 클릭 1번으로 베팅.</p>
+<a href="/ko/" class="cta-btn">오늘의 조합 보기 →</a>
+</div>
+<div class="related">
+<h3>관련 글</h3>
+<ul class="related-list"><li><a href="/ko/blog/edge-apuestas-deportivas-secreto-matematico">엣지: 수학적 비밀</a></li>
+<li><a href="/ko/blog/como-armar-combinada-x10-valor-matematico">x10 조합 짜는 법</a></li>
+<li><a href="/ko/blog/que-es-billete-largo-parlay-2026">고배당 조합이란</a></li>
+</ul>
+</div>
+<nav class="mp-gb" aria-label="Gambeta에서" style="margin:34px 0 8px;padding:18px 20px;border:1px solid rgba(59,217,138,.35);border-radius:14px;background:rgba(59,217,138,.05)">
+<h2 style="font-size:1.05rem;margin:0 0 6px;color:#5be39c">⚡ 더 깊이 알고 싶다면 Gambeta에서</h2>
+<p style="margin:0 0 10px;font-size:.92rem;line-height:1.5">MasterProps 조합은 모든 예측을 배당과 결과까지 공개하는 AI, gambeta.ai의 픽으로 만들어집니다.</p>
+<ul style="margin:0;padding-left:20px;line-height:1.9"><li><a style="color:#5be39c;text-decoration:underline" href="https://gambeta.ai/ko/tools/kelly">켈리 계산기</a></li><li><a style="color:#5be39c;text-decoration:underline" href="https://gambeta.ai/blog/apuestas-deportivas-kelly">스포츠 베팅의 켈리 기준</a></li><li><a style="color:#5be39c;text-decoration:underline" href="https://gambeta.ai/blog/gestion-bankroll">뱅크롤 관리: 픽마다 얼마를 걸어야 할까</a></li></ul>
+</nav>
+<nav class="mp-rel" aria-label="계속 읽기" style="margin:34px 0 8px;padding:18px 20px;border:1px solid rgba(212,165,32,.25);border-radius:14px;background:rgba(255,255,255,.03)">
+<h2 style="font-size:1.05rem;margin:0 0 10px;color:#f0c850">📚 계속 읽기</h2>
+<ul style="margin:0;padding-left:20px;line-height:1.9"><li><a style="color:#f0c850;text-decoration:underline" href="/ko/blog/glosario-mercados-props-bets">프롭 마켓 용어 사전: 모든 베터에게 필요한 번역</a></li><li><a style="color:#f0c850;text-decoration:underline" href="/ko/blog/que-es-billete-largo-parlay-2026">고배당 조합이란? 팔레이 완벽 가이드 2026</a></li><li><a style="color:#f0c850;text-decoration:underline" href="/ko/blog/the-odds-api-vs-casas-cuando-conviene">The Odds API vs 베팅사 직접 확인: 언제 어떤 도구가 유리할까</a></li></ul>
+<p style="margin:12px 0 0"><a style="color:#f0c850;text-decoration:underline" href="/ko/blog/">블로그 가이드 전체 보기 →</a></p>
+</nav>
+</article>
+</main>
+<div class="footer" role="contentinfo">
+<p><a href="/ko/">masterprops.ai</a> · AI 고배당 조합 · 절제하며 베팅하세요 · 18+ · <a href="/contacto">문의</a> · <a href="/terminos">이용약관</a></p>
+</div>
+<script>
+if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}))}
+</script>
+</body>
+</html>
