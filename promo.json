@@ -1,0 +1,157 @@
+{
+ "dia": "2026-12-19",
+ "billetes": 46,
+ "niveles": {
+  "megalodon": 8,
+  "whale": 19,
+  "shark": 8,
+  "hunter": 11
+ },
+ "largo": {
+  "id": "WKD-M7",
+  "nivel": "megalodon",
+  "cuota": 1151.3,
+  "cupon": "VQ8MA",
+  "selecciones": [
+   {
+    "sel": "Gana Edmonton Oilers (con prórroga)",
+    "partido": "(UTA vs) Edmonton Oilers",
+    "liga": "NHL",
+    "cuota": 1.82,
+    "fecha": "Dec 19 · 20:30"
+   },
+   {
+    "sel": "Gana Columbus Blue Jackets (con prórroga)",
+    "partido": "(LOS vs) Columbus Blue Jackets",
+    "liga": "NHL",
+    "cuota": 1.9,
+    "fecha": "Dec 20 · 00:00"
+   },
+   {
+    "sel": "Gana Tampa Bay Lightning (con prórroga)",
+    "partido": "(TOR vs) Tampa Bay Lightning",
+    "liga": "NHL",
+    "cuota": 1.66,
+    "fecha": "Dec 20 · 00:00"
+   },
+   {
+    "sel": "Gana Minnesota Wild (con prórroga)",
+    "partido": "(MON vs) Minnesota Wild",
+    "liga": "NHL",
+    "cuota": 1.68,
+    "fecha": "Dec 20 · 00:00"
+   },
+   {
+    "sel": "Gana Dallas Stars (con prórroga)",
+    "partido": "(WIN vs) Dallas Stars",
+    "liga": "NHL",
+    "cuota": 1.68,
+    "fecha": "Dec 20 · 00:00"
+   },
+   {
+    "sel": "Gana San Jose Sharks (con prórroga)",
+    "partido": "(VAN vs) San Jose Sharks",
+    "liga": "NHL",
+    "cuota": 1.6,
+    "fecha": "Dec 20 · 03:00"
+   },
+   {
+    "sel": "Gana Boston Bruins (con prórroga)",
+    "partido": "(PHI vs) Boston Bruins",
+    "liga": "NHL",
+    "cuota": 1.9,
+    "fecha": "Dec 20 · 18:00"
+   },
+   {
+    "sel": "Gana Dallas Stars (con prórroga)",
+    "partido": "(WIN vs) Dallas Stars",
+    "liga": "NHL",
+    "cuota": 1.7,
+    "fecha": "Dec 20 · 22:00"
+   },
+   {
+    "sel": "Gana Tampa Bay Lightning (con prórroga)",
+    "partido": "(DET vs) Tampa Bay Lightning",
+    "liga": "NHL",
+    "cuota": 1.77,
+    "fecha": "Dec 20 · 22:00"
+   },
+   {
+    "sel": "Gana Buffalo Sabres (con prórroga)",
+    "partido": "(LOS vs) Buffalo Sabres",
+    "liga": "NHL",
+    "cuota": 1.6,
+    "fecha": "Dec 20 · 23:00"
+   },
+   {
+    "sel": "Gana Edmonton Oilers (con prórroga)",
+    "partido": "(ANA vs) Edmonton Oilers",
+    "liga": "NHL",
+    "cuota": 1.69,
+    "fecha": "Dec 21 · 00:00"
+   },
+   {
+    "sel": "Gana New York Islanders (con prórroga)",
+    "partido": "(TEX vs) New York Islanders",
+    "liga": "NHL",
+    "cuota": 1.7,
+    "fecha": "Dec 21 · 00:00"
+   },
+   {
+    "sel": "Gana New Jersey Devils (con prórroga)",
+    "partido": "(NAS vs) New Jersey Devils",
+    "liga": "NHL",
+    "cuota": 1.69,
+    "fecha": "Dec 21 · 00:00"
+   }
+  ],
+  "inicio": "2026-12-19T20:30:00Z"
+ },
+ "corto": {
+  "id": "SAT-H6",
+  "nivel": "hunter",
+  "cuota": 12.2,
+  "cupon": "6XH61",
+  "selecciones": [
+   {
+    "sel": "Gana New Jersey Devils (con prórroga)",
+    "partido": "(BOS vs) New Jersey Devils",
+    "liga": "NHL",
+    "cuota": 1.5,
+    "fecha": "Dec 19 · 17:00"
+   },
+   {
+    "sel": "Gana Florida Panthers (con prórroga)",
+    "partido": "(CAL vs) Florida Panthers",
+    "liga": "NHL",
+    "cuota": 1.43,
+    "fecha": "Dec 19 · 18:00"
+   },
+   {
+    "sel": "Gana Edmonton Oilers (con prórroga)",
+    "partido": "(UTA vs) Edmonton Oilers",
+    "liga": "NHL",
+    "cuota": 1.8,
+    "fecha": "Dec 19 · 20:30"
+   },
+   {
+    "sel": "Gana Columbus Blue Jackets (con prórroga)",
+    "partido": "(LOS vs) Columbus Blue Jackets",
+    "liga": "NHL",
+    "cuota": 1.88,
+    "fecha": "Dec 20 · 00:00"
+   },
+   {
+    "sel": "Gana Dallas Stars (con prórroga)",
+    "partido": "(WIN vs) Dallas Stars",
+    "liga": "NHL",
+    "cuota": 1.68,
+    "fecha": "Dec 20 · 00:00"
+   }
+  ],
+  "inicio": "2026-12-19T17:00:00Z"
+ },
+ "url": "https://masterprops.ai/",
+ "jugable": true,
+ "generado": "2026-12-19T16:36:16Z"
+}
