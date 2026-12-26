@@ -1,0 +1,150 @@
+{
+ "dia": "2026-12-26",
+ "billetes": 29,
+ "niveles": {
+  "megalodon": 3,
+  "whale": 11,
+  "shark": 7,
+  "hunter": 8
+ },
+ "largo": {
+  "id": "WKD-M1",
+  "nivel": "megalodon",
+  "cuota": 1264.4,
+  "cupon": "ANFT4",
+  "selecciones": [
+   {
+    "sel": "Gana Florida Panthers (con prórroga)",
+    "partido": "(TAM vs) Florida Panthers",
+    "liga": "NHL",
+    "cuota": 1.8,
+    "fecha": "Dec 26 · 23:00"
+   },
+   {
+    "sel": "Gana Boston Bruins (con prórroga)",
+    "partido": "(NEW vs) Boston Bruins",
+    "liga": "NHL",
+    "cuota": 1.74,
+    "fecha": "Dec 27 · 00:00"
+   },
+   {
+    "sel": "Gana New Jersey Devils (con prórroga)",
+    "partido": "(BUF vs) New Jersey Devils",
+    "liga": "NHL",
+    "cuota": 1.7,
+    "fecha": "Dec 27 · 00:00"
+   },
+   {
+    "sel": "Gana Nashville Predators (con prórroga)",
+    "partido": "(DET vs) Nashville Predators",
+    "liga": "NHL",
+    "cuota": 1.7,
+    "fecha": "Dec 27 · 00:00"
+   },
+   {
+    "sel": "Gana Washington Capitals (con prórroga)",
+    "partido": "(COL vs) Washington Capitals",
+    "liga": "NHL",
+    "cuota": 1.52,
+    "fecha": "Dec 27 · 01:00"
+   },
+   {
+    "sel": "Gana Vegas Golden Knights (con prórroga)",
+    "partido": "(SAN vs) Vegas Golden Knights",
+    "liga": "NHL",
+    "cuota": 1.62,
+    "fecha": "Dec 27 · 03:00"
+   },
+   {
+    "sel": "Gana Utah Mammoth (con prórroga)",
+    "partido": "(LOS vs) Utah Mammoth",
+    "liga": "NHL",
+    "cuota": 1.8,
+    "fecha": "Dec 27 · 03:00"
+   },
+   {
+    "sel": "Gana Philadelphia Flyers (con prórroga)",
+    "partido": "(CHI vs) Philadelphia Flyers",
+    "liga": "NHL",
+    "cuota": 1.73,
+    "fecha": "Dec 27 · 20:00"
+   },
+   {
+    "sel": "Gana St. Louis Blues (con prórroga)",
+    "partido": "(TEX vs) St. Louis Blues",
+    "liga": "NHL",
+    "cuota": 1.82,
+    "fecha": "Dec 27 · 22:00"
+   },
+   {
+    "sel": "Gana Edmonton Oilers (con prórroga)",
+    "partido": "(COL vs) Edmonton Oilers",
+    "liga": "NHL",
+    "cuota": 1.7,
+    "fecha": "Dec 27 · 23:00"
+   },
+   {
+    "sel": "Gana Ottawa Senators (con prórroga)",
+    "partido": "(NEW vs) Ottawa Senators",
+    "liga": "NHL",
+    "cuota": 1.88,
+    "fecha": "Dec 28 · 00:00"
+   },
+   {
+    "sel": "Gana Dallas Stars (con prórroga)",
+    "partido": "(MON vs) Dallas Stars",
+    "liga": "NHL",
+    "cuota": 1.8,
+    "fecha": "Dec 28 · 00:00"
+   },
+   {
+    "sel": "Gana Colorado Avalanche (con prórroga)",
+    "partido": "(ANA vs) Colorado Avalanche",
+    "liga": "NHL",
+    "cuota": 1.74,
+    "fecha": "Dec 28 · 01:00"
+   }
+  ],
+  "inicio": "2026-12-26T23:00:00Z"
+ },
+ "corto": {
+  "id": "SUN-H4",
+  "nivel": "hunter",
+  "cuota": 10.4,
+  "cupon": "5RFT4",
+  "selecciones": [
+   {
+    "sel": "Gana Santa Clara",
+    "partido": "(EST vs) Santa Clara",
+    "liga": "Primeira Liga",
+    "cuota": 1.97,
+    "fecha": "Dec 27 · 15:30"
+   },
+   {
+    "sel": "Gana Man. United",
+    "partido": "(NOT vs) Man. United",
+    "liga": "Premier League",
+    "cuota": 2.09,
+    "fecha": "Dec 27 · 16:30"
+   },
+   {
+    "sel": "Gana Arsenal",
+    "partido": "(CRY vs) Arsenal",
+    "liga": "Premier League",
+    "cuota": 1.45,
+    "fecha": "Dec 27 · 19:00"
+   },
+   {
+    "sel": "Gana Colorado Avalanche (con prórroga)",
+    "partido": "(ANA vs) Colorado Avalanche",
+    "liga": "NHL",
+    "cuota": 1.74,
+    "fecha": "Dec 28 · 01:00"
+   }
+  ],
+  "inicio": "2026-12-27T15:30:00Z"
+ },
+ "url": "https://masterprops.ai/",
+ "jugable": true,
+ "generado": "2026-12-26T09:06:31Z"
+}

@@ -1,0 +1,221 @@
+/* Blog MasterProps (dic-2026): la misma piel que la portada nueva (hero, billetes, aciertos).
+   Se carga DESPUÉS del <style> propio de cada nota; los selectores llevan "html" delante para
+   ganarle también a los <style> que algunas notas traen en el body. La pone en cada página
+   scripts/blog_estilo.py (corre en diario.yml después de los generadores). */
+html:root {
+  --bg: #0b0a08; --card: #15130f; --text: #f5efe0; --text-s: #b8ad96;
+  --gold: #e3b23c; --gold-l: #f0c850; --border: rgba(212,165,32,0.22);
+}
+html body { background: var(--bg); color: var(--text); }
+
+/* Menú */
+
+/* Portada del blog */
+html .hero-blog { text-align: left; max-width: 1176px; margin: 0 auto; padding: 56px max(1.1rem, calc((100% - 1176px) / 2)) 8px; border-bottom: 0; box-sizing: content-box; }
+html .hero-blog h1 { font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.05; color: var(--text); letter-spacing: 1px; margin-bottom: 14px; }
+html .hero-blog p { margin: 0; max-width: 620px; color: var(--text-s); font-size: 1.1rem; line-height: 1.6; }
+html .cards { max-width: 1176px; margin: 32px auto 64px; padding: 0 1.1rem; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); box-sizing: content-box; }
+html .card { display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 24px; }
+html .card:hover { transform: translateY(-2px); border-color: rgba(212,165,32,0.5); box-shadow: 0 10px 30px rgba(0,0,0,0.45); }
+html .card-badge { align-self: flex-start; background: none; color: var(--gold-l); border: 1px solid rgba(212,165,32,0.4); padding: 4px 11px; font-size: 0.68rem; margin-bottom: 16px; }
+html .card-title { margin-top: 0; font-family: 'Inter', system-ui, sans-serif; font-size: 1.2rem; font-weight: 800; letter-spacing: -0.2px; line-height: 1.3; color: var(--text); }
+html .card-desc { color: var(--text-s); font-size: 0.93rem; flex: 1; }
+html .card-meta { opacity: 1; color: #9a907b; border-top: 1px solid rgba(245,239,224,0.07); padding-top: 12px; margin-top: 4px; }
+
+/* Nota */
+html .container { padding-top: 44px; }
+html .crumb { color: var(--text-s); }
+html .crumb a { color: var(--gold-l); }
+html .badge { background: none; color: var(--gold-l); border: 1px solid rgba(212,165,32,0.4); padding: 5px 12px; }
+html h1 { color: var(--text); letter-spacing: 0.5px; }
+html .meta { color: var(--text-s); border-bottom: 1px solid rgba(245,239,224,0.08); flex-wrap: wrap; }
+html .hero { background: var(--card); border: 1px solid var(--border); border-radius: 20px; font-size: 1.08rem; line-height: 1.7; }
+html .hero b { color: var(--gold-l); }
+html h2 { font-family: 'Inter', system-ui, sans-serif; font-weight: 800; letter-spacing: -0.3px; color: var(--text); margin-top: 44px; }
+html h3 { font-family: 'Inter', system-ui, sans-serif; color: var(--gold-l); }
+html p, html li, html td { color: #e2dccd; }
+html strong { color: var(--text); }
+html em { background: rgba(212,165,32,0.12); color: var(--text); }
+html blockquote { border-left: 0; border-radius: 14px; background: var(--card); border: 1px solid rgba(245,239,224,0.08); color: #c9bfa8; font-style: normal; padding: 14px 18px; }
+html table { background: var(--card); border: 1px solid rgba(245,239,224,0.08); border-radius: 14px; border-collapse: separate; border-spacing: 0; }
+html th { background: rgba(212,165,32,0.1); color: var(--gold-l); }
+html th, html td { border-bottom: 1px solid rgba(245,239,224,0.07); padding: 12px 14px; }
+html tr:last-child td { border-bottom: 0; }
+html .cta-box { background: var(--card); border: 1px solid rgba(212,165,32,0.4); border-radius: 20px; padding: 28px 24px; }
+html .cta-box h3 { color: var(--text); font-family: 'Orbitron', sans-serif; }
+html .cta-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 26px; border-radius: 12px; background: var(--gold); color: #1a1306; letter-spacing: 0; }
+html .cta-btn:hover { background: var(--gold-l); transform: none; }
+html .related { background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 22px 24px; }
+html .related h3 { color: var(--text-s); font-family: 'Inter', system-ui, sans-serif; font-size: 0.78rem; letter-spacing: 1.5px; }
+html .related-list a { border-bottom: 1px solid rgba(245,239,224,0.07); padding: 10px 0; color: var(--text); }
+html .related-list a::before { content: "→ "; color: var(--gold); }
+html .mp-gb, html .mp-rel { border-radius: 20px !important; padding: 20px 22px !important; }
+html .mp-rel { background: var(--card) !important; border-color: var(--border) !important; }
+
+/* Pie */
+html .footer { border-top: 1px solid rgba(212,165,32,.22) !important; background: linear-gradient(180deg, #0f0e0b 0%, #0b0a08 100%); color: #9a907b !important; padding: 40px max(20px, calc((100% - 780px)/2)) 48px !important; font-size: .88rem !important; line-height: 1.9; text-align: center; }
+html .footer p { max-width: 780px; margin: 0 auto; }
+html .footer a { color: #f5efe0 !important; text-decoration: none !important; padding: 4px 2px; white-space: nowrap; }
+html .footer a:hover { color: var(--gold-l) !important; text-decoration: underline !important; }
+html .footer a[href="/"] { font-family: 'Orbitron', sans-serif; font-weight: 700; letter-spacing: .5px; color: var(--gold) !important; }
+
+/* Avisos (mail y notificaciones) */
+html #mp-leadpop-card, html #mp-pushbanner { background: var(--card); border: 1px solid rgba(212,165,32,0.4); border-radius: 20px; }
+html #mp-leadpop h3 { color: var(--text); }
+html #mp-leadpop button.submit, html #mp-pushbanner button.yes { background: var(--gold); color: #1a1306; border-radius: 12px; min-height: 44px; }
+
+@media (max-width: 600px) {
+  html .hero-blog { padding-top: 36px; }
+  html .card { padding: 20px; }
+  html .card-title { font-size: 1.1rem; }
+  html h2 { font-size: 1.3rem; }
+  html table { display: block; overflow-x: auto; }
+}
+
+/* Contacto y Términos (scripts/gen_legales.py usa el mismo molde y carga esta hoja) */
+html .bajada { color: #e2dccd; font-size: 1.1rem; line-height: 1.6; }
+html .fecha { color: var(--text-s); border-bottom: 1px solid rgba(245,239,224,0.08); }
+html .caja { background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 24px; }
+html .caja h2 { color: var(--text); }
+html .boton { display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 12px; background: var(--gold); color: #1a1306 !important; }
+html .boton:hover { background: var(--gold-l); }
+html .aviso { background: var(--card); border: 1px solid rgba(245,239,224,0.08); border-radius: 16px; color: var(--text-s); }
+
+/* ===== Nota por dentro (dic-2026): lectura, títulos, enlaces, tablas y piezas propias ===== */
+html .container { max-width: 760px; }
+html .crumb { font-size: .82rem; margin-bottom: 18px; }
+html .container > h1 { font-size: clamp(1.75rem, 4.2vw, 2.6rem); line-height: 1.15; letter-spacing: -.2px; margin: 14px 0 16px; text-wrap: balance; }
+html .meta { gap: 8px 10px; padding-bottom: 22px; margin-bottom: 28px; }
+html .meta span { display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border-radius: 999px; background: var(--card); border: 1px solid rgba(245,239,224,.08); color: #c9bfa8; font-size: .8rem; }
+html .hero { position: relative; padding: 22px 24px 22px 28px; font-size: 1.12rem; line-height: 1.75; color: #ece5d3; overflow: visible; }
+html .hero::before { content: ""; position: absolute; left: 0; top: 18px; bottom: 18px; width: 4px; border-radius: 0 4px 4px 0; background: var(--gold); }
+html .container p, html .container li { font-size: 1.05rem; line-height: 1.8; }
+html .container p { margin: 0 0 1.1em; }
+html .container ul, html .container ol { padding-left: 1.3em; margin: 0 0 1.3em; }
+html .container li { margin-bottom: .45em; }
+html .container li::marker { color: var(--gold); font-weight: 700; }
+html .container h2 { font-size: clamp(1.35rem, 3vw, 1.7rem); line-height: 1.25; margin: 56px 0 18px; padding-top: 28px; border-top: 1px solid rgba(245,239,224,.08); scroll-margin-top: 80px; text-wrap: balance; }
+html .container h3 { font-size: 1.12rem; line-height: 1.35; margin: 30px 0 10px; scroll-margin-top: 80px; }
+html .container p a, html .container li a:not(.cta-btn), html .container td a { color: var(--gold-l); text-decoration: underline; text-decoration-color: rgba(240,200,80,.45); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+html .container p a:hover, html .container li a:hover, html .container td a:hover { text-decoration-color: var(--gold-l); }
+html .container strong { font-weight: 700; }
+html .container em { padding: 1px 6px; border-radius: 6px; }
+html code { background: #0f0e0b; border: 1px solid rgba(245,239,224,.1); border-radius: 6px; padding: 1px 6px; color: var(--gold-l); font-size: .92em; }
+html blockquote { position: relative; padding: 18px 22px 18px 26px; margin: 24px 0; font-size: 1.02rem; line-height: 1.75; }
+html blockquote::before { content: ""; position: absolute; left: 0; top: 14px; bottom: 14px; width: 3px; border-radius: 0 3px 3px 0; background: rgba(212,165,32,.7); }
+html table { width: 100%; margin: 22px 0 26px; font-size: .95rem; overflow: hidden; }
+html th { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; text-align: left; white-space: nowrap; }
+html tbody tr:nth-child(even) td { background: rgba(245,239,224,.025); }
+html tbody tr:hover td { background: rgba(212,165,32,.06); }
+html td { font-variant-numeric: tabular-nums; }
+
+/* Calculadora, prompts y tarjetas de billetes (aciertos) */
+html .calc { background: var(--card); border: 1px solid rgba(212,165,32,.45); border-radius: 20px; padding: 24px; box-shadow: 0 12px 40px rgba(0,0,0,.35); }
+html .calc label { color: #c9bfa8; font-size: .85rem; letter-spacing: .02em; }
+html .calc input { background: #0b0a08; border: 1px solid rgba(245,239,224,.14); border-radius: 12px; min-height: 48px; color: var(--text); font-variant-numeric: tabular-nums; }
+html .calc input:focus { border-color: var(--gold); outline: 2px solid rgba(240,200,80,.35); outline-offset: 1px; }
+html .calc-out div, html .nums div { background: #0f0e0b; border: 1px solid rgba(245,239,224,.08); border-radius: 14px; padding: 16px; }
+html .calc-out b, html .nums b { color: var(--gold-l); font-variant-numeric: tabular-nums; }
+html .calc-out span, html .nums span, html .nota-chica { color: #b8ad96; }
+html .prompt { background: #0f0e0b; border: 1px solid rgba(245,239,224,.1); border-left: 3px solid var(--gold); border-radius: 14px; padding: 18px 20px; color: #e2dccd; font-size: .92rem; line-height: 1.7; }
+html .bil { background: var(--card); border: 1px solid rgba(245,239,224,.1); border-radius: 18px; padding: 18px 20px; }
+html .bil.gano { border-color: rgba(34,197,94,.5); box-shadow: inset 3px 0 0 #22c55e; }
+html .bil.casi { border-color: rgba(240,200,80,.45); box-shadow: inset 3px 0 0 var(--gold); }
+html .bil ul { padding-left: 0; margin: 0; }
+html .bil li { font-size: .95rem; border-top-color: rgba(245,239,224,.07); line-height: 1.55; }
+html .bil li.no { color: #ffb4b4; }
+html .bil-top span, html .bil li small { color: #b8ad96; }
+html .cta-box { margin: 48px 0 28px; background: radial-gradient(120% 140% at 50% 0%, rgba(212,165,32,.14) 0%, rgba(21,19,15,1) 60%); }
+html .cta-box p { color: #c9bfa8; }
+
+/* Barra de lectura arriba (solo navegadores que la soportan; el resto no ve nada) */
+@supports (animation-timeline: scroll()) {
+  html body:has(.container .meta)::before { content: ""; position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 1000; background: linear-gradient(90deg, var(--gold), var(--gold-l)); transform-origin: 0 50%; transform: scaleX(0); animation: mp-leer linear both; animation-timeline: scroll(root); pointer-events: none; }
+  @keyframes mp-leer { to { transform: scaleX(1); } }
+}
+@media (prefers-reduced-motion: reduce) { html body::before { display: none; } }
+
+@media (max-width: 600px) {
+  html .container p, html .container li { font-size: 1rem; line-height: 1.75; }
+  html .hero { font-size: 1.04rem; padding: 18px 18px 18px 22px; }
+  html .container h2 { margin-top: 44px; padding-top: 22px; }
+  html .calc { padding: 18px; }
+  html .meta span { font-size: .76rem; padding: 4px 10px; }
+}
+html .fecha + h2, html .fecha + * h2:first-child { border-top: 0; padding-top: 0; margin-top: 32px; }
+
+/* ===== Portada del blog (dic-2026): cabecera, buscador y tarjetas ===== */
+html .hero-blog { position: relative; isolation: isolate; padding-top: 64px; padding-bottom: 28px; }
+html .hero-blog::after { content: ""; position: absolute; inset: 0 0 auto 0; height: 100%; z-index: -1; pointer-events: none; background: radial-gradient(60% 80% at 15% 0%, rgba(212,165,32,.13) 0%, rgba(11,10,8,0) 70%); }
+html .hero-blog p.bl-eyebrow { display: inline-flex; margin: 0 0 18px; padding: 5px 12px; border: 1px solid rgba(212,165,32,.4); border-radius: 999px; color: var(--gold-l); font-size: .72rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+html .hero-blog h1 { color: var(--text); }
+html .bl-buscar { position: relative; display: flex; align-items: center; max-width: 520px; margin-top: 28px; color: #9a907b; }
+html .bl-buscar svg { position: absolute; left: 16px; pointer-events: none; }
+html .bl-buscar input { width: 100%; min-height: 52px; padding: 0 18px 0 46px; border-radius: 14px; border: 1px solid rgba(245,239,224,.14); background: var(--card); color: var(--text); font: inherit; font-size: 1rem; }
+html .bl-buscar input::placeholder { color: #9a907b; }
+html .bl-buscar input:focus { outline: 2px solid rgba(240,200,80,.45); outline-offset: 1px; border-color: var(--gold); }
+html .hero-blog p.bl-n { margin-top: 12px; font-size: .85rem; color: #9a907b; min-height: 1.4em; }
+html .bl-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+html .bl-vacio { grid-column: 1 / -1; text-align: center; padding: 40px 20px; border: 1px dashed rgba(245,239,224,.15); border-radius: 20px; color: var(--text-s); }
+html .card[hidden], html .bl-vacio[hidden] { display: none; }
+html .cards { margin-top: 20px; }
+html .card { transition: transform .18s, border-color .18s, box-shadow .18s; }
+html .card-title { text-wrap: balance; }
+html .card-meta { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+html .card-meta::after { content: "Leer →"; flex: none; color: var(--gold-l); font-weight: 700; font-size: .82rem; transition: transform .18s; }
+html .card:hover .card-meta::after { transform: translateX(3px); }
+html .card:focus-within { outline: 2px solid var(--gold-l); outline-offset: 2px; }
+/* Las dos de aciertos (se actualizan solas): verde y con punto que late */
+html .card:has(a[href^="/blog/aciertos-"]) { border-color: rgba(34,197,94,.45); background: linear-gradient(160deg, rgba(34,197,94,.09) 0%, var(--card) 55%); }
+html .card:has(a[href^="/blog/aciertos-"]) .card-badge { display: inline-flex; align-items: center; gap: 7px; color: #7ee2a4; border-color: rgba(34,197,94,.45); }
+html .card:has(a[href^="/blog/aciertos-"]) .card-badge::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #22c55e; animation: bl-late 1.8s ease-in-out infinite; }
+html .card:has(a[href^="/blog/aciertos-"]) .card-meta::after { color: #7ee2a4; }
+@keyframes bl-late { 50% { opacity: .35; transform: scale(.8); } }
+@media (prefers-reduced-motion: reduce) { html .card-badge::before { animation: none !important; } }
+@media (min-width: 980px) {
+  html .cards { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 600px) {
+  html .hero-blog { padding-top: 40px; }
+  html .bl-buscar { margin-top: 22px; }
+}
+
+/* ===== Blog en celular (dic-2026): portada más compacta, notas con más aire útil y tablas que entran ===== */
+@media (max-width: 600px) {
+  /* Portada */
+  html .hero-blog { padding-top: 28px; padding-bottom: 18px; }
+  html .hero-blog p.bl-eyebrow { font-size: .7rem; letter-spacing: .1em; margin-bottom: 14px; }
+  html .hero-blog h1 { font-size: 2.1rem; margin-bottom: 10px; }
+  html .hero-blog p { font-size: 1rem; }
+  html .bl-buscar { margin-top: 18px; }
+  html .cards { gap: 12px; margin-top: 8px; margin-bottom: 40px; }
+  html .card { padding: 18px; border-radius: 18px; }
+  html .card-badge { font-size: .7rem; margin-bottom: 12px; }
+  html .card-title { font-size: 1.06rem; line-height: 1.3; margin-bottom: 8px; }
+  html .card-desc { font-size: .9rem; line-height: 1.5; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; margin-bottom: 12px; }
+  html .card-meta { font-size: .78rem; padding-top: 10px; }
+  /* Nota */
+  html .container { padding-left: 18px; padding-right: 18px; }
+  html .crumb { font-size: .8rem; line-height: 2.2; }
+  html .crumb a { display: inline-block; padding: 4px 0; }
+  html .container > h1 { font-size: 1.7rem; line-height: 1.2; }
+  html .hero { padding: 16px 16px 16px 20px; border-radius: 16px; }
+  html .hero::before { top: 14px; bottom: 14px; }
+  html blockquote { padding: 14px 16px 14px 20px; }
+  html .cta-box { padding: 22px 18px; border-radius: 18px; }
+  html .cta-btn { width: 100%; box-sizing: border-box; }
+  html .related, html .mp-gb, html .mp-rel { padding: 18px !important; border-radius: 18px !important; }
+  html .container li a, html .related-list a { display: inline-block; padding: 5px 0; }
+  /* Tablas: entran en la pantalla; si alguna igual es más ancha, se desliza de costado */
+  html table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; font-size: .84rem; border-radius: 12px; }
+  html table thead, html table tbody { display: table; width: 100%; table-layout: auto; border-collapse: separate; border-spacing: 0; }
+  html th { white-space: normal; font-size: .66rem; letter-spacing: .04em; line-height: 1.3; padding: 10px 8px; vertical-align: bottom; }
+  html td { padding: 10px 8px; line-height: 1.4; }
+  html th:first-child, html td:first-child { padding-left: 12px; }
+}
+@media (max-width: 360px) {
+  html .hero-blog h1 { font-size: 1.85rem; }
+  html .container > h1 { font-size: 1.5rem; }
+  html table { font-size: .8rem; }
+  html th, html td { padding: 9px 6px; }
+}
