@@ -1,0 +1,237 @@
+{
+  "tickets": {
+    "SUN-W1": {
+      "status": "pending",
+      "legs": 10,
+      "won": 0,
+      "lost": 0,
+      "push": 0,
+      "pending": 10,
+      "tier": "whale"
+    },
+    "WKD-W1": {
+      "status": "pending",
+      "legs": 10,
+      "won": 0,
+      "lost": 0,
+      "push": 0,
+      "pending": 10,
+      "tier": "whale"
+    },
+    "SUN-W2": {
+      "status": "pending",
+      "legs": 10,
+      "won": 0,
+      "lost": 0,
+      "push": 0,
+      "pending": 10,
+      "tier": "whale"
+    },
+    "SUN-W3": {
+      "status": "pending",
+      "legs": 10,
+      "won": 0,
+      "lost": 0,
+      "push": 0,
+      "pending": 10,
+      "tier": "whale"
+    },
+    "WKD-W2": {
+      "status": "pending",
+      "legs": 10,
+      "won": 0,
+      "lost": 0,
+      "push": 0,
+      "pending": 10,
+      "tier": "whale"
+    },
+    "WKD-W3": {
+      "status": "pending",
+      "legs": 10,
+      "won": 0,
+      "lost": 0,
+      "push": 0,
+      "pending": 10,
+      "tier": "whale"
+    },
+    "SUN-W4": {
+      "status": "pending",
+      "legs": 10,
+      "won": 0,
+      "lost": 0,
+      "push": 0,
+      "pending": 10,
+      "tier": "whale"
+    },
+    "SUN-W5": {
+      "status": "pending",
+      "legs": 9,
+      "won": 0,
+      "lost": 0,
+      "push": 0,
+      "pending": 9,
+      "tier": "whale"
+    },
+    "WKD-W4": {
+      "status": "pending",
+      "legs": 10,
+      "won": 0,
+      "lost": 0,
+      "push": 0,
+      "pending": 10,
+      "tier": "whale"
+    },
+    "WKD-W5": {
+      "status": "pending",
+      "legs": 9,
+      "won": 0,
+      "lost": 0,
+      "push": 0,
+      "pending": 9,
+      "tier": "whale"
+    },
+    "WKD-W6": {
+      "status": "pending",
+      "legs": 9,
+      "won": 0,
+      "lost": 0,
+      "push": 0,
+      "pending": 9,
+      "tier": "whale"
+    },
+    "SUN-W6": {
+      "status": "pending",
+      "legs": 9,
+      "won": 0,
+      "lost": 0,
+      "push": 0,
+      "pending": 9,
+      "tier": "whale"
+    },
+    "WKD-W7": {
+      "status": "pending",
+      "legs": 10,
+      "won": 0,
+      "lost": 0,
+      "push": 0,
+      "pending": 10,
+      "tier": "whale"
+    },
+    "SUN-W7": {
+      "status": "pending",
+      "legs": 9,
+      "won": 0,
+      "lost": 0,
+      "push": 0,
+      "pending": 9,
+      "tier": "whale"
+    },
+    "SUN-W8": {
+      "status": "pending",
+      "legs": 10,
+      "won": 0,
+      "lost": 0,
+      "push": 0,
+      "pending": 10,
+      "tier": "whale"
+    },
+    "WKD-W8": {
+      "status": "pending",
+      "legs": 9,
+      "won": 0,
+      "lost": 0,
+      "push": 0,
+      "pending": 9,
+      "tier": "whale"
+    },
+    "SUN-W9": {
+      "status": "pending",
+      "legs": 9,
+      "won": 0,
+      "lost": 0,
+      "push": 0,
+      "pending": 9,
+      "tier": "whale"
+    },
+    "WKD-W9": {
+      "status": "pending",
+      "legs": 8,
+      "won": 0,
+      "lost": 0,
+      "push": 0,
+      "pending": 8,
+      "tier": "whale"
+    },
+    "SUN-W10": {
+      "status": "pending",
+      "legs": 8,
+      "won": 0,
+      "lost": 0,
+      "push": 0,
+      "pending": 8,
+      "tier": "whale"
+    },
+    "WKD-W10": {
+      "status": "pending",
+      "legs": 8,
+      "won": 0,
+      "lost": 0,
+      "push": 0,
+      "pending": 8,
+      "tier": "whale"
+    },
+    "WKD-W11": {
+      "status": "pending",
+      "legs": 8,
+      "won": 0,
+      "lost": 0,
+      "push": 0,
+      "pending": 8,
+      "tier": "whale"
+    },
+    "SUN-W11": {
+      "status": "pending",
+      "legs": 8,
+      "won": 0,
+      "lost": 0,
+      "push": 0,
+      "pending": 8,
+      "tier": "whale"
+    },
+    "WKD-W12": {
+      "status": "pending",
+      "legs": 9,
+      "won": 0,
+      "lost": 0,
+      "push": 0,
+      "pending": 9,
+      "tier": "whale"
+    },
+    "SUN-W12": {
+      "status": "pending",
+      "legs": 9,
+      "won": 0,
+      "lost": 0,
+      "push": 0,
+      "pending": 9,
+      "tier": "whale"
+    },
+    "SUN-S1": {
+      "status": "pending",
+      "legs": 8,
+      "won": 0,
+      "lost": 0,
+      "push": 0,
+      "pending": 8,
+      "tier": "shark"
+    }
+  },
+  "last_updated": "2026-06-25T10:36:00.947988+00:00",
+  "generation": {
+    "timestamp": "2026-06-25T10:35:59.307954+00:00",
+    "total_props": 0,
+    "skipped": true
+  },
+  "legs": {},
+  "history": []
+}

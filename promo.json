@@ -1,0 +1,370 @@
+{
+ "dia": "2027-01-02",
+ "billetes": 93,
+ "niveles": {
+  "megalodon": 1,
+  "whale": 17,
+  "shark": 10,
+  "hunter": 20,
+  "confiable": 21,
+  "segura": 24
+ },
+ "largo": {
+  "id": "WKD-W2",
+  "nivel": "whale",
+  "cuota": 204.0,
+  "cupon": "T7TNT",
+  "selecciones": [
+   {
+    "sel": "Gana Brentford",
+    "partido": "(CRY vs) Brentford",
+    "liga": "Premier League",
+    "cuota": 1.61,
+    "fecha": "Jan 02 · 15:00"
+   },
+   {
+    "sel": "Gana Sunderland",
+    "partido": "(HUL vs) Sunderland",
+    "liga": "Premier League",
+    "cuota": 2.08,
+    "fecha": "Jan 02 · 15:00"
+   },
+   {
+    "sel": "Gana Olympique de Marseille o Empate",
+    "partido": "(STA vs) Olympique de Marseille",
+    "liga": "Ligue 1",
+    "cuota": 1.48,
+    "fecha": "Jan 02 · 16:00"
+   },
+   {
+    "sel": "Gana Roma",
+    "partido": "(FRO vs) Roma",
+    "liga": "Serie A",
+    "cuota": 1.44,
+    "fecha": "Jan 02 · 17:00"
+   },
+   {
+    "sel": "Gana Toulouse",
+    "partido": "(ANG vs) Toulouse",
+    "liga": "Ligue 1",
+    "cuota": 1.54,
+    "fecha": "Jan 02 · 20:00"
+   },
+   {
+    "sel": "Gana Stade Rennais",
+    "partido": "(TRO vs) Stade Rennais",
+    "liga": "Ligue 1",
+    "cuota": 2.01,
+    "fecha": "Jan 02 · 20:00"
+   },
+   {
+    "sel": "Gana Napoli",
+    "partido": "(PAR vs) Napoli",
+    "liga": "Serie A",
+    "cuota": 1.44,
+    "fecha": "Jan 03 · 17:00"
+   },
+   {
+    "sel": "Gana Juventus",
+    "partido": "(BOL vs) Juventus",
+    "liga": "Serie A",
+    "cuota": 2.08,
+    "fecha": "Jan 03 · 19:45"
+   },
+   {
+    "sel": "Gana Genoa o Empate",
+    "partido": "(MON vs) Genoa",
+    "liga": "Serie A",
+    "cuota": 1.41,
+    "fecha": "Jan 05 · 17:30"
+   },
+   {
+    "sel": "Gana Aston Villa o Empate",
+    "partido": "(EVE vs) Aston Villa",
+    "liga": "Premier League",
+    "cuota": 1.42,
+    "fecha": "Jan 05 · 19:30"
+   },
+   {
+    "sel": "Gana Juventus",
+    "partido": "(TOR vs) Juventus",
+    "liga": "Serie A",
+    "cuota": 1.54,
+    "fecha": "Jan 06 · 11:30"
+   }
+  ],
+  "inicio": "2027-01-02T15:00:00Z"
+ },
+ "corto": {
+  "id": "SAT-C7",
+  "nivel": "confiable",
+  "cuota": 10.0,
+  "cupon": "VA7NT",
+  "selecciones": [
+   {
+    "sel": "Gana Florida Panthers (con prórroga)",
+    "partido": "(MON vs) Florida Panthers",
+    "liga": "NHL",
+    "cuota": 1.74,
+    "fecha": "Jan 02 · 18:00"
+   },
+   {
+    "sel": "Gana Edmonton Oilers (con prórroga)",
+    "partido": "(DET vs) Edmonton Oilers",
+    "liga": "NHL",
+    "cuota": 1.69,
+    "fecha": "Jan 02 · 20:30"
+   },
+   {
+    "sel": "Gana Tampa Bay Lightning (con prórroga)",
+    "partido": "(BUF vs) Tampa Bay Lightning",
+    "liga": "NHL",
+    "cuota": 1.8,
+    "fecha": "Jan 03 · 00:00"
+   },
+   {
+    "sel": "Gana New Jersey Devils (con prórroga)",
+    "partido": "(LOS vs) New Jersey Devils",
+    "liga": "NHL",
+    "cuota": 1.88,
+    "fecha": "Jan 03 · 02:00"
+   }
+  ],
+  "inicio": "2027-01-02T18:00:00Z"
+ },
+ "url": "https://masterprops.ai/",
+ "jugable": true,
+ "todos": [
+  {
+   "id": "SAT-H2",
+   "nivel": "hunter",
+   "cuota": 23.6,
+   "n": 6,
+   "inicio": "2027-01-02T14:00:00Z"
+  },
+  {
+   "id": "SAT-H7",
+   "nivel": "hunter",
+   "cuota": 10.1,
+   "n": 4,
+   "inicio": "2027-01-02T14:00:00Z"
+  },
+  {
+   "id": "WKD-W2",
+   "nivel": "whale",
+   "cuota": 204.0,
+   "n": 11,
+   "inicio": "2027-01-02T15:00:00Z"
+  },
+  {
+   "id": "SAT-H3",
+   "nivel": "hunter",
+   "cuota": 22.4,
+   "n": 6,
+   "inicio": "2027-01-02T15:00:00Z"
+  },
+  {
+   "id": "SAT-W4",
+   "nivel": "whale",
+   "cuota": 157.9,
+   "n": 9,
+   "inicio": "2027-01-02T18:00:00Z"
+  },
+  {
+   "id": "WKD-W3",
+   "nivel": "whale",
+   "cuota": 147.1,
+   "n": 9,
+   "inicio": "2027-01-02T18:00:00Z"
+  },
+  {
+   "id": "WKD-W7",
+   "nivel": "whale",
+   "cuota": 104.3,
+   "n": 8,
+   "inicio": "2027-01-02T18:00:00Z"
+  },
+  {
+   "id": "SAT-S5",
+   "nivel": "shark",
+   "cuota": 48.3,
+   "n": 7,
+   "inicio": "2027-01-02T18:00:00Z"
+  },
+  {
+   "id": "SAT-S7",
+   "nivel": "shark",
+   "cuota": 33.3,
+   "n": 6,
+   "inicio": "2027-01-02T18:00:00Z"
+  },
+  {
+   "id": "SAT-H9",
+   "nivel": "hunter",
+   "cuota": 16.7,
+   "n": 5,
+   "inicio": "2027-01-02T18:00:00Z"
+  },
+  {
+   "id": "SAT-H14",
+   "nivel": "hunter",
+   "cuota": 16.6,
+   "n": 5,
+   "inicio": "2027-01-02T18:00:00Z"
+  },
+  {
+   "id": "SAT-C7",
+   "nivel": "confiable",
+   "cuota": 10.0,
+   "n": 4,
+   "inicio": "2027-01-02T18:00:00Z"
+  },
+  {
+   "id": "SAT-H13",
+   "nivel": "hunter",
+   "cuota": 11.1,
+   "n": 4,
+   "inicio": "2027-01-03T00:00:00Z"
+  },
+  {
+   "id": "WKD-W4",
+   "nivel": "whale",
+   "cuota": 105.0,
+   "n": 8,
+   "inicio": "2027-01-03T01:00:00Z"
+  },
+  {
+   "id": "SUN-W4",
+   "nivel": "whale",
+   "cuota": 118.1,
+   "n": 8,
+   "inicio": "2027-01-03T03:00:00Z"
+  },
+  {
+   "id": "SUN-W3",
+   "nivel": "whale",
+   "cuota": 110.4,
+   "n": 8,
+   "inicio": "2027-01-03T03:00:00Z"
+  },
+  {
+   "id": "SUN-S3",
+   "nivel": "shark",
+   "cuota": 40.7,
+   "n": 7,
+   "inicio": "2027-01-03T03:00:00Z"
+  },
+  {
+   "id": "SUN-S2",
+   "nivel": "shark",
+   "cuota": 32.1,
+   "n": 6,
+   "inicio": "2027-01-03T03:00:00Z"
+  },
+  {
+   "id": "SUN-H7",
+   "nivel": "hunter",
+   "cuota": 15.1,
+   "n": 5,
+   "inicio": "2027-01-03T03:00:00Z"
+  },
+  {
+   "id": "SUN-H6",
+   "nivel": "hunter",
+   "cuota": 11.0,
+   "n": 4,
+   "inicio": "2027-01-03T03:00:00Z"
+  },
+  {
+   "id": "SUN-H5",
+   "nivel": "hunter",
+   "cuota": 10.7,
+   "n": 4,
+   "inicio": "2027-01-03T03:00:00Z"
+  },
+  {
+   "id": "SUN-H4",
+   "nivel": "hunter",
+   "cuota": 10.5,
+   "n": 4,
+   "inicio": "2027-01-03T03:00:00Z"
+  },
+  {
+   "id": "SUN-W1",
+   "nivel": "whale",
+   "cuota": 102.8,
+   "n": 8,
+   "inicio": "2027-01-03T04:00:00Z"
+  },
+  {
+   "id": "SUN-W2",
+   "nivel": "whale",
+   "cuota": 105.4,
+   "n": 8,
+   "inicio": "2027-01-03T13:00:00Z"
+  },
+  {
+   "id": "SUN-H1",
+   "nivel": "hunter",
+   "cuota": 10.5,
+   "n": 4,
+   "inicio": "2027-01-03T13:00:00Z"
+  },
+  {
+   "id": "SUN-S1",
+   "nivel": "shark",
+   "cuota": 34.0,
+   "n": 6,
+   "inicio": "2027-01-03T23:00:00Z"
+  },
+  {
+   "id": "SUN-H2",
+   "nivel": "hunter",
+   "cuota": 11.8,
+   "n": 4,
+   "inicio": "2027-01-03T23:00:00Z"
+  },
+  {
+   "id": "SUN-H3",
+   "nivel": "hunter",
+   "cuota": 11.6,
+   "n": 4,
+   "inicio": "2027-01-03T23:00:00Z"
+  }
+ ],
+ "ganados": [
+  {
+   "id": "SAT-C1 · 30/12",
+   "nivel": "confiable",
+   "cuota": 8.9,
+   "n": 4,
+   "dia": "2026-12-30",
+   "resuelto": "2026-12-31"
+  },
+  {
+   "id": "SAT-G2 · 30/12",
+   "nivel": "segura",
+   "cuota": 5.6,
+   "n": 3,
+   "dia": "2026-12-30",
+   "resuelto": "2026-12-31"
+  },
+  {
+   "id": "SAT-G3 · 30/12",
+   "nivel": "segura",
+   "cuota": 5.3,
+   "n": 3,
+   "dia": "2026-12-30",
+   "resuelto": "2026-12-31"
+  },
+  {
+   "id": "SAT-G4 · 30/12",
+   "nivel": "segura",
+   "cuota": 4.8,
+   "n": 3,
+   "dia": "2026-12-30",
+   "resuelto": "2026-12-31"
+  }
+ ],
+ "generado": "2027-01-02T13:36:20Z"
+}
